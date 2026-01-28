@@ -32,15 +32,15 @@
 
   --sidebar-border: 260 10% 90%;
 
-  --sidebar-primary: 263 70% 50%;
+  --sidebar-primary: 160 45% 35%;
 
   --sidebar-primary-foreground: 0 0% 100%;
 
-  --sidebar-accent: 263 60% 95%;
+  --sidebar-accent: 160 40% 95%;
 
-  --sidebar-accent-foreground: 263 70% 40%;
+  --sidebar-accent-foreground: 160 45% 30%;
 
-  --sidebar-ring: 263 70% 50%;
+  --sidebar-ring: 160 45% 35%;
 
   --popover: 0 0% 100%;
 
@@ -48,29 +48,29 @@
 
   --popover-border: 240 6% 90%;
 
-  --primary: 263 70% 50%;
+  --primary: 160 45% 35%;
 
   --primary-foreground: 0 0% 100%;
 
-  --secondary: 263 30% 95%;
+  --secondary: 160 30% 95%;
 
-  --secondary-foreground: 263 70% 40%;
+  --secondary-foreground: 160 45% 30%;
 
   --muted: 240 5% 96%;
 
   --muted-foreground: 240 5% 45%;
 
-  --accent: 263 60% 95%;
+  --accent: 160 40% 95%;
 
-  --accent-foreground: 263 70% 40%;
+  --accent-foreground: 160 45% 30%;
 
   --destructive: 0 84% 60%;
 
   --destructive-foreground: 0 0% 100%;
 
   --input: 240 6% 85%;
-  --ring: 263 70% 50%;
-  --chart-1: 263 70% 50%;
+  --ring: 160 45% 35%;
+  --chart-1: 160 45% 35%;
   --chart-2: 173 58% 39%;
   --chart-3: 197 37% 24%;
   --chart-4: 43 74% 66%;
@@ -142,15 +142,15 @@
 
   --sidebar-border: 260 10% 20%;
 
-  --sidebar-primary: 263 70% 60%;
+  --sidebar-primary: 160 45% 45%;
 
   --sidebar-primary-foreground: 0 0% 100%;
 
-  --sidebar-accent: 263 40% 20%;
+  --sidebar-accent: 160 30% 20%;
 
-  --sidebar-accent-foreground: 263 50% 80%;
+  --sidebar-accent-foreground: 160 40% 80%;
 
-  --sidebar-ring: 263 70% 60%;
+  --sidebar-ring: 160 45% 45%;
 
   --popover: 240 10% 10%;
 
@@ -158,29 +158,29 @@
 
   --popover-border: 240 6% 20%;
 
-  --primary: 263 70% 60%;
+  --primary: 160 45% 45%;
 
   --primary-foreground: 0 0% 100%;
 
-  --secondary: 263 30% 20%;
+  --secondary: 160 30% 20%;
 
-  --secondary-foreground: 263 50% 80%;
+  --secondary-foreground: 160 40% 80%;
 
   --muted: 240 5% 18%;
 
   --muted-foreground: 240 5% 65%;
 
-  --accent: 263 40% 20%;
+  --accent: 160 30% 20%;
 
-  --accent-foreground: 263 50% 80%;
+  --accent-foreground: 160 40% 80%;
 
   --destructive: 0 62% 50%;
 
   --destructive-foreground: 0 0% 100%;
 
   --input: 240 6% 30%;
-  --ring: 263 70% 60%;
-  --chart-1: 263 70% 60%;
+  --ring: 160 45% 45%;
+  --chart-1: 160 45% 45%;
   --chart-2: 173 58% 45%;
   --chart-3: 197 37% 50%;
   --chart-4: 43 74% 66%;

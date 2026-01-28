@@ -171,7 +171,7 @@ export default function Home() {
       </header>
 
       {/* Hero Section */}
-      <section className="relative overflow-hidden bg-gradient-to-b from-purple-50 to-background dark:from-purple-950/20 dark:to-background">
+      <section className="relative overflow-hidden bg-gradient-to-b from-emerald-50 to-background dark:from-emerald-950/20 dark:to-background">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24">
           <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
             <motion.div
@@ -467,7 +467,7 @@ export default function Home() {
       </section>
 
       {/* App Download Section */}
-      <section className="py-16 lg:py-24 bg-gradient-to-br from-primary/5 via-purple-100/50 to-primary/10 dark:from-primary/10 dark:via-purple-900/20 dark:to-primary/5">
+      <section className="py-16 lg:py-24 bg-gradient-to-br from-primary/5 via-emerald-100/50 to-primary/10 dark:from-primary/10 dark:via-emerald-900/20 dark:to-primary/5">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
             <motion.div
