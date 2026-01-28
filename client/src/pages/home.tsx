@@ -575,7 +575,7 @@ export default function Home() {
               <img
                 src="/images/logo.png"
                 alt="Doro Mind"
-                className="h-8 w-auto mb-4 brightness-0 invert"
+                className="h-8 w-auto mb-4"
                 data-testid="img-footer-logo"
               />
               <p className="text-sm text-background/70">
