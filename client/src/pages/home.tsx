@@ -96,10 +96,9 @@ export default function Home() {
           <div className="flex h-16 items-center justify-between gap-4">
             <a href="/" className="flex-shrink-0" data-testid="link-home">
               <img 
-                src="/images/logo.png" 
+                src="/images/doro-logo-small.png" 
                 alt="Doro Mind" 
-                className="h-8 w-auto drop-shadow-sm"
-                style={{ filter: 'drop-shadow(0 1px 1px rgba(0,0,0,0.1))' }}
+                className="h-8 w-auto"
                 data-testid="img-logo"
               />
             </a>
