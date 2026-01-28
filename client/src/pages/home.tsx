@@ -267,7 +267,7 @@ export default function Home() {
                 variant="outline"
                 size="icon"
                 onClick={prevTestimonial}
-                className="bg-white/10 border-white/20 text-primary-foreground hover:bg-white/20"
+                className="bg-white/10 border-white/20 text-primary-foreground"
                 data-testid="button-testimonial-prev"
               >
                 <ChevronLeft className="h-4 w-4" />
@@ -290,7 +290,7 @@ export default function Home() {
                 variant="outline"
                 size="icon"
                 onClick={nextTestimonial}
-                className="bg-white/10 border-white/20 text-primary-foreground hover:bg-white/20"
+                className="bg-white/10 border-white/20 text-primary-foreground"
                 data-testid="button-testimonial-next"
               >
                 <ChevronRight className="h-4 w-4" />
@@ -400,7 +400,7 @@ export default function Home() {
                 Doro Mind has a range of memberships for you, including Doro Care and Doro Compass. Doro Consult always has your back with advice from our experts. We're also looking out for Mom and Dad or whoever you need most in your corner. Doro Care is the full team that is always working toward recovery. We believe you and we believe in you.
               </p>
               <Button asChild className="gap-2" data-testid="button-learn-support">
-                <a href="/approach">
+                <a href="https://www.doromind.com/approach">
                   Learn more about how we support families
                   <ArrowRight className="h-4 w-4" />
                 </a>
@@ -457,7 +457,7 @@ export default function Home() {
 
           <div className="text-center mt-12">
             <Button variant="outline" size="lg" asChild className="gap-2" data-testid="button-learn-approach">
-              <a href="/approach">
+              <a href="https://www.doromind.com/approach">
                 Learn more about our approach
                 <ArrowRight className="h-4 w-4" />
               </a>
