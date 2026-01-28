@@ -98,7 +98,8 @@ export default function Home() {
               <img 
                 src="/images/logo.png" 
                 alt="Doro Mind" 
-                className="h-8 w-auto"
+                className="h-8 w-auto drop-shadow-sm"
+                style={{ filter: 'drop-shadow(0 1px 1px rgba(0,0,0,0.1))' }}
                 data-testid="img-logo"
               />
             </a>
