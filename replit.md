@@ -1,69 +1,49 @@
-# Doro Mind
+# DoroMind Website
 
 ## Overview
+This is a rebuild of the DoroMind.com marketing website, migrated from Webflow. DoroMind is a mental health service provider that partners with families to treat schizophrenia, bipolar, and related brain disorders.
 
-Doro Mind is a mental health support platform focused on helping families treat schizophrenia, bipolar disorder, and related brain disorders. The application is built as a full-stack web application with a React frontend and Express backend, using PostgreSQL for data persistence.
+## Current State
+The website is fully functional with all sections from the original site:
+- Header with navigation and CTAs
+- Hero section with main value proposition
+- Testimonials carousel with auto-rotation
+- Features section (3 cards highlighting key differentiators)
+- "Healing is a team sport" section
+- Approach section with numbered methodology items
+- Mobile app download section with QR code
+- FAQ accordion section
+- Footer with company links
 
-## User Preferences
+## Tech Stack
+- **Frontend**: React, TypeScript, Tailwind CSS, Framer Motion
+- **Backend**: Express.js (minimal, as this is primarily a static marketing site)
+- **UI Components**: shadcn/ui components
 
-Preferred communication style: Simple, everyday language.
+## Project Structure
+```
+client/
+├── public/
+│   └── images/          # All DoroMind assets (logo, hero, features, etc.)
+├── src/
+│   ├── components/ui/   # shadcn/ui components
+│   ├── pages/
+│   │   └── home.tsx     # Main landing page with all sections
+│   ├── App.tsx          # Router setup
+│   └── index.css        # Design tokens (purple/violet theme)
+server/
+└── routes.ts            # API routes (minimal for static site)
+```
 
-## System Architecture
+## Design System
+- **Primary Color**: Purple/Violet (hsl 263 70% 50%)
+- **Font**: Inter
+- **Theme**: Light mode with purple accents
 
-### Frontend Architecture
-- **Framework**: React with TypeScript
-- **Build Tool**: Vite for development and production builds
-- **Routing**: Wouter for lightweight client-side routing
-- **State Management**: TanStack React Query for server state and data fetching
-- **UI Components**: Shadcn/ui component library built on Radix UI primitives
-- **Styling**: Tailwind CSS with custom CSS variables for theming (purple/violet theme for DoroMind branding)
-- **Animations**: Framer Motion for page transitions and interactive elements
-
-### Backend Architecture
-- **Framework**: Express.js (v5) running on Node.js
-- **Language**: TypeScript with ESM modules
-- **API Design**: RESTful API with `/api` prefix for all routes
-- **Build Process**: Custom esbuild script bundles server code for production, Vite handles client builds
-
-### Data Storage
-- **Database**: PostgreSQL with Drizzle ORM
-- **Schema Location**: `shared/schema.ts` - shared between frontend and backend
-- **Migrations**: Drizzle Kit manages database migrations in `/migrations` directory
-- **Development Storage**: MemStorage class provides in-memory storage for development/testing
-- **Session Storage**: connect-pg-simple for PostgreSQL-backed sessions
-
-### Project Structure
-- `/client` - React frontend application
-- `/server` - Express backend API
-- `/shared` - Shared types, schemas, and utilities between frontend and backend
-- `/script` - Build scripts
-
-### Key Design Patterns
-- **Shared Schema**: Database schema defined once in `/shared/schema.ts` and used by both frontend (for type safety) and backend (for database operations)
-- **Zod Validation**: Drizzle-zod generates Zod schemas from database tables for runtime validation
-- **Path Aliases**: `@/` maps to client source, `@shared/` maps to shared code
-
-## External Dependencies
-
-### Database
-- PostgreSQL database (connection via `DATABASE_URL` environment variable)
-- Drizzle ORM for type-safe database queries
-- connect-pg-simple for session management
-
-### UI/Component Libraries
-- Radix UI - Headless, accessible component primitives
-- Shadcn/ui - Pre-built component library using Radix
-- Lucide React - Icon library
-- React Icons - Additional icon sets (Apple, Google Play icons)
-- Embla Carousel - Carousel/slider functionality
-
-### Build & Development
-- Vite with React plugin for frontend development
-- esbuild for server bundling
-- Tailwind CSS with PostCSS for styling
-- TypeScript for type checking across the stack
-
-### Utilities
-- date-fns for date manipulation
-- class-variance-authority (CVA) for component variant management
-- clsx and tailwind-merge for conditional className handling
+## External Links
+All CTAs link to the external DoroMind app:
+- Get Started / Quiz: https://app.doromind.com/quiz
+- Login: https://app.doromind.com
+- iOS App: https://apps.apple.com/us/app/doro-mind/id6670178468
+- Android App: https://play.google.com/store/apps/details?id=com.doromind.app
+- Learn More: https://www.doromind.com/approach
