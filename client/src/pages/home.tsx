@@ -91,39 +91,40 @@ export default function Home() {
   return (
     <div className="min-h-screen bg-background">
       {/* Header */}
-      <header className="sticky top-0 z-50 bg-primary text-primary-foreground border-b border-primary/20">
+      <header className="sticky top-0 z-50 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60 border-b">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex h-16 items-center justify-between gap-4">
-            <a href="/" className="flex-shrink-0" data-testid="link-home">
+            <a href="/" className="flex-shrink-0 flex items-center gap-2" data-testid="link-home">
               <img 
                 src="/images/doro-logo-small.png" 
-                alt="Doro Mind" 
+                alt="" 
                 className="h-8 w-auto"
                 data-testid="img-logo"
               />
+              <span className="text-xl font-bold text-foreground tracking-tight">DORO MIND</span>
             </a>
             
             {/* Desktop Navigation */}
             <nav className="hidden md:flex items-center gap-6" data-testid="nav-desktop">
-              <a href="#approach" className="text-sm font-medium text-primary-foreground/80 hover:text-primary-foreground transition-colors" data-testid="link-approach">
+              <a href="#approach" className="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors" data-testid="link-approach">
                 Our Approach
               </a>
-              <a href="#services" className="text-sm font-medium text-primary-foreground/80 hover:text-primary-foreground transition-colors" data-testid="link-services">
+              <a href="#services" className="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors" data-testid="link-services">
                 Services
               </a>
-              <a href="#testimonials" className="text-sm font-medium text-primary-foreground/80 hover:text-primary-foreground transition-colors" data-testid="link-testimonials">
+              <a href="#testimonials" className="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors" data-testid="link-testimonials">
                 Testimonials
               </a>
-              <a href="#faq" className="text-sm font-medium text-primary-foreground/80 hover:text-primary-foreground transition-colors" data-testid="link-faq">
+              <a href="#faq" className="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors" data-testid="link-faq">
                 FAQ
               </a>
             </nav>
 
             <div className="hidden md:flex items-center gap-3">
-              <Button variant="ghost" className="text-primary-foreground hover:bg-primary-foreground/10" asChild data-testid="button-login">
+              <Button variant="ghost" asChild data-testid="button-login">
                 <a href="https://app.doromind.com">Login</a>
               </Button>
-              <Button variant="secondary" asChild data-testid="button-get-started">
+              <Button asChild data-testid="button-get-started">
                 <a href="https://app.doromind.com/quiz">Get Started</a>
               </Button>
             </div>
@@ -132,7 +133,7 @@ export default function Home() {
             <Button 
               variant="ghost" 
               size="icon" 
-              className="md:hidden text-primary-foreground hover:bg-primary-foreground/10"
+              className="md:hidden"
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
               data-testid="button-mobile-menu"
             >
