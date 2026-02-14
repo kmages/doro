@@ -1,0 +1,74 @@
+{
+  "id": "/",
+  "name": "Doro Mind - Mental Health Support",
+  "short_name": "Doro Mind",
+  "description": "We partner with families to treat schizophrenia, bipolar, and related brain disorders. Comprehensive mental health support for individuals and their families.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#3d8b6e",
+  "orientation": "any",
+  "scope": "/",
+  "lang": "en",
+  "dir": "ltr",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-256.png",
+      "sizes": "256x256",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-384.png",
+      "sizes": "384x384",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-192-maskable.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Take the Quiz",
+      "short_name": "Quiz",
+      "url": "https://app.doromind.com/quiz",
+      "description": "Start your personal recovery report"
+    },
+    {
+      "name": "Login",
+      "short_name": "Login",
+      "url": "https://app.doromind.com",
+      "description": "Log in to your Doro Mind account"
+    }
+  ],
+  "categories": ["health", "medical", "lifestyle"],
+  "prefer_related_applications": false
+}
