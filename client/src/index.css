@@ -2,6 +2,11 @@
 @tailwind components;
 @tailwind utilities;
 
+html, body {
+  overflow-x: hidden;
+  max-width: 100%;
+}
+
 /* LIGHT MODE - DoroMind Dark Forest Green + Orange Theme */
 :root {
   --button-outline: rgba(0,0,0, .10);
