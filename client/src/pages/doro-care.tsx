@@ -143,10 +143,10 @@ const testimonials = [
 export default function DoroCare() {
   useSEO({
     title: "Doro Care | Psychiatric Treatment for Serious Mental Illness | Doro Mind",
-    description: "Doro Care provides expert psychiatric evaluation, medication management, and Clozapine treatment for schizophrenia, bipolar disorder, and psychosis in New York, New Jersey, and Connecticut.",
+    description: "Doro Care provides expert psychiatric evaluation, medication management, and Clozapine treatment for schizophrenia, bipolar disorder, and psychosis in New York, New Jersey, Connecticut, and California.",
     canonical: "https://doromind.com/treatment-options/doro-care",
     ogTitle: "Doro Care | Expert SMI Treatment | Doro Mind",
-    ogDescription: "Personalized psychiatric care and family support for serious mental illness in NY, NJ, and CT.",
+    ogDescription: "Personalized psychiatric care and family support for serious mental illness in NY, NJ, CT, and CA.",
   });
 
   const [activeDropdown, setActiveDropdown] = useState<string | null>(null);
@@ -155,7 +155,7 @@ export default function DoroCare() {
   const [footerForm, setFooterForm] = useState({ name: "", email: "", phone: "", message: "", mailing: false });
 
   return (
-    <div className="min-h-screen font-sans" style={{ background: CREAM }}>
+    <div className="min-h-screen font-sans" style={{ background: `linear-gradient(180deg, #e8e2d4 0%, ${CREAM} 35%, ${CREAM} 100%)` }}>
 
       {/* ── HEADER ── */}
       <header className="sticky top-0 z-50" style={{ background: DARK }}>
@@ -254,7 +254,7 @@ export default function DoroCare() {
             Doro Care
           </h1>
           <p className="text-white/75 text-lg leading-relaxed mb-8 max-w-2xl">
-            Expert psychiatric care and family support for serious mental illness — available in New York, New Jersey, and Connecticut.
+            Expert psychiatric care and family support for serious mental illness — available in New York, New Jersey, Connecticut, and California.
           </p>
           <a href="https://app.doromind.com/start" target="_blank" rel="noopener noreferrer"
             className="inline-block px-8 py-3 rounded text-white font-semibold text-sm transition-opacity hover:opacity-90"
@@ -268,7 +268,7 @@ export default function DoroCare() {
       <section style={{ background: CREAM }}>
         <div className="max-w-4xl mx-auto px-6 py-16">
           <p className="text-lg leading-relaxed mb-5" style={{ color: DARK }}>
-            The Doro Care program is designed to support families in New York, New Jersey, and Connecticut navigate care for serious mental illness (SMI). When you have a loved one living with SMIs, such as schizophrenia, psychosis, or bipolar disorder, it can feel like you're navigating a maze with no clear map.
+            The Doro Care program is designed to support families in New York, New Jersey, Connecticut, and California navigate care for serious mental illness (SMI). When you have a loved one living with SMIs, such as schizophrenia, psychosis, or bipolar disorder, it can feel like you're navigating a maze with no clear map.
           </p>
           <p className="text-lg leading-relaxed mb-5" style={{ color: DARK }}>
             At Doro Mind, we created Doro Care to offer a clear, supportive path forward. Our program provides expert counseling and medication management from providers who specialize in serious mental illness.
@@ -306,7 +306,7 @@ export default function DoroCare() {
           <p className="text-xs font-bold tracking-[0.3em] uppercase mb-3" style={{ color: ORANGE }}>What Sets Us Apart</p>
           <h2 className="text-3xl font-semibold mb-10" style={{ color: DARK }}>Advantages Offered by Doro Care</h2>
           <p className="text-base mb-10" style={{ color: OLIVE }}>
-            Doro Care is available to families in New York, New Jersey, and Connecticut. Here's what sets our program apart.
+            Doro Care is available to families in New York, New Jersey, Connecticut, and California. Here's what sets our program apart.
           </p>
           <div className="flex flex-col gap-6">
             {advantages.map(({ title, desc }) => (
@@ -403,7 +403,7 @@ export default function DoroCare() {
           </div>
           <div className="flex flex-col gap-5">
             {[
-              { n: "1", step: "Reach Out", desc: 'Text \u201chello\u201d or call us at (888) 535-3676, or fill out our online form.' },
+              { n: "1", step: "Reach Out", desc: 'Fill out our online form or click Get Started to connect with our care team.' },
               { n: "2", step: "Free First Session", desc: "We listen to your concerns, answer your questions, and understand how we can help." },
               { n: "3", step: "Receive Your Proposal", desc: "We send you a personalized membership proposal outlining your next steps." },
               { n: "4", step: "Meet Your Guide", desc: "You'll be introduced to your dedicated guide — your consistent point of contact throughout care." },

@@ -215,7 +215,7 @@ export default function Home() {
   const nextTestimonial = () => setTestimonialIdx(i => (i + 1) % testimonials.length);
 
   return (
-    <div className="min-h-screen font-sans" style={{ background: CREAM }}>
+    <div className="min-h-screen font-sans" style={{ background: `linear-gradient(180deg, #e8e2d4 0%, ${CREAM} 35%, ${CREAM} 100%)` }}>
 
       {/* ── HEADER ── */}
       <header className="sticky top-0 z-50" style={{ background: DARK }}>
@@ -462,7 +462,7 @@ export default function Home() {
             style={{ color: ORANGE }} data-testid="link-explore-steps">
             EXPLORE YOUR NEXT STEPS &rsaquo;
           </a>
-          <a href="https://app.doromind.com/start" target="_blank" rel="noopener noreferrer"
+          <a href="https://app.doromind.com/quiz" target="_blank" rel="noopener noreferrer"
             className="inline-block px-8 py-3 rounded text-white text-sm font-semibold transition-opacity hover:opacity-90"
             style={{ background: ORANGE }} data-testid="button-take-quiz">
             TAKE OUR QUIZ
@@ -475,10 +475,14 @@ export default function Home() {
         {/* Medical Director */}
         <div className="max-w-5xl mx-auto px-6 pb-16 pt-16 grid md:grid-cols-2 gap-12 items-center">
           <div>
-            <p className="text-xs font-bold tracking-[0.3em] uppercase mb-2" style={{ color: OLIVE, opacity: 0.5 }}>Meet Our Medical Director</p>
-            <h2 className="text-3xl font-semibold mb-4" style={{ color: DARK }}>Robert Laitman, MD</h2>
-            <p className="text-gray-600 text-sm leading-relaxed mb-4">
-              Dr. Laitman is a psychiatric internist dedicated to transforming the treatment paradigm for psychosis. He is an internationally recognized expert in Clozapine management, who is driven by his family's personal journey supporting his son through schizophrenia.
+            <p className="text-xs font-bold tracking-[0.3em] uppercase mb-3" style={{ color: ORANGE }}>Meet Our Medical Director</p>
+            <h2 className="text-4xl md:text-5xl mb-2" style={{ fontFamily: "'PT Serif', serif", color: DARK, fontWeight: 400 }}>Robert Laitman,</h2>
+            <p className="text-lg font-light tracking-wide mb-5" style={{ color: OLIVE }}>MD &middot; Psychiatric Internist</p>
+            <p className="text-sm leading-relaxed mb-4" style={{ color: OLIVE }}>
+              Dr. Laitman is dedicated to transforming the treatment paradigm for psychosis. He is an internationally recognized expert in Clozapine management, driven by his family's personal journey supporting his son through schizophrenia.
+            </p>
+            <p className="text-sm italic leading-relaxed mb-5 pl-4 border-l-2" style={{ color: MID, borderColor: ORANGE }}>
+              &ldquo;Recovery is not only possible — it's achievable with the right care.&rdquo;
             </p>
             <a href="#" className="text-sm font-bold tracking-wide uppercase hover:underline"
               style={{ color: ORANGE }} data-testid="link-meet-dr-laitman">
@@ -486,45 +490,46 @@ export default function Home() {
             </a>
           </div>
           <div className="flex justify-center">
-            <div className="w-52 h-52 rounded-full overflow-hidden flex items-center justify-center" style={{ background: "#c4a080" }}>
+            <div className="w-56 h-56 rounded-full overflow-hidden flex items-center justify-center shadow-lg" style={{ background: "#c4a080" }}>
               <div className="w-full h-full rounded-full" style={{ background: "linear-gradient(135deg, #c4a080 0%, #8a6040 100%)" }} />
             </div>
           </div>
         </div>
 
         {/* Divider */}
-        <div className="max-w-5xl mx-auto px-6">
-          <div className="border-t border-gray-100" />
+        <div className="max-w-4xl mx-auto px-6">
+          <div className="border-t" style={{ borderColor: "rgba(86,107,94,0.12)" }} />
         </div>
 
         {/* Founders */}
         <div className="max-w-5xl mx-auto px-6 py-16 grid md:grid-cols-2 gap-12 items-center">
           <div className="flex justify-center">
-            <div className="w-64 h-64 rounded-full overflow-hidden" style={{ background: "linear-gradient(135deg, #e8e0d4 0%, #d4c8b8 100%)" }}>
+            <div className="w-64 h-64 rounded-full overflow-hidden shadow-lg" style={{ background: "linear-gradient(135deg, #e8e0d4 0%, #d4c8b8 100%)" }}>
               <div className="w-full h-full rounded-full flex items-center justify-center">
                 <Users size={64} color="rgba(61,82,69,0.3)" strokeWidth={1} />
               </div>
             </div>
           </div>
           <div>
-            <p className="text-xs font-bold tracking-[0.3em] uppercase mb-2" style={{ color: OLIVE, opacity: 0.5 }}>Meet Our Founders</p>
-            <h2 className="text-3xl font-semibold mb-3" style={{ color: DARK }}>Growing from a lived experience.</h2>
-            <p className="text-sm mb-4" style={{ color: OLIVE }}>Beyond expertise, there's empathy.</p>
-            <p className="text-gray-600 text-sm leading-relaxed mb-2">
+            <p className="text-xs font-bold tracking-[0.3em] uppercase mb-3" style={{ color: ORANGE }}>Meet Our Founders</p>
+            <h2 className="text-4xl md:text-5xl mb-2" style={{ fontFamily: "'PT Serif', serif", color: DARK, fontWeight: 400 }}>Growing from a</h2>
+            <h2 className="text-4xl md:text-5xl italic mb-4" style={{ fontFamily: "'PT Serif', serif", color: DARK, fontWeight: 400 }}>lived experience.</h2>
+            <p className="text-sm italic mb-5 pl-4 border-l-2" style={{ color: OLIVE, borderColor: ORANGE }}>&ldquo;Beyond expertise, there's empathy.&rdquo;</p>
+            <p className="text-sm leading-relaxed mb-2" style={{ color: OLIVE }}>
               Brady and Mimi founded Doro Mind with over 38 years in healthcare tech and a shared understanding of mental health recovery — both having supported their siblings. This firsthand understanding fuels our mission.
             </p>
             <p className="text-sm font-semibold mb-6" style={{ color: DARK }}>To close the gap in accessible, effective, and truly compassionate care.</p>
-            <div className="grid grid-cols-2 gap-4 mb-6">
-              <div>
-                <p className="text-sm font-medium" style={{ color: DARK }}>Mimi Liu</p>
-                <p className="text-xs" style={{ color: OLIVE }}>Co-founder</p>
+            <div className="grid grid-cols-2 gap-6 mb-6">
+              <div className="flex flex-col gap-0.5">
+                <p className="text-base font-semibold" style={{ fontFamily: "'PT Serif', serif", color: DARK }}>Mimi Liu</p>
+                <p className="text-xs font-semibold tracking-[0.15em] uppercase" style={{ color: ORANGE }}>Co-founder</p>
               </div>
-              <div>
-                <p className="text-sm font-medium" style={{ color: DARK }}>Brady Richards</p>
-                <p className="text-xs" style={{ color: OLIVE }}>Co-founder</p>
+              <div className="flex flex-col gap-0.5">
+                <p className="text-base font-semibold" style={{ fontFamily: "'PT Serif', serif", color: DARK }}>Brady Richards</p>
+                <p className="text-xs font-semibold tracking-[0.15em] uppercase" style={{ color: ORANGE }}>Co-founder</p>
               </div>
             </div>
-            <a href="#" className="text-sm font-bold tracking-wide uppercase hover:underline"
+            <a href="/about/story" className="text-sm font-bold tracking-wide uppercase hover:underline"
               style={{ color: ORANGE }} data-testid="link-meet-founders">
               MEET OUR FOUNDERS &rsaquo;
             </a>

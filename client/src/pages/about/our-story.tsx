@@ -85,7 +85,7 @@ export default function OurStory() {
   const [footerForm, setFooterForm] = useState({ name: "", email: "", phone: "", message: "", mailing: false });
 
   return (
-    <div className="min-h-screen font-sans" style={{ background: CREAM }}>
+    <div className="min-h-screen font-sans" style={{ background: `linear-gradient(180deg, #e8e2d4 0%, ${CREAM} 35%, ${CREAM} 100%)` }}>
 
       {/* ── HEADER ── */}
       <header className="sticky top-0 z-50" style={{ background: DARK }}>
