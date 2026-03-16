@@ -1,49 +1,78 @@
 # DoroMind Website
 
 ## Overview
-This is a rebuild of the DoroMind.com marketing website, migrated from Webflow. DoroMind is a mental health service provider that partners with families to treat schizophrenia, bipolar, and related brain disorders.
+This is the DoroMind.com marketing website. DoroMind is a mental health service provider that partners with families to treat schizophrenia, bipolar, and related brain disorders.
 
 ## Current State
-The website is fully functional with all sections from the original site:
-- Header with navigation and CTAs
-- Hero section with main value proposition
-- Testimonials carousel with auto-rotation
-- Features section (3 cards highlighting key differentiators)
-- "Healing is a team sport" section
-- Approach section with numbered methodology items
-- Mobile app download section with QR code
-- FAQ accordion section
-- Footer with company links
+The website is a full marketing landing page with all sections matching the approved design:
+- Header with sticky navigation (Treatment Options, Conditions, Resources, For Providers, About Doro Mind) + GET SUPPORT / BOOK A CALL CTAs
+- Hero section with value proposition
+- We Help With section (Psychosis, Schizophrenia, Weight Management, Bipolar Disorder, Clozapine, Family Coaching)
+- We Offer section (Doro Care vs Doro Compass)
+- Hear From Real Families testimonial carousel (5 testimonials, auto-rotating)
+- Stats section (50-60%, 1 in 20, 50%)
+- Finding the Right Support section with quiz CTA
+- Meet Medical Director section (Dr. Robert Laitman, MD)
+- Meet Founders section (Mimi Liu & Brady Richards)
+- Feature Pillars (3 columns: lived experience, here for you, your needs)
+- Help that is Helpful section (dark card with 5 feature bullets)
+- Doro Care section (with bullet list, "EXPLORE DORO CARE >")
+- Doro Compass section (with bullet list, "EXPLORE DORO COMPASS >")
+- The Doro Mind Difference comparison table (Standard vs Doro Compass vs Doro Care)
+- How It Works (5 numbered steps)
+- Mobile App Download section (iOS + Android)
+- Contact Us form (First Name, Last Name, Email, Phone, Message, mailing list checkbox)
+- FAQ accordion (7 questions)
+- Our Location section (83 South Bedford Rd, Suite 201, Mt. Kisco, NY 10549)
+- Footer (logo, address, phone, links, contact mini-form, Privacy Policy / Terms)
+
+## Image placeholders
+All images are currently placeholder-colored divs. Real art assets need to be added later.
 
 ## Tech Stack
-- **Frontend**: React, TypeScript, Tailwind CSS, Framer Motion
-- **Backend**: Express.js (minimal, as this is primarily a static marketing site)
+- **Frontend**: React, TypeScript, Tailwind CSS
+- **Backend**: Express.js (minimal, static marketing site)
 - **UI Components**: shadcn/ui components
+- **PWA**: manifest.json + service worker (sw.js)
+- **Analytics**: Google Analytics (awaiting VITE_GA_MEASUREMENT_ID secret)
 
 ## Project Structure
 ```
 client/
 ├── public/
-│   └── images/          # All DoroMind assets (logo, hero, features, etc.)
+│   ├── images/          # DoroMind assets (to be added)
+│   ├── manifest.json    # PWA manifest
+│   ├── sw.js            # Service worker
+│   └── robots.txt       # SEO
 ├── src/
 │   ├── components/ui/   # shadcn/ui components
+│   ├── lib/
+│   │   └── analytics.ts # Google Analytics helper
+│   ├── hooks/
+│   │   └── use-analytics.tsx
 │   ├── pages/
-│   │   └── home.tsx     # Main landing page with all sections
+│   │   └── home.tsx     # Main landing page (all sections)
 │   ├── App.tsx          # Router setup
-│   └── index.css        # Design tokens (purple/violet theme)
+│   └── index.css        # Design tokens (dark forest green + orange theme)
 server/
 └── routes.ts            # API routes (minimal for static site)
 ```
 
 ## Design System
-- **Primary Color**: Purple/Violet (hsl 263 70% 50%)
+- **Primary Color**: Dark Forest Green (#1a2d22 / hsl 155 35% 18%)
+- **Accent/CTA**: Warm Orange (#f09343 / hsl 27 85% 60%)
+- **Background**: Cream (#f5f0e6 / hsl 38 28% 95%)
+- **Dark Sections**: #243d2e, #2d4a38
 - **Font**: Inter
-- **Theme**: Light mode with purple accents
 
 ## External Links
 All CTAs link to the external DoroMind app:
 - Get Started / Quiz: https://app.doromind.com/quiz
-- Login: https://app.doromind.com
+- Login / Book a Call: https://app.doromind.com
 - iOS App: https://apps.apple.com/us/app/doro-mind/id6670178468
 - Android App: https://play.google.com/store/apps/details?id=com.doromind.app
-- Learn More: https://www.doromind.com/approach
+
+## Company Info
+- Address (footer): 418 Broadway, #5249, Albany, NY 12207
+- Address (location section): 83 South Bedford Rd, Suite 201, Mt. Kisco, NY 10549
+- Phone: (888) 535-3676
