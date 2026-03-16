@@ -1,4 +1,5 @@
 import { useState, useEffect } from "react";
+import heroImage from "@assets/Hero-image-homepage2x_1773696220635.png";
 import {
   Brain, Scale, Activity, Pill, Users, Check, X, Menu, ChevronDown,
   MapPin, Phone, ChevronLeft, ChevronRight, Heart, Shield, Clock,
@@ -158,11 +159,9 @@ const tableRows = [
 ];
 
 const howItWorks = [
-  { n: 1, title: "GET IN TOUCH", desc: "Complete our simple request form to get started and determine fit." },
-  { n: 2, title: "GET YOUR PERSONALIZED PLAN", desc: "We assess your needs and send a membership proposal." },
-  { n: 3, title: "START YOUR MEMBERSHIP PLAN", desc: "Join the program and share your story." },
-  { n: 4, title: "MEET YOUR TEAM", desc: "Connect with your dedicated care guide and expert clinician." },
-  { n: 5, title: "TAKE STEPS TO MEANINGFUL RECOVERY", desc: "We'll be with you through the ups and downs from crisis to recovery." },
+  { n: 1, title: "GET IN TOUCH", desc: "Complete our simple request form. We'll assess your needs and send a personalized membership proposal." },
+  { n: 2, title: "MEET YOUR TEAM", desc: "Join the program, share your story, and connect with your dedicated care guide and expert clinician." },
+  { n: 3, title: "TAKE STEPS TO MEANINGFUL RECOVERY", desc: "We'll be with you through the ups and downs — from crisis to recovery." },
 ];
 
 const faqs = [
@@ -314,7 +313,7 @@ export default function Home() {
 
       {/* ── HERO ── */}
       <section style={{ background: `linear-gradient(160deg, ${DARK} 0%, ${DARK2} 100%)` }}>
-        <div className="max-w-6xl mx-auto px-6 py-20 md:py-28 grid md:grid-cols-2 gap-12 items-center">
+        <div className="max-w-6xl mx-auto px-6 py-16 md:py-24 grid md:grid-cols-2 gap-8 items-end">
           <div>
             <p className="text-white/70 text-lg mb-3">We partner with families to treat</p>
             <h1 className="text-white text-4xl md:text-5xl font-semibold leading-tight mb-8">
@@ -328,15 +327,12 @@ export default function Home() {
           </div>
 
           <div className="flex justify-center md:justify-end relative">
-            <div className="w-72 h-72 md:w-80 md:h-80 rounded-full overflow-hidden relative"
-              style={{ background: "radial-gradient(circle, #f0c080 0%, #e8956a 60%, #c87040 100%)" }}>
-              <div className="absolute inset-0 flex items-center justify-center">
-                <div className="w-full h-full rounded-full" style={{ background: "linear-gradient(135deg, rgba(240,147,67,0.3) 0%, rgba(45,74,56,0.35) 100%)" }} />
-              </div>
-              <div className="absolute bottom-0 left-0 right-0 h-16 rounded-b-full" style={{ background: "rgba(45,74,56,0.35)" }} />
-            </div>
-            <div className="absolute -bottom-4 -left-4 w-24 h-24 rounded-full opacity-30" style={{ background: "#4A8C6A" }} />
-            <div className="absolute -top-6 right-4 w-16 h-16 rounded-full opacity-20" style={{ background: ORANGE }} />
+            <img
+              src={heroImage}
+              alt="Family using the Doro Mind app together"
+              className="relative z-10 w-72 md:w-96 lg:w-[440px] object-contain drop-shadow-2xl"
+              data-testid="img-hero"
+            />
           </div>
         </div>
       </section>

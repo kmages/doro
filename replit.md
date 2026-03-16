@@ -19,15 +19,16 @@ The website is a full marketing landing page with all sections matching the appr
 - Doro Care section (with bullet list, "EXPLORE DORO CARE >")
 - Doro Compass section (with bullet list, "EXPLORE DORO COMPASS >")
 - The Doro Mind Difference comparison table (Standard vs Doro Compass vs Doro Care)
-- How It Works (5 numbered steps)
+- How It Works (3 numbered steps)
 - Mobile App Download section (iOS + Android)
 - Contact Us form (First Name, Last Name, Email, Phone, Message, mailing list checkbox)
 - FAQ accordion (7 questions)
 - Our Location section (83 South Bedford Rd, Suite 201, Mt. Kisco, NY 10549)
 - Footer (logo, address, phone, links, contact mini-form, Privacy Policy / Terms)
 
-## Image placeholders
-All images are currently placeholder-colored divs. Real art assets need to be added later.
+## Images
+- Hero section: real art asset added (`Hero-image-homepage2x_1773696220635.png` — couple looking at phone, pre-cut with transparent background)
+- All other images are still placeholder-colored divs. Real art assets to be added later.
 
 ## Tech Stack
 - **Frontend**: React, TypeScript, Tailwind CSS
