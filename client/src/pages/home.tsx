@@ -5,18 +5,18 @@ import {
   Star, Info
 } from "lucide-react";
 
-const DARK = "#1a2d22";
-const DARK2 = "#243d2e";
-const MID = "#2d4a38";
-const ORANGE = "#f09343";
-const CREAM = "#f5f0e6";
-const OLIVE = "#4a7060";
+const DARK = "#252E29";
+const DARK2 = "#2A3730";
+const MID = "#3D5245";
+const ORANGE = "#F09343";
+const CREAM = "#FCFCF4";
+const OLIVE = "#566B5E";
 
 function DoroIcon({ size = 36 }: { size?: number }) {
   return (
     <svg width={size} height={size} viewBox="0 0 40 40" fill="none">
       <path d="M20 38 C10 38 2 30 2 20 C2 10 10 2 20 2 C30 2 38 10 38 20 C38 30 30 38 20 38Z" fill={DARK2} />
-      <path d="M6 26 Q13 14 20 18 Q27 14 34 26" stroke="#2d8a6e" strokeWidth="4.5" fill="none" strokeLinecap="round"/>
+      <path d="M6 26 Q13 14 20 18 Q27 14 34 26" stroke="#4A8C6A" strokeWidth="4.5" fill="none" strokeLinecap="round"/>
       <ellipse cx="20" cy="14" rx="7" ry="5" fill={ORANGE} />
     </svg>
   );
@@ -242,7 +242,7 @@ export default function Home() {
                 {link.children && activeDropdown === link.label && (
                   <div className="absolute top-full left-0 pt-1 min-w-[220px]">
                     <div className="rounded-lg shadow-xl overflow-hidden border border-white/10"
-                      style={{ background: "#1f3828" }}>
+                      style={{ background: "#1E2822" }}>
                       {link.children.map(child => (
                         <a key={child.label} href={child.href}
                           className="block px-4 py-2.5 text-sm text-white/80 hover:text-white hover:bg-white/10 transition-colors"
@@ -331,11 +331,11 @@ export default function Home() {
             <div className="w-72 h-72 md:w-80 md:h-80 rounded-full overflow-hidden relative"
               style={{ background: "radial-gradient(circle, #f0c080 0%, #e8956a 60%, #c87040 100%)" }}>
               <div className="absolute inset-0 flex items-center justify-center">
-                <div className="w-full h-full rounded-full" style={{ background: "linear-gradient(135deg, rgba(240,147,67,0.3) 0%, rgba(45,74,56,0.4) 100%)" }} />
+                <div className="w-full h-full rounded-full" style={{ background: "linear-gradient(135deg, rgba(240,147,67,0.3) 0%, rgba(45,74,56,0.35) 100%)" }} />
               </div>
               <div className="absolute bottom-0 left-0 right-0 h-16 rounded-b-full" style={{ background: "rgba(45,74,56,0.35)" }} />
             </div>
-            <div className="absolute -bottom-4 -left-4 w-24 h-24 rounded-full opacity-30" style={{ background: "#2d8a6e" }} />
+            <div className="absolute -bottom-4 -left-4 w-24 h-24 rounded-full opacity-30" style={{ background: "#4A8C6A" }} />
             <div className="absolute -top-6 right-4 w-16 h-16 rounded-full opacity-20" style={{ background: ORANGE }} />
           </div>
         </div>
@@ -345,7 +345,7 @@ export default function Home() {
       <section style={{ background: CREAM }}>
         <div className="max-w-6xl mx-auto px-6 py-16 grid md:grid-cols-4 gap-8 items-start">
           <div className="relative">
-            <div className="absolute -bottom-4 -left-4 w-20 h-20 rounded-full opacity-25" style={{ background: "#2d8a6e" }} />
+            <div className="absolute -bottom-4 -left-4 w-20 h-20 rounded-full opacity-25" style={{ background: "#4A8C6A" }} />
             <div className="absolute top-8 -left-2 w-12 h-12 rounded-full opacity-15" style={{ background: ORANGE }} />
             <h2 className="text-3xl font-semibold relative z-10" style={{ color: DARK }}>We Help With</h2>
           </div>
@@ -423,8 +423,8 @@ export default function Home() {
         <div className="max-w-5xl mx-auto px-6 pb-16 grid md:grid-cols-3 gap-10 text-center">
           {stats.map(({ value, desc, icon: Icon }) => (
             <div key={value} className="flex flex-col items-center gap-4">
-              <div className="w-20 h-20 rounded-full flex items-center justify-center" style={{ background: "#f5ede0" }}>
-                <Icon size={30} style={{ color: DARK2 }} strokeWidth={1.5} />
+              <div className="w-20 h-20 rounded-full flex items-center justify-center" style={{ background: "#EDE8D8" }}>
+                <Icon size={30} style={{ color: DARK }} strokeWidth={1.5} />
               </div>
               <div>
                 <div className="text-3xl font-bold text-white mb-1">{value}</div>
@@ -483,7 +483,7 @@ export default function Home() {
       <section style={{ background: DARK2 }}>
         <div className="max-w-5xl mx-auto px-6 py-16 grid md:grid-cols-2 gap-12 items-center">
           <div className="flex justify-center">
-            <div className="w-64 h-64 rounded-full overflow-hidden" style={{ background: "linear-gradient(135deg, #4a7060 0%, #2d4a38 100%)" }}>
+            <div className="w-64 h-64 rounded-full overflow-hidden" style={{ background: "linear-gradient(135deg, #3D5245 0%, #3D5245 100%)" }}>
               <div className="w-full h-full rounded-full flex items-center justify-center">
                 <Users size={64} color="rgba(255,255,255,0.3)" strokeWidth={1} />
               </div>
@@ -641,10 +641,10 @@ export default function Home() {
                   <th className="py-4 px-4 text-center rounded-t-xl" style={{ background: "rgba(255,255,255,0.08)" }}>
                     <span className="text-white font-semibold text-xs block leading-tight">Standard<br/>Outpatient<br/>Psychiatry</span>
                   </th>
-                  <th className="py-4 px-4 text-center rounded-t-xl" style={{ background: "#3d6b52" }}>
+                  <th className="py-4 px-4 text-center rounded-t-xl" style={{ background: "#3D6652" }}>
                     <span className="text-white font-bold tracking-[0.12em] text-xs uppercase block">Doro<br/>Compass</span>
                   </th>
-                  <th className="py-4 px-4 text-center rounded-t-xl" style={{ background: "#2d5242" }}>
+                  <th className="py-4 px-4 text-center rounded-t-xl" style={{ background: "#2E4E3C" }}>
                     <span className="text-white font-bold tracking-[0.12em] text-xs uppercase block">Doro<br/>Care</span>
                   </th>
                 </tr>
@@ -656,10 +656,10 @@ export default function Home() {
                     <td className="py-4 px-4 text-center" style={{ background: "rgba(255,255,255,0.04)" }}>
                       <TableCell type={row.standard} />
                     </td>
-                    <td className="py-4 px-4 text-center" style={{ background: "rgba(61,107,82,0.4)" }}>
+                    <td className="py-4 px-4 text-center" style={{ background: "rgba(61,102,82,0.4)" }}>
                       <TableCell type={row.compass} />
                     </td>
-                    <td className="py-4 px-4 text-center" style={{ background: "rgba(45,82,66,0.5)" }}>
+                    <td className="py-4 px-4 text-center" style={{ background: "rgba(46,78,60,0.5)" }}>
                       <TableCell type={row.care} />
                     </td>
                   </tr>
@@ -681,7 +681,7 @@ export default function Home() {
             </div>
           </div>
 
-          <div className="absolute left-6 bottom-0 w-48 h-48 rounded-full opacity-15" style={{ background: "radial-gradient(circle, #2d8a6e 0%, transparent 70%)" }} />
+          <div className="absolute left-6 bottom-0 w-48 h-48 rounded-full opacity-15" style={{ background: "radial-gradient(circle, #4A8C6A 0%, transparent 70%)" }} />
           <div className="absolute right-0 top-20 w-36 h-36 rounded-full opacity-10" style={{ background: ORANGE }} />
 
           <div className="flex flex-col gap-8 relative z-10 max-w-2xl mx-auto">
@@ -735,7 +735,7 @@ export default function Home() {
                 <div className="bg-white rounded-xl p-3 shadow-sm ml-auto max-w-[75%]">
                   <p className="text-xs text-gray-700">Hello! Thank you for getting in touch. Let's get started talking about your situation...</p>
                 </div>
-                <div className="rounded-xl p-3 max-w-[80%]" style={{ background: "#4a7060" }}>
+                <div className="rounded-xl p-3 max-w-[80%]" style={{ background: "#3D5245" }}>
                   <p className="text-xs text-white">I'm concerned about my son's recent hospitalization. How can you help?</p>
                 </div>
                 <div className="bg-white rounded-xl p-3 shadow-sm ml-auto max-w-[85%]">
