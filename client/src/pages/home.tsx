@@ -304,9 +304,25 @@ export default function Home() {
       </header>
 
       {/* ── HERO ── */}
-      <section style={{ background: `linear-gradient(160deg, ${DARK} 0%, ${DARK2} 100%)` }}>
-        <div className="max-w-6xl mx-auto px-6 py-16 md:py-24 grid md:grid-cols-2 gap-8 items-end">
-          <div>
+      <section className="relative overflow-hidden" style={{ background: DARK, minHeight: "600px" }}>
+        {/* Hero image — right side, fills section height */}
+        <div className="absolute right-0 top-0 bottom-0 flex items-center justify-end" style={{ width: "52%" }}>
+          <img
+            src={heroImage}
+            alt="Family using the Doro Mind app together"
+            className="h-full w-full object-contain object-right-bottom"
+            style={{ maxHeight: "640px" }}
+            data-testid="img-hero"
+          />
+        </div>
+
+        {/* Left-to-right gradient overlay — dark bg bleeds into image */}
+        <div className="absolute inset-0 pointer-events-none z-10"
+          style={{ background: `linear-gradient(to right, ${DARK} 28%, rgba(37,46,41,0.85) 45%, rgba(37,46,41,0.3) 62%, transparent 78%)` }} />
+
+        {/* Text — vertically centered within the section */}
+        <div className="relative z-20 max-w-6xl mx-auto px-6 flex items-center" style={{ minHeight: "600px" }}>
+          <div className="max-w-lg">
             <p className="text-white/70 text-lg mb-3">We partner with families to treat</p>
             <h1 className="text-white text-4xl md:text-5xl font-semibold leading-tight mb-8">
               schizophrenia, psychosis and related conditions.
@@ -316,15 +332,6 @@ export default function Home() {
               style={{ background: ORANGE }} data-testid="button-hero-cta">
               GET SUPPORT
             </a>
-          </div>
-
-          <div className="flex justify-center md:justify-end relative">
-            <img
-              src={heroImage}
-              alt="Family using the Doro Mind app together"
-              className="relative z-10 w-72 md:w-96 lg:w-[440px] object-contain drop-shadow-2xl"
-              data-testid="img-hero"
-            />
           </div>
         </div>
       </section>
