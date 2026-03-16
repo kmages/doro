@@ -186,7 +186,7 @@ export default function DoroCare() {
           </nav>
 
           <div className="hidden md:flex flex-col items-end gap-1 flex-shrink-0">
-            <a href="https://app.doromind.com/quiz" target="_blank" rel="noopener noreferrer"
+            <a href="https://app.doromind.com/start" target="_blank" rel="noopener noreferrer"
               className="px-5 py-2 rounded text-white text-sm font-semibold transition-opacity hover:opacity-90"
               style={{ background: ORANGE }} data-testid="button-get-support">
               GET SUPPORT
@@ -228,7 +228,7 @@ export default function DoroCare() {
                 )}
               </div>
             ))}
-            <a href="https://app.doromind.com/quiz" target="_blank" rel="noopener noreferrer"
+            <a href="https://app.doromind.com/start" target="_blank" rel="noopener noreferrer"
               className="px-5 py-2 rounded text-white text-sm font-semibold text-center mt-3"
               style={{ background: ORANGE }}>
               GET SUPPORT
@@ -247,7 +247,7 @@ export default function DoroCare() {
           <p className="text-white/75 text-lg leading-relaxed mb-8 max-w-2xl">
             Expert psychiatric care and family support for serious mental illness — available in New York, New Jersey, and Connecticut.
           </p>
-          <a href="https://app.doromind.com/quiz" target="_blank" rel="noopener noreferrer"
+          <a href="https://app.doromind.com/start" target="_blank" rel="noopener noreferrer"
             className="inline-block px-8 py-3 rounded text-white font-semibold text-sm transition-opacity hover:opacity-90"
             style={{ background: ORANGE }} data-testid="button-doro-care-cta">
             GET STARTED
@@ -386,7 +386,7 @@ export default function DoroCare() {
             <p className="text-base leading-relaxed mb-8" style={{ color: DARK }}>
               During your <strong>first free session</strong>, we listen to your concerns, answer your questions, and understand how we can help your family. We will then send you a membership proposal outlining the next steps.
             </p>
-            <a href="https://app.doromind.com/quiz" target="_blank" rel="noopener noreferrer"
+            <a href="https://app.doromind.com/start" target="_blank" rel="noopener noreferrer"
               className="inline-block px-8 py-3 rounded text-white font-semibold text-sm transition-opacity hover:opacity-90"
               style={{ background: ORANGE }} data-testid="button-get-started">
               GET STARTED
@@ -445,7 +445,7 @@ export default function DoroCare() {
             Our team employs clear communication, personalized care, and consistent support to ensure you are never alone in navigating the complexities of serious mental illness.
           </p>
           <div className="flex justify-center">
-            <a href="https://app.doromind.com/quiz" target="_blank" rel="noopener noreferrer"
+            <a href="https://app.doromind.com/start" target="_blank" rel="noopener noreferrer"
               className="inline-block px-8 py-3 rounded text-white font-semibold text-sm transition-opacity hover:opacity-90"
               style={{ background: ORANGE }} data-testid="button-get-started-contact">
               GET STARTED
