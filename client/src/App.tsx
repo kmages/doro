@@ -7,6 +7,7 @@ import NotFound from "@/pages/not-found";
 import Home from "@/pages/home";
 import DoroCare from "@/pages/doro-care";
 import DoroCompass from "@/pages/doro-compass";
+import Psychosis from "@/pages/conditions/psychosis";
 import { useEffect } from "react";
 import { initGA } from "./lib/analytics";
 import { useAnalytics } from "./hooks/use-analytics";
@@ -19,6 +20,7 @@ function Router() {
       <Route path="/" component={Home} />
       <Route path="/treatment-options/doro-care" component={DoroCare} />
       <Route path="/treatment-options/doro-compass" component={DoroCompass} />
+      <Route path="/conditions/psychosis" component={Psychosis} />
       <Route component={NotFound} />
     </Switch>
   );
