@@ -377,7 +377,7 @@ export default function Psychosis() {
       </section>
 
       {/* ── UNDERSTANDING ── */}
-      <section id="understanding" style={{ background: "white" }}>
+      <section id="understanding" style={{ background: "white", scrollMarginTop: "120px" }}>
         <div className="max-w-5xl mx-auto px-6 py-14 grid md:grid-cols-3 gap-12">
           <div className="md:col-span-2">
             <p className="text-xs font-bold tracking-[0.3em] uppercase mb-4" style={{ color: ORANGE }}>Understanding Psychosis</p>
@@ -405,7 +405,7 @@ export default function Psychosis() {
       </section>
 
       {/* ── SYMPTOMS ── */}
-      <section id="symptoms" style={{ background: CREAM }}>
+      <section id="symptoms" style={{ background: CREAM, scrollMarginTop: "120px" }}>
         <div className="max-w-5xl mx-auto px-6 py-14">
           <p className="text-xs font-bold tracking-[0.3em] uppercase mb-2" style={{ color: ORANGE }}>The 5 Core Symptom Domains</p>
           <h2 className="text-3xl font-semibold mb-2" style={{ color: DARK }}>Recognizing the Symptoms</h2>
@@ -426,7 +426,7 @@ export default function Psychosis() {
       </section>
 
       {/* ── STAGES ── */}
-      <section id="stages" style={{ background: DARK2 }}>
+      <section id="stages" style={{ background: DARK2, scrollMarginTop: "120px" }}>
         <div className="max-w-5xl mx-auto px-6 py-14">
           <p className="text-xs font-bold tracking-[0.3em] uppercase mb-2" style={{ color: ORANGE }}>The Journey</p>
           <h2 className="text-3xl font-semibold text-white mb-3">Stages of Psychosis</h2>
@@ -452,7 +452,7 @@ export default function Psychosis() {
       </section>
 
       {/* ── EARLY SIGNS ── */}
-      <section id="early-signs" style={{ background: "white" }}>
+      <section id="early-signs" style={{ background: "white", scrollMarginTop: "120px" }}>
         <div className="max-w-5xl mx-auto px-6 py-14">
           <p className="text-xs font-bold tracking-[0.3em] uppercase mb-2" style={{ color: ORANGE }}>What to Watch For</p>
           <h2 className="text-3xl font-semibold mb-3" style={{ color: DARK }}>Early Signs of Psychosis</h2>
@@ -476,7 +476,7 @@ export default function Psychosis() {
       </section>
 
       {/* ── CAUSES ── */}
-      <section id="causes" style={{ background: CREAM }}>
+      <section id="causes" style={{ background: CREAM, scrollMarginTop: "120px" }}>
         <div className="max-w-5xl mx-auto px-6 py-14 grid md:grid-cols-2 gap-12 items-start">
           <div>
             <p className="text-xs font-bold tracking-[0.3em] uppercase mb-2" style={{ color: ORANGE }}>Origins</p>
@@ -502,7 +502,7 @@ export default function Psychosis() {
       </section>
 
       {/* ── DIAGNOSIS ── */}
-      <section id="diagnosis" style={{ background: "white" }}>
+      <section id="diagnosis" style={{ background: "white", scrollMarginTop: "120px" }}>
         <div className="max-w-5xl mx-auto px-6 py-14">
           <p className="text-xs font-bold tracking-[0.3em] uppercase mb-2" style={{ color: ORANGE }}>Assessment</p>
           <h2 className="text-3xl font-semibold mb-4" style={{ color: DARK }}>Diagnosis of Psychosis</h2>
@@ -548,7 +548,7 @@ export default function Psychosis() {
       </section>
 
       {/* ── TREATMENT ── */}
-      <section id="treatment" style={{ background: DARK }}>
+      <section id="treatment" style={{ background: DARK, scrollMarginTop: "120px" }}>
         <div className="max-w-5xl mx-auto px-6 py-14">
           <p className="text-xs font-bold tracking-[0.3em] uppercase mb-2" style={{ color: ORANGE }}>Our Approach</p>
           <h2 className="text-3xl font-semibold text-white mb-4">Managing Psychosis</h2>
