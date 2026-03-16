@@ -1,5 +1,6 @@
 import { useState, useEffect } from "react";
 import heroImage from "@assets/Hero-image-homepage2x_1773696220635.png";
+import doroLogo from "@assets/Doro-Mind-Logo-256_1773696261328.png";
 import {
   Brain, Scale, Activity, Pill, Users, Check, X, Menu, ChevronDown,
   MapPin, Phone, ChevronLeft, ChevronRight, Heart, Shield, Clock,
@@ -13,15 +14,6 @@ const ORANGE = "#F09343";
 const CREAM = "#FCFCF4";
 const OLIVE = "#566B5E";
 
-function DoroIcon({ size = 36 }: { size?: number }) {
-  return (
-    <svg width={size} height={size} viewBox="0 0 40 40" fill="none">
-      <path d="M20 38 C10 38 2 30 2 20 C2 10 10 2 20 2 C30 2 38 10 38 20 C38 30 30 38 20 38Z" fill={DARK2} />
-      <path d="M6 26 Q13 14 20 18 Q27 14 34 26" stroke="#4A8C6A" strokeWidth="4.5" fill="none" strokeLinecap="round"/>
-      <ellipse cx="20" cy="14" rx="7" ry="5" fill={ORANGE} />
-    </svg>
-  );
-}
 
 const navLinks = [
   {
@@ -218,8 +210,8 @@ export default function Home() {
       {/* ── HEADER ── */}
       <header className="sticky top-0 z-50" style={{ background: DARK }}>
         <div className="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
-          <a href="/" className="flex items-center gap-3 flex-shrink-0" data-testid="link-logo">
-            <DoroIcon size={38} />
+          <a href="/" className="flex items-center gap-2 flex-shrink-0" data-testid="link-logo">
+            <img src={doroLogo} alt="Doro Mind" className="h-9 w-9 object-contain" />
             <span className="text-white font-bold tracking-[0.2em] text-lg uppercase">Doro Mind</span>
           </a>
 
@@ -569,7 +561,7 @@ export default function Home() {
           </div>
           <div>
             <div className="flex items-center gap-2 mb-1">
-              <DoroIcon size={26} />
+              <img src={doroLogo} alt="Doro Mind" className="h-7 w-7 object-contain" />
               <h2 className="text-2xl font-bold tracking-[0.15em] uppercase" style={{ color: DARK }}>Doro Care</h2>
             </div>
             <p className="text-sm font-semibold mb-1" style={{ color: OLIVE }}>Available in NY, NJ, CT &amp; CA</p>
@@ -595,7 +587,7 @@ export default function Home() {
         <div className="max-w-5xl mx-auto px-6 py-16 grid md:grid-cols-2 gap-12 items-center">
           <div>
             <div className="flex items-center gap-2 mb-1">
-              <DoroIcon size={26} />
+              <img src={doroLogo} alt="Doro Mind" className="h-7 w-7 object-contain" />
               <h2 className="text-2xl font-bold tracking-[0.15em] uppercase" style={{ color: DARK }}>Doro Compass</h2>
             </div>
             <p className="text-gray-600 text-sm mb-1">Navigation, answers, and direction when you need it.</p>
@@ -725,7 +717,7 @@ export default function Home() {
               </div>
               <div className="flex-1 h-full p-3 flex flex-col gap-2" style={{ background: "#f5f5f5" }}>
                 <div className="flex items-center gap-2 bg-white rounded-xl p-2 shadow-sm">
-                  <DoroIcon size={20} />
+                  <img src={doroLogo} alt="Doro Mind" className="h-5 w-5 object-contain" />
                   <span className="text-xs font-semibold" style={{ color: DARK }}>Doro Mind</span>
                 </div>
                 <div className="bg-white rounded-xl p-3 shadow-sm ml-auto max-w-[75%]">
@@ -856,8 +848,8 @@ export default function Home() {
         <div className="max-w-6xl mx-auto px-6 py-16">
           <div className="grid md:grid-cols-3 gap-12 mb-12">
             <div>
-              <div className="flex items-center gap-3 mb-4">
-                <DoroIcon size={38} />
+              <div className="flex items-center gap-2 mb-4">
+                <img src={doroLogo} alt="Doro Mind" className="h-9 w-9 object-contain" />
                 <span className="text-white font-bold tracking-[0.2em] text-lg uppercase">Doro Mind</span>
               </div>
               <p className="text-white/80 text-sm font-semibold leading-snug mb-4">Take the First Step Towards<br />Hope and Stability</p>
