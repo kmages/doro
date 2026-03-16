@@ -3,6 +3,10 @@
 ## Overview
 This is the DoroMind.com marketing website. DoroMind is a mental health service provider that partners with families to treat schizophrenia, bipolar, and related brain disorders.
 
+## Pages
+- `/` — Home (full landing page)
+- `/treatment-options/doro-care` — Doro Care sub-page (complete, from PDF content)
+
 ## Current State
 The website is a full marketing landing page with all sections matching the approved design:
 - Header with sticky navigation (Treatment Options, Conditions, Resources, For Providers, About Doro Mind) + GET SUPPORT / BOOK A CALL CTAs
