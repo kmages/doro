@@ -456,9 +456,10 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ── MEDICAL DIRECTOR ── */}
+      {/* ── MEET OUR TEAM (Medical Director + Founders grouped) ── */}
       <section className="bg-white">
-        <div className="max-w-5xl mx-auto px-6 pb-16 grid md:grid-cols-2 gap-12 items-center">
+        {/* Medical Director */}
+        <div className="max-w-5xl mx-auto px-6 pb-16 pt-16 grid md:grid-cols-2 gap-12 items-center">
           <div>
             <p className="text-xs font-bold tracking-[0.3em] uppercase mb-2" style={{ color: OLIVE, opacity: 0.5 }}>Meet Our Medical Director</p>
             <h2 className="text-3xl font-semibold mb-4" style={{ color: DARK }}>Robert Laitman, MD</h2>
@@ -476,34 +477,37 @@ export default function Home() {
             </div>
           </div>
         </div>
-      </section>
 
-      {/* ── FOUNDERS ── */}
-      <section style={{ background: DARK2 }}>
+        {/* Divider */}
+        <div className="max-w-5xl mx-auto px-6">
+          <div className="border-t border-gray-100" />
+        </div>
+
+        {/* Founders */}
         <div className="max-w-5xl mx-auto px-6 py-16 grid md:grid-cols-2 gap-12 items-center">
           <div className="flex justify-center">
-            <div className="w-64 h-64 rounded-full overflow-hidden" style={{ background: "linear-gradient(135deg, #3D5245 0%, #3D5245 100%)" }}>
+            <div className="w-64 h-64 rounded-full overflow-hidden" style={{ background: "linear-gradient(135deg, #e8e0d4 0%, #d4c8b8 100%)" }}>
               <div className="w-full h-full rounded-full flex items-center justify-center">
-                <Users size={64} color="rgba(255,255,255,0.3)" strokeWidth={1} />
+                <Users size={64} color="rgba(61,82,69,0.3)" strokeWidth={1} />
               </div>
             </div>
           </div>
           <div>
-            <p className="text-xs font-bold tracking-[0.3em] uppercase mb-2 opacity-40 text-white">Meet Our Founders</p>
-            <h2 className="text-3xl font-semibold text-white mb-3">Growing from a lived experience.</h2>
-            <p className="text-white/70 text-sm mb-4">Beyond expertise, there's empathy.</p>
-            <p className="text-white/80 text-sm leading-relaxed mb-2">
+            <p className="text-xs font-bold tracking-[0.3em] uppercase mb-2" style={{ color: OLIVE, opacity: 0.5 }}>Meet Our Founders</p>
+            <h2 className="text-3xl font-semibold mb-3" style={{ color: DARK }}>Growing from a lived experience.</h2>
+            <p className="text-sm mb-4" style={{ color: OLIVE }}>Beyond expertise, there's empathy.</p>
+            <p className="text-gray-600 text-sm leading-relaxed mb-2">
               Brady and Mimi founded Doro Mind with over 38 years in healthcare tech and a shared understanding of mental health recovery — both having supported their siblings. This firsthand understanding fuels our mission.
             </p>
-            <p className="text-white font-semibold text-sm mb-6">To close the gap in accessible, effective, and truly compassionate care.</p>
+            <p className="text-sm font-semibold mb-6" style={{ color: DARK }}>To close the gap in accessible, effective, and truly compassionate care.</p>
             <div className="grid grid-cols-2 gap-4 mb-6">
               <div>
-                <p className="text-white/90 text-sm font-medium">Mimi Liu</p>
-                <p className="text-white/50 text-xs">Co-founder</p>
+                <p className="text-sm font-medium" style={{ color: DARK }}>Mimi Liu</p>
+                <p className="text-xs" style={{ color: OLIVE }}>Co-founder</p>
               </div>
               <div>
-                <p className="text-white/90 text-sm font-medium">Brady Richards</p>
-                <p className="text-white/50 text-xs">Co-founder</p>
+                <p className="text-sm font-medium" style={{ color: DARK }}>Brady Richards</p>
+                <p className="text-xs" style={{ color: OLIVE }}>Co-founder</p>
               </div>
             </div>
             <a href="#" className="text-sm font-bold tracking-wide uppercase hover:underline"
