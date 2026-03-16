@@ -304,25 +304,11 @@ export default function Home() {
       </header>
 
       {/* ── HERO ── */}
-      <section className="relative overflow-hidden" style={{ background: DARK, minHeight: "600px" }}>
-        {/* Hero image — right side, fills section height */}
-        <div className="absolute right-0 top-0 bottom-0 flex items-center justify-end" style={{ width: "52%" }}>
-          <img
-            src={heroImage}
-            alt="Family using the Doro Mind app together"
-            className="h-full w-full object-contain object-right-bottom"
-            style={{ maxHeight: "640px" }}
-            data-testid="img-hero"
-          />
-        </div>
+      <section className="relative overflow-hidden" style={{ background: DARK }}>
+        <div className="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-0 items-center" style={{ minHeight: "600px" }}>
 
-        {/* Left-to-right gradient overlay — dark bg bleeds into image */}
-        <div className="absolute inset-0 pointer-events-none z-10"
-          style={{ background: `linear-gradient(to right, ${DARK} 28%, rgba(37,46,41,0.85) 45%, rgba(37,46,41,0.3) 62%, transparent 78%)` }} />
-
-        {/* Text — vertically centered within the section */}
-        <div className="relative z-20 max-w-6xl mx-auto px-6 flex items-center" style={{ minHeight: "600px" }}>
-          <div className="max-w-lg">
+          {/* Left: text — vertically centered */}
+          <div className="relative z-10 py-16">
             <p className="text-white/70 text-lg mb-3">We partner with families to treat</p>
             <h1 className="text-white text-4xl md:text-5xl font-semibold leading-tight mb-8">
               schizophrenia, psychosis and related conditions.
@@ -333,6 +319,21 @@ export default function Home() {
               GET SUPPORT
             </a>
           </div>
+
+          {/* Right: image — right edge aligned with container boundary */}
+          <div className="relative flex items-end justify-end self-stretch">
+            {/* Gradient blending left edge of image into dark bg */}
+            <div className="absolute inset-y-0 left-0 w-32 pointer-events-none z-10"
+              style={{ background: `linear-gradient(to right, ${DARK}, transparent)` }} />
+            <img
+              src={heroImage}
+              alt="Family using the Doro Mind app together"
+              className="relative w-full object-contain object-bottom"
+              style={{ maxHeight: "600px" }}
+              data-testid="img-hero"
+            />
+          </div>
+
         </div>
       </section>
 
