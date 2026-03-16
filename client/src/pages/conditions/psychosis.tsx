@@ -1,6 +1,7 @@
 import { useState } from "react";
 import doroLogo from "@assets/Doro-Mind-Logo-256_1773696261328.png";
 import { Menu, ChevronDown, ChevronRight, MapPin, Phone, Plus, Minus } from "lucide-react";
+import { useSEO } from "@/hooks/use-seo";
 
 const DARK = "#252E29";
 const DARK2 = "#2A3730";
@@ -230,6 +231,7 @@ function AccordionItem({ domain, isOpen, onToggle }: {
       <button
         className="w-full flex items-center justify-between py-5 text-left gap-4 group"
         onClick={onToggle}
+        aria-expanded={isOpen}
         data-testid={`accordion-${domain.title.toLowerCase().replace(/\s+/g, '-')}`}>
         <span className="text-base font-semibold" style={{ color: DARK }}>{domain.title}</span>
         <span className="w-7 h-7 rounded-full flex items-center justify-center flex-shrink-0 transition-colors"
@@ -239,7 +241,12 @@ function AccordionItem({ domain, isOpen, onToggle }: {
             : <Plus size={13} color="white" strokeWidth={2.5} />}
         </span>
       </button>
-      {isOpen && (
+      {/* Content always in the DOM for search engine indexing — CSS only controls visibility */}
+      <div style={{
+        maxHeight: isOpen ? "2000px" : "0",
+        overflow: "hidden",
+        transition: "max-height 0.35s ease",
+      }}>
         <div className="pb-6">
           <p className="text-sm leading-relaxed mb-5" style={{ color: OLIVE }}>{domain.intro}</p>
           <div className="grid sm:grid-cols-2 gap-3">
@@ -251,12 +258,20 @@ function AccordionItem({ domain, isOpen, onToggle }: {
             ))}
           </div>
         </div>
-      )}
+      </div>
     </div>
   );
 }
 
 export default function Psychosis() {
+  useSEO({
+    title: "Psychosis: Symptoms, Causes, Stages & Treatment | Doro Mind",
+    description: "Learn about psychosis — including delusions, hallucinations, disorganized thinking, early warning signs, stages, causes, and evidence-based treatment options. Expert care from Doro Mind.",
+    canonical: "https://doromind.com/conditions/psychosis",
+    ogTitle: "Understanding Psychosis | Doro Mind",
+    ogDescription: "Expert information on psychosis symptoms, causes, stages, and treatment — from the clinical team at Doro Mind.",
+  });
+
   const [activeDropdown, setActiveDropdown] = useState<string | null>(null);
   const [mobileOpen, setMobileOpen] = useState(false);
   const [mobileExpanded, setMobileExpanded] = useState<string | null>(null);

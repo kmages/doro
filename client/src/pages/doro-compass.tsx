@@ -1,5 +1,6 @@
 import { useState } from "react";
 import doroLogo from "@assets/Doro-Mind-Logo-256_1773696261328.png";
+import { useSEO } from "@/hooks/use-seo";
 import { Check, Menu, ChevronDown, MapPin, Phone, Compass } from "lucide-react";
 
 const DARK = "#252E29";
@@ -115,6 +116,14 @@ const whobenefits = [
 ];
 
 export default function DoroCompass() {
+  useSEO({
+    title: "Doro Compass | Nationwide SMI Guidance & Family Support | Doro Mind",
+    description: "Doro Compass offers expert guidance, care coordination, and family support for serious mental illness anywhere in the U.S. Get help navigating schizophrenia, bipolar disorder, Clozapine, and more.",
+    canonical: "https://doromind.com/treatment-options/doro-compass",
+    ogTitle: "Doro Compass | SMI Guidance Nationwide | Doro Mind",
+    ogDescription: "Expert guidance and steady support for families navigating serious mental illness — available anywhere in the U.S.",
+  });
+
   const [activeDropdown, setActiveDropdown] = useState<string | null>(null);
   const [mobileOpen, setMobileOpen] = useState(false);
   const [mobileExpanded, setMobileExpanded] = useState<string | null>(null);

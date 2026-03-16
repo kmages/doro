@@ -1,4 +1,5 @@
 import { useState, useEffect } from "react";
+import { useSEO } from "@/hooks/use-seo";
 import heroImage from "@assets/Hero-image-homepage2x_1773696220635.png";
 import doroLogo from "@assets/Doro-Mind-Logo-256_1773696261328.png";
 import {
@@ -188,6 +189,14 @@ function TableCell({ type }: { type: string }) {
 }
 
 export default function Home() {
+  useSEO({
+    title: "Doro Mind | Treatment for Schizophrenia, Bipolar & Psychosis",
+    description: "Doro Mind partners with families to treat schizophrenia, psychosis, bipolar disorder, and related serious mental illnesses. Expert psychiatric care in NY, NJ, CT — plus nationwide virtual support.",
+    canonical: "https://doromind.com/",
+    ogTitle: "Doro Mind | Mental Health Treatment for Families",
+    ogDescription: "Expert psychiatric care and family support for serious mental illness — serving NY, NJ, CT with virtual support nationwide.",
+  });
+
   const [mobileOpen, setMobileOpen] = useState(false);
   const [mobileExpanded, setMobileExpanded] = useState<string | null>(null);
   const [activeDropdown, setActiveDropdown] = useState<string | null>(null);

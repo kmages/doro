@@ -1,5 +1,6 @@
 import { useState } from "react";
 import doroLogo from "@assets/Doro-Mind-Logo-256_1773696261328.png";
+import { useSEO } from "@/hooks/use-seo";
 import {
   Check, Menu, ChevronDown, MapPin, Phone, Users
 } from "lucide-react";
@@ -140,6 +141,14 @@ const testimonials = [
 ];
 
 export default function DoroCare() {
+  useSEO({
+    title: "Doro Care | Psychiatric Treatment for Serious Mental Illness | Doro Mind",
+    description: "Doro Care provides expert psychiatric evaluation, medication management, and Clozapine treatment for schizophrenia, bipolar disorder, and psychosis in New York, New Jersey, and Connecticut.",
+    canonical: "https://doromind.com/treatment-options/doro-care",
+    ogTitle: "Doro Care | Expert SMI Treatment | Doro Mind",
+    ogDescription: "Personalized psychiatric care and family support for serious mental illness in NY, NJ, and CT.",
+  });
+
   const [activeDropdown, setActiveDropdown] = useState<string | null>(null);
   const [mobileOpen, setMobileOpen] = useState(false);
   const [mobileExpanded, setMobileExpanded] = useState<string | null>(null);
