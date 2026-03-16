@@ -4,7 +4,7 @@ import doroLogo from "@assets/Doro-Mind-Logo-256_1773696261328.png";
 import {
   Brain, Scale, Activity, Pill, Users, Check, X, Menu, ChevronDown,
   MapPin, Phone, ChevronLeft, ChevronRight, Heart, Shield, Clock,
-  Star, Info
+  Star, Info, Compass
 } from "lucide-react";
 
 const DARK = "#252E29";
@@ -360,22 +360,25 @@ export default function Home() {
 
       {/* ── WE OFFER ── */}
       <section style={{ background: CREAM }}>
-        <div className="max-w-5xl mx-auto px-6 pb-16">
-          <div className="relative inline-block mb-10 w-full text-center">
-            <div className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-24 h-24 rounded-full opacity-20" style={{ background: ORANGE }} />
-            <h2 className="relative z-10 text-2xl font-medium" style={{ color: DARK }}>We Offer</h2>
+        <div className="max-w-6xl mx-auto px-6 py-16 grid md:grid-cols-4 gap-8 items-start">
+          <div className="relative">
+            <h2 className="text-3xl font-semibold relative z-10" style={{ color: DARK }}>We Offer</h2>
           </div>
-          <div className="grid md:grid-cols-2 gap-0 text-center">
-            <div className="py-8 px-10 border-r border-[#d0cbc0]">
-              <h3 className="text-2xl font-bold tracking-[0.15em] uppercase mb-3" style={{ color: DARK }}>Doro Care</h3>
-              <p className="text-sm" style={{ color: OLIVE }}>Full psychiatric treatment team including medication management.</p>
-              <p className="text-xs mt-1 font-medium" style={{ color: OLIVE }}>Available in NY, NJ, CT and CA</p>
-            </div>
-            <div className="py-8 px-10">
-              <h3 className="text-2xl font-bold tracking-[0.15em] uppercase mb-3" style={{ color: DARK }}>Doro Compass</h3>
-              <p className="text-sm" style={{ color: OLIVE }}>Expert guidance, family support and care coordination.</p>
-              <p className="text-xs mt-1 font-medium" style={{ color: OLIVE }}>Available nationwide</p>
-            </div>
+          <div className="md:col-span-3 grid grid-cols-2 gap-6">
+            {[
+              { icon: Heart, label: "Doro Care", sub: "Available in NY, NJ, CT & CA" },
+              { icon: Compass, label: "Doro Compass", sub: "Available nationwide" },
+            ].map(({ icon: Icon, label, sub }) => (
+              <div key={label} className="flex flex-col items-center gap-3 text-center" data-testid={`item-offer-${label.replace(/\s+/g, '-').toLowerCase()}`}>
+                <div className="w-16 h-16 rounded-full flex items-center justify-center" style={{ background: DARK2 }}>
+                  <Icon size={26} color="white" strokeWidth={1.5} />
+                </div>
+                <div>
+                  <span className="text-sm font-semibold block" style={{ color: DARK }}>{label}</span>
+                  <span className="text-xs mt-0.5 block" style={{ color: OLIVE }}>{sub}</span>
+                </div>
+              </div>
+            ))}
           </div>
         </div>
       </section>
