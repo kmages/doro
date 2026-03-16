@@ -254,7 +254,7 @@ export default function Home() {
               style={{ background: ORANGE }} data-testid="button-get-support">
               GET SUPPORT
             </a>
-            <a href="https://app.doromind.com" target="_blank" rel="noopener noreferrer"
+            <a href="https://go.doromind.com/welcome-call" target="_blank" rel="noopener noreferrer"
               className="text-xs font-semibold tracking-wide transition-opacity hover:opacity-80"
               style={{ color: ORANGE }} data-testid="link-book-call">
               BOOK A CALL &rsaquo;
@@ -447,7 +447,7 @@ export default function Home() {
             <div className="flex-1 h-px bg-gray-200" />
           </div>
           <p className="text-gray-500 mb-6">Our experts specialize in complex situations.</p>
-          <a href="https://app.doromind.com" target="_blank" rel="noopener noreferrer"
+          <a href="https://go.doromind.com/welcome-call" target="_blank" rel="noopener noreferrer"
             className="text-sm font-bold tracking-wide uppercase hover:underline block mb-4"
             style={{ color: ORANGE }} data-testid="link-explore-steps">
             EXPLORE YOUR NEXT STEPS &rsaquo;

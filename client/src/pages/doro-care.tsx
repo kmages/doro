@@ -191,7 +191,7 @@ export default function DoroCare() {
               style={{ background: ORANGE }} data-testid="button-get-support">
               GET SUPPORT
             </a>
-            <a href="https://app.doromind.com" target="_blank" rel="noopener noreferrer"
+            <a href="https://go.doromind.com/welcome-call" target="_blank" rel="noopener noreferrer"
               className="text-xs font-semibold tracking-wide transition-opacity hover:opacity-80"
               style={{ color: ORANGE }} data-testid="link-book-call">
               BOOK A CALL &rsaquo;
