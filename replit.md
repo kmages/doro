@@ -6,6 +6,9 @@ This is the DoroMind.com marketing website. DoroMind is a mental health service 
 ## Pages
 - `/` — Home (full landing page)
 - `/treatment-options/doro-care` — Doro Care sub-page (complete, from PDF content)
+- `/treatment-options/doro-compass` — Doro Compass sub-page (complete)
+- `/conditions/psychosis` — Psychosis conditions page (complete, editorial layout with accordion, stage timeline, tag cloud)
+- `/about/story` — Our Story brand/about page (complete, from PDF content)
 
 ## Current State
 The website is a full marketing landing page with all sections matching the approved design:

@@ -52,6 +52,7 @@ const navLinks = [
     label: "About Doro Mind",
     href: "#",
     children: [
+      { label: "Our Story", href: "/about/story" },
       { label: "Our Medical Director", href: "/about/medical-director" },
       { label: "The Doro Team", href: "/about/team" },
       { label: "Our Founders", href: "/about/founders" },
