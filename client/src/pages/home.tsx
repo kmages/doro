@@ -74,20 +74,20 @@ const testimonials = [
     name: "Patient, NYC",
   },
   {
-    quote: "After years of struggling to find the right care for my son, Doro Mind completely changed our lives. Their expertise in Clozapine management and their genuine compassion gave our family hope we didn't think was possible.",
-    name: "Parent of Patient",
-  },
-  {
-    quote: "The team at Doro Mind truly understands what it means to live with serious mental illness. They treat you as a whole person, not just a diagnosis. The family involvement piece has been transformational for us.",
+    quote: "The support and care from the Doromind Team has been so valuable to our family. After five years of hitting so many obstacles and brick walls, we finally feel like there is hope for our son.",
     name: "Family Member",
   },
   {
-    quote: "I was skeptical at first — we had been through so many providers. But Doro Compass helped us navigate the system and finally get the right medications. The care guide is always there when we need them.",
-    name: "Caregiver",
+    quote: "Doro mind was the first real human care that we received since we were plunged into this tragedy. We had been hitting every wall with lack of communication and lack of availability and resources. We were so alone and clueless. We so appreciate being able to speak with knowledgeable, hopeful, caring people who infused hope into the situation. We are so grateful.",
+    name: "Family Member",
   },
   {
-    quote: "What sets Doro Mind apart is their willingness to tackle the most complex cases. They didn't give up when other providers did. The EASE protocol for Clozapine management is unlike anything else available.",
-    name: "Family Member, NJ",
+    quote: "The Doromind team is very knowledgeable about schizophrenia, medications and the many challenges that come along with this condition. It has been invaluable having a team to provide advice on a more in-depth basis than is usually available for our loved ones.",
+    name: "Family Member",
+  },
+  {
+    quote: "The staff are not only Clozapine experts but kind, compassionate, and accessible. The support groups and resources are wonderful. The only issue is that some providers don't want to work with Doro Mind (or disregard their input when they do connect).",
+    name: "Family Member",
   },
 ];
 
