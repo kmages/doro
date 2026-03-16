@@ -314,7 +314,7 @@ export default function Home() {
       </header>
 
       {/* ── HERO ── */}
-      <section className="relative overflow-hidden" style={{ background: DARK }}>
+      <section className="relative overflow-hidden" style={{ background: `linear-gradient(180deg, ${DARK} 0%, ${MID} 50%, ${DARK} 100%)` }}>
         <div className="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-0 items-center" style={{ minHeight: "600px" }}>
 
           {/* Left: text — vertically centered */}
@@ -391,7 +391,7 @@ export default function Home() {
       </section>
 
       {/* ── TESTIMONIALS ── */}
-      <section style={{ background: DARK2 }}>
+      <section style={{ background: `linear-gradient(180deg, ${DARK2} 0%, ${DARK} 100%)` }}>
         <div className="max-w-5xl mx-auto px-6 py-16">
           <div className="grid md:grid-cols-3 gap-10 items-center">
             <div>
@@ -432,7 +432,7 @@ export default function Home() {
       </section>
 
       {/* ── STATS ── */}
-      <section style={{ background: DARK2 }}>
+      <section style={{ background: `linear-gradient(180deg, ${DARK} 0%, ${DARK2} 100%)` }}>
         <div className="max-w-5xl mx-auto px-6 pb-16 grid md:grid-cols-3 gap-10 text-center">
           {stats.map(({ value, desc, icon: Icon }) => (
             <div key={value} className="flex flex-col items-center gap-4">
@@ -649,7 +649,7 @@ export default function Home() {
       </section>
 
       {/* ── THE DORO MIND DIFFERENCE ── */}
-      <section style={{ background: DARK2 }}>
+      <section style={{ background: `linear-gradient(180deg, ${DARK2} 0%, ${MID} 50%, ${DARK2} 100%)` }}>
         <div className="max-w-5xl mx-auto px-6 py-16">
           <div className="text-center mb-10">
             <h2 className="text-3xl font-semibold text-white mb-2">The Doro Mind Difference</h2>
@@ -693,7 +693,7 @@ export default function Home() {
       </section>
 
       {/* ── HOW IT WORKS ── */}
-      <section style={{ background: DARK }}>
+      <section style={{ background: `linear-gradient(180deg, ${DARK2} 0%, ${DARK} 100%)` }}>
         <div className="max-w-5xl mx-auto px-6 py-16 relative">
           <div className="text-center mb-12">
             <div className="flex items-center gap-4 justify-center">
@@ -724,7 +724,7 @@ export default function Home() {
       </section>
 
       {/* ── APP DOWNLOAD ── */}
-      <section style={{ background: MID }}>
+      <section style={{ background: `linear-gradient(180deg, ${DARK} 0%, ${MID} 50%, ${DARK2} 100%)` }}>
         <div className="max-w-5xl mx-auto px-6 py-16 grid md:grid-cols-2 gap-12 items-center">
           <div>
             <h2 className="text-3xl font-semibold text-white mb-3 leading-snug">
@@ -878,7 +878,7 @@ export default function Home() {
       </section>
 
       {/* ── FOOTER ── */}
-      <footer style={{ background: DARK }}>
+      <footer style={{ background: `linear-gradient(180deg, ${DARK2} 0%, ${DARK} 40%)` }}>
         <div className="max-w-6xl mx-auto px-6 py-16">
           <div className="grid md:grid-cols-3 gap-12 mb-12">
             <div>
