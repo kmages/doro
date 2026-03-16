@@ -444,22 +444,13 @@ export default function DoroCare() {
           <p className="text-base leading-relaxed mb-8" style={{ color: OLIVE }}>
             Our team employs clear communication, personalized care, and consistent support to ensure you are never alone in navigating the complexities of serious mental illness.
           </p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
-            <a href="tel:8885353676"
-              className="inline-flex items-center gap-2 px-8 py-3 rounded text-white font-semibold text-sm transition-opacity hover:opacity-90"
-              style={{ background: DARK2 }} data-testid="button-call-us">
-              <Phone size={16} />
-              (888) 535-3676
-            </a>
+          <div className="flex justify-center">
             <a href="https://app.doromind.com/quiz" target="_blank" rel="noopener noreferrer"
               className="inline-block px-8 py-3 rounded text-white font-semibold text-sm transition-opacity hover:opacity-90"
-              style={{ background: ORANGE }} data-testid="button-request-consultation">
-              REQUEST A CONSULTATION
+              style={{ background: ORANGE }} data-testid="button-get-started-contact">
+              GET STARTED
             </a>
           </div>
-          <p className="text-sm mt-6" style={{ color: OLIVE }}>
-            Or text <strong style={{ color: DARK }}>&ldquo;hello&rdquo;</strong> to (888) 535-3676 to get started.
-          </p>
         </div>
       </section>
 
