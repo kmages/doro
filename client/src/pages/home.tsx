@@ -390,8 +390,15 @@ export default function Home() {
             <div className="md:col-span-2 relative">
               <div className="rounded-xl p-8 relative overflow-hidden" style={{ background: MID }}>
                 <div className="text-5xl font-serif mb-4 leading-none" style={{ color: ORANGE }}>&ldquo;</div>
-                <p className="text-white/90 text-sm leading-relaxed mb-6">{testimonials[testimonialIdx].quote}</p>
-                <p className="text-white/60 text-xs font-medium">— {testimonials[testimonialIdx].name}</p>
+                {/* All quotes stacked in same grid cell — box stays the height of the longest one */}
+                <div style={{ display: "grid" }}>
+                  {testimonials.map((t, i) => (
+                    <div key={i} style={{ gridArea: "1/1", visibility: i === testimonialIdx ? "visible" : "hidden" }}>
+                      <p className="text-white/90 text-sm leading-relaxed mb-6">{t.quote}</p>
+                      <p className="text-white/60 text-xs font-medium">— {t.name}</p>
+                    </div>
+                  ))}
+                </div>
               </div>
               <div className="flex items-center gap-4 mt-5 justify-between">
                 <button onClick={prevTestimonial} className="w-9 h-9 rounded-full flex items-center justify-center border border-white/20 text-white hover:bg-white/10 transition-colors" data-testid="button-testimonial-prev">
