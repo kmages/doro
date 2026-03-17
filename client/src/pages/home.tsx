@@ -174,8 +174,11 @@ export default function Home() {
       <SiteHeader />
 
       {/* ── HERO ── */}
-      <section className="relative overflow-hidden" style={{ background: `linear-gradient(180deg, ${DARK} 0%, ${MID} 50%, ${DARK} 100%)` }}>
-        <div className="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-0 items-center" style={{ minHeight: "600px" }}>
+      <section className="relative overflow-hidden" style={{ background: DARK }}>
+        {/* Subtle radial glow on the image side for depth */}
+        <div className="absolute inset-0 pointer-events-none"
+          style={{ background: `radial-gradient(ellipse 55% 80% at 75% 50%, ${MID} 0%, transparent 70%)` }} />
+        <div className="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-0 items-center relative" style={{ minHeight: "600px" }}>
 
           {/* Left: text — vertically centered */}
           <div className="relative z-10 py-16">
@@ -190,11 +193,8 @@ export default function Home() {
             </a>
           </div>
 
-          {/* Right: image — right edge aligned with container boundary */}
+          {/* Right: hero image with transparent background — sits cleanly on dark bg */}
           <div className="relative flex items-end justify-end self-stretch">
-            {/* Gradient blending left edge of image into dark bg */}
-            <div className="absolute inset-y-0 left-0 w-32 pointer-events-none z-10"
-              style={{ background: `linear-gradient(to right, ${DARK}, transparent)` }} />
             <img
               src={heroImage}
               alt="Family using the Doro Mind app together"
