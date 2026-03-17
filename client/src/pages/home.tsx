@@ -44,7 +44,6 @@ const navLinks = [
       { label: "Our Story", href: "/about/story" },
       { label: "Our Clinical Director", href: "/about/medical-director" },
       { label: "The Doro Team", href: "/about/team" },
-      { label: "Our Founders", href: "/about/founders" },
       { label: "Careers", href: "/about/careers" },
     ],
   },
@@ -459,7 +458,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ── MEET OUR TEAM (Clinical Director + Founders grouped) ── */}
+      {/* ── MEET OUR CLINICAL DIRECTOR ── */}
       <section className="bg-white">
         {/* Clinical Director */}
         <div className="max-w-5xl mx-auto px-6 pb-16 pt-16 grid md:grid-cols-2 gap-12 items-center">
@@ -485,45 +484,6 @@ export default function Home() {
           </div>
         </div>
 
-        {/* Divider */}
-        <div className="max-w-4xl mx-auto px-6">
-          <div className="border-t" style={{ borderColor: "rgba(86,107,94,0.12)" }} />
-        </div>
-
-        {/* Founders */}
-        <div className="max-w-5xl mx-auto px-6 py-16 grid md:grid-cols-2 gap-12 items-center">
-          <div className="flex justify-center">
-            <div className="w-64 h-64 rounded-full overflow-hidden shadow-lg" style={{ background: "linear-gradient(135deg, #e8e0d4 0%, #d4c8b8 100%)" }}>
-              <div className="w-full h-full rounded-full flex items-center justify-center">
-                <Users size={64} color="rgba(61,82,69,0.3)" strokeWidth={1} />
-              </div>
-            </div>
-          </div>
-          <div>
-            <p className="text-xs font-bold tracking-[0.3em] uppercase mb-3" style={{ color: ORANGE }}>Meet Our Founders</p>
-            <h2 className="text-4xl md:text-5xl mb-2" style={{ fontFamily: "'PT Serif', serif", color: DARK, fontWeight: 400 }}>Growing from a</h2>
-            <h2 className="text-4xl md:text-5xl italic mb-4" style={{ fontFamily: "'PT Serif', serif", color: DARK, fontWeight: 400 }}>lived experience.</h2>
-            <p className="text-sm italic mb-5 pl-4 border-l-2" style={{ color: OLIVE, borderColor: ORANGE }}>&ldquo;Beyond expertise, there's empathy.&rdquo;</p>
-            <p className="text-sm leading-relaxed mb-2" style={{ color: OLIVE }}>
-              Brady and Mimi founded Doro Mind with over 38 years in healthcare tech and a shared understanding of mental health recovery — both having supported their siblings. This firsthand understanding fuels our mission.
-            </p>
-            <p className="text-sm font-semibold mb-6" style={{ color: DARK }}>To close the gap in accessible, effective, and truly compassionate care.</p>
-            <div className="grid grid-cols-2 gap-6 mb-6">
-              <div className="flex flex-col gap-0.5">
-                <p className="text-base font-semibold" style={{ fontFamily: "'PT Serif', serif", color: DARK }}>Mimi Liu</p>
-                <p className="text-xs font-semibold tracking-[0.15em] uppercase" style={{ color: ORANGE }}>Co-founder</p>
-              </div>
-              <div className="flex flex-col gap-0.5">
-                <p className="text-base font-semibold" style={{ fontFamily: "'PT Serif', serif", color: DARK }}>Brady Richards</p>
-                <p className="text-xs font-semibold tracking-[0.15em] uppercase" style={{ color: ORANGE }}>Co-founder</p>
-              </div>
-            </div>
-            <a href="/about/story" className="text-sm font-bold tracking-wide uppercase hover:underline"
-              style={{ color: ORANGE }} data-testid="link-meet-founders">
-              MEET OUR FOUNDERS &rsaquo;
-            </a>
-          </div>
-        </div>
       </section>
 
       {/* ── FEATURE PILLARS ── */}
