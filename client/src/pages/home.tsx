@@ -4,6 +4,7 @@ import SiteHeader, { navLinks } from "@/components/SiteHeader";
 import heroImage from "@assets/Hero-image-homepage2x_1773696220635.png";
 import doroLogo from "@assets/Doro-Mind-Logo-256_1773696261328.png";
 import drLaitman from "@assets/Dr._Rob_Laitman_1773788577208.jpg";
+import doroCareImg from "@assets/Group-2392_1773790993654.png";
 import {
   Brain, Scale, Activity, Pill, Users, Check, X,
   MapPin, Phone, ChevronLeft, ChevronRight, ChevronDown, Heart, Shield, Clock,
@@ -447,11 +448,7 @@ export default function Home() {
       <section className="bg-white">
         <div className="max-w-5xl mx-auto px-6 py-16 grid md:grid-cols-2 gap-12 items-center">
           <div className="flex justify-center">
-            <div className="w-64 h-64 rounded-full overflow-hidden" style={{ background: "radial-gradient(circle, #f0c080 0%, #e8956a 60%, #c87040 100%)" }}>
-              <div className="w-full h-full flex items-center justify-center">
-                <div className="w-40 h-40 rounded-full" style={{ background: "linear-gradient(135deg, rgba(45,74,56,0.6) 0%, rgba(45,74,56,0.2) 100%)" }} />
-              </div>
-            </div>
+            <img src={doroCareImg} alt="Doro Care clinical team" className="w-72 h-72 object-contain" />
           </div>
           <div>
             <div className="flex items-center gap-2 mb-1">

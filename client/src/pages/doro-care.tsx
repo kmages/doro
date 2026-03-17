@@ -1,6 +1,7 @@
 import { useState } from "react";
 import SiteHeader, { navLinks } from "@/components/SiteHeader";
 import doroLogo from "@assets/Doro-Mind-Logo-256_1773696261328.png";
+import doroCareImg from "@assets/Group-2392_1773790993654.png";
 import { useSEO } from "@/hooks/use-seo";
 import {
   Check, MapPin, Phone, Users
@@ -167,9 +168,7 @@ export default function DoroCare() {
             </p>
           </div>
           <div className="flex justify-center">
-            <div className="w-64 h-64 rounded-full flex items-center justify-center" style={{ background: MID }}>
-              <Users size={72} color="rgba(255,255,255,0.2)" strokeWidth={1} />
-            </div>
+            <img src={doroCareImg} alt="Doro Care clinical team" className="w-80 h-80 object-contain" />
           </div>
         </div>
       </section>
