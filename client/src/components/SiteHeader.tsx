@@ -47,8 +47,9 @@ export default function SiteHeader() {
       <div className="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between gap-6">
 
         {/* Logo */}
-        <a href="/" className="flex-shrink-0" data-testid="link-logo">
-          <img src={doroLogo} alt="Doro Mind" className="h-7 w-auto" />
+        <a href="/" className="flex items-center gap-2 flex-shrink-0" data-testid="link-logo">
+          <img src={doroLogo} alt="Doro Mind" className="h-9 w-9 object-contain" />
+          <span className="text-white font-bold tracking-[0.2em] text-lg uppercase">Doro Mind</span>
         </a>
 
         {/* Desktop nav */}
