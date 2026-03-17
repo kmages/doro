@@ -70,8 +70,9 @@ export default function SiteHeader() {
               </a>
 
               {link.children && activeDropdown === link.label && (
+                <div className="absolute top-full left-0 z-50 pt-2 min-w-[200px]">
                 <div
-                  className="absolute top-full left-0 mt-1 rounded-xl shadow-xl overflow-hidden z-50 min-w-[200px]"
+                  className="rounded-xl shadow-xl overflow-hidden"
                   style={{ background: DARK2 }}
                 >
                   {link.children.map((child) => (
@@ -92,6 +93,7 @@ export default function SiteHeader() {
                       {child.label}
                     </a>
                   ))}
+                </div>
                 </div>
               )}
             </div>
