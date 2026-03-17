@@ -8,6 +8,7 @@ import Home from "@/pages/home";
 import DoroCare from "@/pages/doro-care";
 import DoroCompass from "@/pages/doro-compass";
 import OurStory from "@/pages/about/our-story";
+import MedicalDirector from "@/pages/about/medical-director";
 import Careers from "@/pages/about/careers";
 import Blog from "@/pages/resources/blog";
 import BlogPost from "@/pages/resources/blog-post";
@@ -25,6 +26,7 @@ function Router() {
       <Route path="/treatment-options/doro-care" component={DoroCare} />
       <Route path="/treatment-options/doro-compass" component={DoroCompass} />
       <Route path="/about/story" component={OurStory} />
+      <Route path="/about/medical-director" component={MedicalDirector} />
       <Route path="/about/careers" component={Careers} />
       <Route path="/resources/blog" component={Blog} />
       <Route path="/resources/blog/:slug" component={BlogPost} />

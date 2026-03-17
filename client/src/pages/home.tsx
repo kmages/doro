@@ -2,6 +2,7 @@ import { useState, useEffect } from "react";
 import { useSEO } from "@/hooks/use-seo";
 import heroImage from "@assets/Hero-image-homepage2x_1773696220635.png";
 import doroLogo from "@assets/Doro-Mind-Logo-256_1773696261328.png";
+import drLaitman from "@assets/Dr._Rob_Laitman_1773788577208.jpg";
 import {
   Brain, Scale, Activity, Pill, Users, Check, X, Menu, ChevronDown,
   MapPin, Phone, ChevronLeft, ChevronRight, Heart, Shield, Clock,
@@ -472,14 +473,14 @@ export default function Home() {
             <p className="text-sm italic leading-relaxed mb-5 pl-4 border-l-2" style={{ color: MID, borderColor: ORANGE }}>
               &ldquo;Recovery is not only possible — it's achievable with the right care.&rdquo;
             </p>
-            <a href="#" className="text-sm font-bold tracking-wide uppercase hover:underline"
+            <a href="/about/medical-director" className="text-sm font-bold tracking-wide uppercase hover:underline"
               style={{ color: ORANGE }} data-testid="link-meet-dr-laitman">
               MEET DR. LAITMAN &rsaquo;
             </a>
           </div>
           <div className="flex justify-center">
-            <div className="w-56 h-56 rounded-full overflow-hidden flex items-center justify-center shadow-lg" style={{ background: "#c4a080" }}>
-              <div className="w-full h-full rounded-full" style={{ background: "linear-gradient(135deg, #c4a080 0%, #8a6040 100%)" }} />
+            <div className="w-56 h-56 rounded-full overflow-hidden shadow-lg flex-shrink-0">
+              <img src={drLaitman} alt="Dr. Robert Laitman, MD" className="w-full h-full object-cover object-top" />
             </div>
           </div>
         </div>
