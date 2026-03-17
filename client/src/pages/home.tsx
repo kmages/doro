@@ -29,7 +29,6 @@ const navLinks = [
     label: "Resources",
     href: "#",
     children: [
-      { label: "Understanding Clozapine", href: "/resources/understanding-clozapine" },
       { label: "Blog", href: "/resources/blog" },
     ],
   },
