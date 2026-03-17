@@ -1,6 +1,6 @@
 import { useState } from "react";
 import doroLogo from "@assets/Doro-Mind-Logo-256_1773696261328.png";
-import { Menu, ChevronDown, MapPin, Phone, Users, ChevronUp, Mail, Stethoscope, Briefcase } from "lucide-react";
+import { Menu, ChevronDown, MapPin, Phone, ChevronUp, Mail, Stethoscope, Briefcase } from "lucide-react";
 import { useSEO } from "@/hooks/use-seo";
 
 const DARK = "#252E29";
@@ -47,41 +47,6 @@ const navLinks = [
   },
 ];
 
-const teamMembers = [
-  {
-    role: "Medical Director",
-    name: "Robert Laitman, MD",
-    bio: "Dr. Robert Laitman is a psychiatric internist dedicated to changing the treatment paradigm for psychosis. He is the author of \"Meaningful Recovery from Schizophrenia & Serious Mental Illness with Clozapine\" which outlines his family's personal story supporting his son through schizophrenia and pioneering a novel evidence-based approach to psychosis treatment with Clozapine.",
-  },
-  {
-    role: "Doro Nurse Practitioner",
-    name: "Hannah Bock, PMHNP-BC",
-    bio: "Hannah Bock is a doctoral level (Columbia University) psychiatric nurse practitioner who provides medication management, therapy and advocacy. Her goal is to ensure clients have access to the personalized care they need, including Clozapine, and to reduce systemic barriers to care. She specializes in treating PTSD, schizophrenia, trauma symptoms, depression, anxiety, and substance use.",
-  },
-  {
-    role: "Doro Nurse Practitioner",
-    name: "Clare Jibb, PMHNP-BC",
-    bio: "Clare Jibb, PMHNP-BC (SUNY Stonybrook) has dedicated her career to supporting youth and young adults with disabilities and other unique challenges. After establishing her career in the UK and seeing first hand the power of effective psychosis care, Clare continued her professional development in the US to become a registered nurse and later a nurse practitioner. Clare has spent the last eight years working with Four Winds Hospital serving individuals in need of intensive psychiatric care.",
-  },
-];
-
-const approachPillars = [
-  {
-    n: "1",
-    title: "Recovery oriented",
-    body: "Your diagnosis doesn't define you. Meaningful recovery means getting back to the things that are important to you. Let us be your partners in pursuing your goals.",
-  },
-  {
-    n: "2",
-    title: "Supportive of individuals and families",
-    body: "We partner with families from day one because decades of research show that family support is critical to recovery.",
-  },
-  {
-    n: "3",
-    title: "Cross-disciplinary team based",
-    body: "Recovery is a team sport. From expert Clozapine management to peer coaching — our team is built to flexibly and conveniently meet your changing needs.",
-  },
-];
 
 function BulletList({ items }: { items: readonly string[] }) {
   return (
@@ -489,52 +454,6 @@ export default function Careers() {
               </div>
             );
           })}
-        </div>
-      </section>
-
-      {/* ── MEET SOME OF THE TEAM ── */}
-      <section style={{ background: "white" }}>
-        <div className="max-w-5xl mx-auto px-6 py-16">
-          <p className="text-xs font-bold tracking-[0.3em] uppercase mb-3" style={{ color: ORANGE }}>Who You'll Work With</p>
-          <h2 className="text-3xl font-semibold mb-3" style={{ color: DARK }}>Meet some of the Doro Care team</h2>
-          <p className="text-base leading-relaxed mb-10 max-w-2xl" style={{ color: OLIVE }}>
-            The Doro Care team brings together decades of expertise with deep compassion. Each team member is fueled by personal conviction that everyone deserves a path to meaningful recovery.
-          </p>
-          <div className="grid md:grid-cols-3 gap-6">
-            {teamMembers.map(member => (
-              <div key={member.name} className="rounded-2xl overflow-hidden border" style={{ borderColor: "rgba(86,107,94,0.12)" }}>
-                <div className="h-2" style={{ background: ORANGE }} />
-                <div className="p-6">
-                  <div className="w-16 h-16 rounded-full mb-4 flex items-center justify-center shadow-sm" style={{ background: "linear-gradient(135deg, #c4a080 0%, #8a6040 100%)" }}>
-                    <Users size={24} color="rgba(255,255,255,0.7)" strokeWidth={1.5} />
-                  </div>
-                  <p className="text-xs font-bold tracking-[0.2em] uppercase mb-1" style={{ color: ORANGE }}>{member.role}</p>
-                  <h3 className="text-lg font-semibold mb-3" style={{ color: DARK }}>{member.name}</h3>
-                  <p className="text-sm leading-relaxed" style={{ color: OLIVE }}>{member.bio}</p>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* ── APPROACH PILLARS ── */}
-      <section style={{ background: DARK2 }}>
-        <div className="max-w-5xl mx-auto px-6 py-16">
-          <p className="text-xs font-bold tracking-[0.3em] uppercase mb-3" style={{ color: ORANGE }}>Our Approach</p>
-          <h2 className="text-3xl font-semibold text-white mb-10">Learn about the Doro Mind approach</h2>
-          <p className="text-white/65 text-base leading-relaxed mb-10 max-w-2xl">
-            We believe that everyone impacted by psychosis (including family caregivers) deserves world-class care that supports meaningful recovery.
-          </p>
-          <div className="grid md:grid-cols-3 gap-5">
-            {approachPillars.map(pillar => (
-              <div key={pillar.n} className="rounded-xl p-7" style={{ background: MID }}>
-                <p className="text-3xl font-bold mb-3" style={{ color: ORANGE }}>{pillar.n}</p>
-                <h3 className="text-base font-semibold text-white mb-3">{pillar.title}</h3>
-                <p className="text-sm leading-relaxed text-white/65">{pillar.body}</p>
-              </div>
-            ))}
-          </div>
         </div>
       </section>
 
