@@ -83,7 +83,7 @@ const approachPillars = [
   },
 ];
 
-function BulletList({ items }: { items: string[] }) {
+function BulletList({ items }: { items: readonly string[] }) {
   return (
     <ul className="flex flex-col gap-2 mt-2 mb-4">
       {items.map((item, i) => (
@@ -104,7 +104,7 @@ function SectionTitle({ children }: { children: React.ReactNode }) {
   );
 }
 
-function JobAccordion({ job }: { job: typeof jobs[0] }) {
+function JobAccordion({ job }: { job: typeof jobs[number] }) {
   const [open, setOpen] = useState(false);
   return (
     <div className="rounded-2xl overflow-hidden border" style={{ borderColor: "rgba(86,107,94,0.15)" }}>
@@ -339,7 +339,7 @@ const jobs = [
     ],
     compensation: "",
   },
-] as const;
+];
 
 const jobCategories = [
   {
