@@ -42,7 +42,8 @@ export default function SiteHeader() {
   const [mobileExpanded, setMobileExpanded] = useState<string | null>(null);
 
   return (
-    <header className="sticky top-0 z-50 backdrop-blur-md" style={{ background: "rgba(37,46,41,0.97)" }}>
+    <>
+    <header className="fixed top-0 left-0 right-0 z-50 backdrop-blur-md" style={{ background: "rgba(37,46,41,0.97)" }}>
       <div className="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between gap-6">
 
         {/* Logo */}
@@ -193,5 +194,8 @@ export default function SiteHeader() {
         </div>
       )}
     </header>
+    {/* Spacer so page content starts below the fixed header */}
+    <div className="h-16" />
+    </>
   );
 }
