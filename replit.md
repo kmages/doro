@@ -22,7 +22,7 @@ The website is a full marketing landing page with all sections matching the appr
 - Hear From Real Families testimonial carousel (5 testimonials, auto-rotating)
 - Stats section (50-60%, 1 in 20, 50%)
 - Finding the Right Support section with quiz CTA
-- Meet Medical Director section (Dr. Robert Laitman, MD)
+- Meet Clinical Director section (Dr. Robert Laitman, MD)
 - Meet Founders section (Mimi Liu & Brady Richards)
 - Feature Pillars (3 columns: lived experience, here for you, your needs)
 - Help that is Helpful section (dark card with 5 feature bullets)

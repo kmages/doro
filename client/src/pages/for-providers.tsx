@@ -30,7 +30,7 @@ const navLinks = [
     label: "About Doro Mind", href: "#",
     children: [
       { label: "Our Story", href: "/about/story" },
-      { label: "Our Medical Director", href: "/about/medical-director" },
+      { label: "Our Clinical Director", href: "/about/medical-director" },
       { label: "The Doro Team", href: "/about/team" },
       { label: "Careers", href: "/about/careers" },
     ],
@@ -247,7 +247,7 @@ export default function ForProviders() {
             </div>
           </div>
           <div className="rounded-2xl p-8" style={{ background: DARK2 }}>
-            <p className="text-xs font-bold tracking-[0.2em] uppercase mb-4" style={{ color: ORANGE }}>Our Medical Director</p>
+            <p className="text-xs font-bold tracking-[0.2em] uppercase mb-4" style={{ color: ORANGE }}>Our Clinical Director</p>
             <h3 className="text-2xl font-semibold text-white mb-4">Dr. Robert Laitman, MD</h3>
             <p className="text-white/70 text-sm leading-relaxed mb-4">
               Dr. Laitman is an expert in Clozapine management and leads our clinical care. He specializes in slow titration protocols, side-effect management, and whole-person care — ensuring patients receive highly personalized and closely monitored treatment, with medication plans tailored to their unique needs.

@@ -42,7 +42,7 @@ const navLinks = [
     href: "#",
     children: [
       { label: "Our Story", href: "/about/story" },
-      { label: "Our Medical Director", href: "/about/medical-director" },
+      { label: "Our Clinical Director", href: "/about/medical-director" },
       { label: "The Doro Team", href: "/about/team" },
       { label: "Our Founders", href: "/about/founders" },
       { label: "Careers", href: "/about/careers" },
@@ -459,12 +459,12 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ── MEET OUR TEAM (Medical Director + Founders grouped) ── */}
+      {/* ── MEET OUR TEAM (Clinical Director + Founders grouped) ── */}
       <section className="bg-white">
-        {/* Medical Director */}
+        {/* Clinical Director */}
         <div className="max-w-5xl mx-auto px-6 pb-16 pt-16 grid md:grid-cols-2 gap-12 items-center">
           <div>
-            <p className="text-xs font-bold tracking-[0.3em] uppercase mb-3" style={{ color: ORANGE }}>Meet Our Medical Director</p>
+            <p className="text-xs font-bold tracking-[0.3em] uppercase mb-3" style={{ color: ORANGE }}>Meet Our Clinical Director</p>
             <h2 className="text-4xl md:text-5xl mb-2" style={{ fontFamily: "'PT Serif', serif", color: DARK, fontWeight: 400 }}>Robert Laitman,</h2>
             <p className="text-lg font-light tracking-wide mb-5" style={{ color: OLIVE }}>MD &middot; Psychiatric Internist</p>
             <p className="text-sm leading-relaxed mb-4" style={{ color: OLIVE }}>

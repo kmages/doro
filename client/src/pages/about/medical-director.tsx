@@ -31,7 +31,7 @@ const navLinks = [
     label: "About Doro Mind", href: "#",
     children: [
       { label: "Our Story", href: "/about/story" },
-      { label: "Our Medical Director", href: "/about/medical-director" },
+      { label: "Our Clinical Director", href: "/about/medical-director" },
       { label: "The Doro Team", href: "/about/team" },
       { label: "Careers", href: "/about/careers" },
     ],
@@ -53,7 +53,7 @@ const recognition = [
 
 export default function MedicalDirector() {
   useSEO({
-    title: "Our Medical Director — Dr. Robert Laitman, MD | Doro Mind",
+    title: "Our Clinical Director — Dr. Robert Laitman, MD | Doro Mind",
     description: "Dr. Robert Laitman is a psychiatric internist and Clinical Director at Doro Mind, specializing in Clozapine management and the treatment of serious mental illness.",
     canonical: "https://doromind.com/about/medical-director",
     ogTitle: "Dr. Robert Laitman, MD | Doro Mind",
@@ -164,7 +164,7 @@ export default function MedicalDirector() {
       <section className="pt-20 pb-16 px-6" style={{ background: `linear-gradient(180deg, #e8e2d4 0%, ${CREAM} 100%)` }}>
         <div className="max-w-5xl mx-auto">
           <p className="text-xs font-bold tracking-[0.3em] uppercase mb-4" style={{ color: ORANGE, fontFamily: "'Montserrat', sans-serif" }}>
-            Meet Our Medical Director
+            Meet Our Clinical Director
           </p>
           <h1 className="text-5xl md:text-6xl mb-3" style={{ fontFamily: "'PT Serif', serif", color: DARK, fontWeight: 400 }}>
             Dr. Robert Laitman,
@@ -326,7 +326,7 @@ export default function MedicalDirector() {
             <div>
               <p className="text-xs font-bold tracking-[0.2em] uppercase mb-4" style={{ color: "rgba(255,255,255,0.5)" }}>Company</p>
               <div className="flex flex-col gap-2.5">
-                {[["Our Story", "/about/story"], ["Our Medical Director", "/about/medical-director"], ["Careers", "/about/careers"], ["For Providers", "/for-providers"], ["Blog", "/resources/blog"]].map(([label, href]) => (
+                {[["Our Story", "/about/story"], ["Our Clinical Director", "/about/medical-director"], ["Careers", "/about/careers"], ["For Providers", "/for-providers"], ["Blog", "/resources/blog"]].map(([label, href]) => (
                   <a key={label} href={href} className="text-xs hover:text-white transition-colors" style={{ color: "rgba(255,255,255,0.4)" }}>{label}</a>
                 ))}
               </div>

@@ -280,7 +280,7 @@ export default function OurStory() {
             </p>
           </div>
           <div className="rounded-2xl p-8" style={{ background: CREAM }}>
-            <p className="text-xs font-bold tracking-[0.2em] uppercase mb-4" style={{ color: DARK }}>Medical Director</p>
+            <p className="text-xs font-bold tracking-[0.2em] uppercase mb-4" style={{ color: DARK }}>Clinical Director</p>
             <h3 className="text-xl font-semibold mb-3" style={{ color: DARK }}>Dr. Robert Laitman, MD</h3>
             <p className="text-sm leading-relaxed mb-4" style={{ color: OLIVE }}>
               Dr. Laitman is a recognized expert in Clozapine management with over 20 years of experience in psychiatric care and a personal commitment to advancing treatment for SMI.

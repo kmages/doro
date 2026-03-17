@@ -255,7 +255,7 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         type: "paragraph",
-        text: "The creation of Into The Light was sponsored by Team Daniel (a 501c3 non-profit). The film features Doro Mind medical director, Dr. Robert Laitman, as well as his son, Daniel Laitman who share details of families personal journey when Daniel was diagnosed with schizophrenia. They highlight the transformative power of finding proper treatment with clozapine and uncover the barriers that many other face in access to the right care. Following Daniels recovery, Dr. Robert Laitman and his wife, Dr. Ann Mandel, have worked tirelessly to serve patients and families affected by psychosis with life saving new treatment approaches. This film is a chance to meet those families as well as learn from leading experts on the state-of-the-art approaches to psychosis treatment.",
+        text: "The creation of Into The Light was sponsored by Team Daniel (a 501c3 non-profit). The film features Doro Mind clinical director, Dr. Robert Laitman, as well as his son, Daniel Laitman who share details of families personal journey when Daniel was diagnosed with schizophrenia. They highlight the transformative power of finding proper treatment with clozapine and uncover the barriers that many other face in access to the right care. Following Daniels recovery, Dr. Robert Laitman and his wife, Dr. Ann Mandel, have worked tirelessly to serve patients and families affected by psychosis with life saving new treatment approaches. This film is a chance to meet those families as well as learn from leading experts on the state-of-the-art approaches to psychosis treatment.",
       },
       {
         type: "paragraph",

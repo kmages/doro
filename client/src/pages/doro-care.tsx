@@ -41,7 +41,7 @@ const navLinks = [
 const advantages = [
   {
     title: "Clozapine Expertise with Proven Protocols",
-    desc: "Our Medical Director, Dr. Robert Laitman, is internationally recognized for pioneering an evidence-based approach to SMI treatment with Clozapine. With decades of experience, Dr. Laitman has developed safe, effective strategies for using Clozapine to help people with SMI achieve lasting recovery.",
+    desc: "Our Clinical Director, Dr. Robert Laitman, is internationally recognized for pioneering an evidence-based approach to SMI treatment with Clozapine. With decades of experience, Dr. Laitman has developed safe, effective strategies for using Clozapine to help people with SMI achieve lasting recovery.",
   },
   {
     title: "Deep Understanding of Complex Conditions",
