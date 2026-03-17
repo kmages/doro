@@ -244,6 +244,18 @@ export default function BlogPost() {
                       </ul>
                     );
                   }
+                  if (section.type === "numberedList") {
+                    return (
+                      <ol key={i} className="flex flex-col gap-2.5 mb-5 mt-1 list-none">
+                        {(section.items ?? []).map((item, j) => (
+                          <li key={j} className="flex items-start gap-3 text-base leading-relaxed" style={{ color: OLIVE }}>
+                            <span className="flex-shrink-0 w-6 h-6 rounded-full flex items-center justify-center text-xs font-bold text-white mt-0.5" style={{ background: MID }}>{j + 1}</span>
+                            <span>{item}</span>
+                          </li>
+                        ))}
+                      </ol>
+                    );
+                  }
                   if (section.type === "callout") {
                     return (
                       <div key={i} className="my-7 rounded-xl px-7 py-5" style={{ background: `${CREAM}`, borderLeft: `4px solid ${ORANGE}` }}>
