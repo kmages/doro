@@ -122,7 +122,7 @@ function JobAccordion({ job }: { job: typeof jobs[number] }) {
           <h3 className="text-xl font-semibold mb-2" style={{ color: DARK }}>{job.title}</h3>
           <div className="flex flex-wrap gap-4 text-xs" style={{ color: OLIVE }}>
             <span className="flex items-center gap-1">
-              <MapPin size={12} /> United States (Remote)
+              <MapPin size={12} /> United States
             </span>
             <span className="flex items-center gap-1">
               <Briefcase size={12} /> {job.type}
@@ -213,7 +213,8 @@ function JobAccordion({ job }: { job: typeof jobs[number] }) {
           </p>
 
           {/* Apply */}
-          <div className="flex items-center gap-3 pt-4 border-t" style={{ borderColor: "rgba(86,107,94,0.12)" }}>
+          <SectionTitle>How to Apply</SectionTitle>
+          <div className="flex items-center gap-3 pt-2 border-t" style={{ borderColor: "rgba(86,107,94,0.12)" }}>
             <a
               href="mailto:careers@doromind.com"
               className="inline-flex items-center gap-2 px-7 py-3 rounded text-white font-semibold text-sm transition-opacity hover:opacity-90"
