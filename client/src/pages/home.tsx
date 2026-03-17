@@ -26,17 +26,6 @@ const navLinks = [
     ],
   },
   {
-    label: "Conditions",
-    href: "#",
-    children: [
-      { label: "Psychosis", href: "/conditions/psychosis" },
-      { label: "Schizophrenia", href: "/conditions/schizophrenia" },
-      { label: "Bipolar Disorder", href: "/conditions/bipolar-disorder" },
-      { label: "Dual Diagnosis", href: "/conditions/dual-diagnosis" },
-      { label: "Clozapine", href: "/conditions/clozapine" },
-    ],
-  },
-  {
     label: "Resources",
     href: "#",
     children: [

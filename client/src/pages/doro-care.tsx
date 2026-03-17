@@ -21,17 +21,6 @@ const navLinks = [
       { label: "Doro Compass", href: "/treatment-options/doro-compass" },
     ],
   },
-  {
-    label: "Conditions",
-    href: "#",
-    children: [
-      { label: "Psychosis", href: "/conditions/psychosis" },
-      { label: "Schizophrenia", href: "/conditions/schizophrenia" },
-      { label: "Bipolar Disorder", href: "/conditions/bipolar-disorder" },
-      { label: "Weight Management", href: "/conditions/weight-management" },
-      { label: "Clozapine", href: "/conditions/clozapine" },
-    ],
-  },
   { label: "Resources", href: "#", children: [
     { label: "Blog", href: "/resources/blog" },
     { label: "Support Groups", href: "/resources/support-groups" },
