@@ -23,7 +23,6 @@ const navLinks = [
   },
   { label: "Resources", href: "#", children: [
     { label: "Blog", href: "/resources/blog" },
-    { label: "Support Groups", href: "/resources/support-groups" },
   ]},
   { label: "For Providers", href: "/for-providers" },
   {
