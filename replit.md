@@ -9,6 +9,9 @@ This is the DoroMind.com marketing website. DoroMind is a mental health service 
 - `/treatment-options/doro-compass` — Doro Compass sub-page (complete)
 - `/conditions/psychosis` — Psychosis conditions page (complete, editorial layout with accordion, stage timeline, tag cloud)
 - `/about/story` — Our Story brand/about page (complete, from PDF content)
+- `/about/careers` — Careers page (two job postings with expandable accordions: Doro Guide, Marketing & Events Manager)
+- `/resources/blog` — Blog listing page (6 example posts, filterable by category)
+- `/resources/blog/:slug` — Individual blog post page (full article, prev/next nav, related posts)
 
 ## Current State
 The website is a full marketing landing page with all sections matching the approved design:
@@ -58,8 +61,21 @@ client/
 │   │   └── analytics.ts # Google Analytics helper
 │   ├── hooks/
 │   │   └── use-analytics.tsx
+│   ├── data/
+│   │   └── blog-posts.ts         # Blog post data (6 example posts)
 │   ├── pages/
-│   │   └── home.tsx     # Main landing page (all sections)
+│   │   ├── home.tsx               # Main landing page
+│   │   ├── doro-care.tsx
+│   │   ├── doro-compass.tsx
+│   │   ├── for-providers.tsx      # Referral form, POST /api/referrals
+│   │   ├── conditions/
+│   │   │   └── psychosis.tsx
+│   │   ├── about/
+│   │   │   ├── our-story.tsx
+│   │   │   └── careers.tsx        # Job postings accordion
+│   │   └── resources/
+│   │       ├── blog.tsx           # Blog listing with category filter
+│   │       └── blog-post.tsx      # Individual article + related posts
 │   ├── App.tsx          # Router setup
 │   └── index.css        # Design tokens (dark forest green + orange theme)
 server/

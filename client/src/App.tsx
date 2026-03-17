@@ -10,6 +10,8 @@ import DoroCompass from "@/pages/doro-compass";
 import Psychosis from "@/pages/conditions/psychosis";
 import OurStory from "@/pages/about/our-story";
 import Careers from "@/pages/about/careers";
+import Blog from "@/pages/resources/blog";
+import BlogPost from "@/pages/resources/blog-post";
 import ForProviders from "@/pages/for-providers";
 import { useEffect } from "react";
 import { initGA } from "./lib/analytics";
@@ -26,6 +28,8 @@ function Router() {
       <Route path="/conditions/psychosis" component={Psychosis} />
       <Route path="/about/story" component={OurStory} />
       <Route path="/about/careers" component={Careers} />
+      <Route path="/resources/blog" component={Blog} />
+      <Route path="/resources/blog/:slug" component={BlogPost} />
       <Route path="/for-providers" component={ForProviders} />
       <Route component={NotFound} />
     </Switch>
