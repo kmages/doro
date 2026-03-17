@@ -1,8 +1,9 @@
 import { useState } from "react";
 import SiteHeader, { navLinks } from "@/components/SiteHeader";
 import doroLogo from "@assets/Doro-Mind-Logo-256_1773696261328.png";
+import doroCompassImg from "@assets/Group-2383_1773791030383.png";
 import { useSEO } from "@/hooks/use-seo";
-import { Check, MapPin, Phone, Compass } from "lucide-react";
+import { Check, MapPin, Phone } from "lucide-react";
 
 const DARK = "#252E29";
 const DARK2 = "#2A3730";
@@ -141,9 +142,7 @@ export default function DoroCompass() {
             </p>
           </div>
           <div className="flex justify-center">
-            <div className="w-64 h-64 rounded-full flex items-center justify-center" style={{ background: MID }}>
-              <Compass size={72} color="rgba(255,255,255,0.2)" strokeWidth={1} />
-            </div>
+            <img src={doroCompassImg} alt="Family using Doro Compass" className="w-80 h-80 object-contain" />
           </div>
         </div>
       </section>

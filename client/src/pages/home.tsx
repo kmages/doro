@@ -5,6 +5,7 @@ import heroImage from "@assets/Hero-image-homepage2x_1773696220635.png";
 import doroLogo from "@assets/Doro-Mind-Logo-256_1773696261328.png";
 import drLaitman from "@assets/Dr._Rob_Laitman_1773788577208.jpg";
 import doroCareImg from "@assets/Group-2392_1773790993654.png";
+import doroCompassImg from "@assets/Group-2383_1773791030383.png";
 import {
   Brain, Scale, Activity, Pill, Users, Check, X,
   MapPin, Phone, ChevronLeft, ChevronRight, ChevronDown, Heart, Shield, Clock,
@@ -496,11 +497,7 @@ export default function Home() {
             </a>
           </div>
           <div className="flex justify-center">
-            <div className="w-64 h-64 rounded-full overflow-hidden" style={{ background: "radial-gradient(circle, #f0c080 0%, #e8956a 60%, #c87040 100%)" }}>
-              <div className="w-full h-full flex items-center justify-center">
-                <Users size={72} color="rgba(255,255,255,0.4)" strokeWidth={1} />
-              </div>
-            </div>
+            <img src={doroCompassImg} alt="Family using Doro Compass" className="w-72 h-72 object-contain" />
           </div>
         </div>
       </section>
