@@ -47,13 +47,12 @@ const navLinks = [
   },
 ];
 
-const CATEGORIES = ["All", "Education", "Treatment", "Recovery", "Family & Caregiving"];
+const CATEGORIES = ["All", "Care", "Company", "Research"];
 
 const CATEGORY_COLORS: Record<string, string> = {
-  Education: "#3D5245",
-  Treatment: "#2A3730",
-  Recovery: "#3D5245",
-  "Family & Caregiving": "#566B5E",
+  Care: "#3D5245",
+  Company: "#2A3730",
+  Research: "#566B5E",
 };
 
 export default function Blog() {

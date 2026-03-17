@@ -5,6 +5,7 @@ export interface BlogPost {
   date: string;
   author: string;
   authorRole: string;
+  authorBio?: string;
   category: string;
   readTime: string;
   content: BlogSection[];
@@ -18,514 +19,748 @@ export interface BlogSection {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
-    slug: "understanding-early-signs-of-psychosis",
-    title: "Understanding the Early Signs of Psychosis",
-    excerpt: "Recognizing psychosis early can dramatically change the course of treatment and recovery. Learn what warning signs to look for and why early intervention matters.",
-    date: "March 10, 2026",
-    author: "The Doro Mind Team",
-    authorRole: "Clinical Editorial",
-    category: "Education",
-    readTime: "6 min read",
+    slug: "a-care-team-in-your-pocket",
+    title: "A Care Team in Your Pocket: Highlights from the Doro Mind App Walkthrough",
+    excerpt: "Highlights and key takeaways from our live app walkthrough session, including how the Doro Mind platform keeps families connected to their care team around the clock.",
+    date: "March 12, 2026",
+    author: "Doro Mind Team",
+    authorRole: "Doro Mind",
+    category: "Care",
+    readTime: "4 min read",
     content: [
       {
-        type: "paragraph",
-        text: "Psychosis is not a sudden event — it typically unfolds gradually over weeks or months. The earlier it is recognized and treated, the better the long-term outcomes. Yet for many families, the early warning signs are easy to miss or misattribute to stress, adolescence, or other life changes.",
-      },
-      {
-        type: "heading",
-        text: "What Is Psychosis?",
+        type: "subheading",
+        text: "A Heartfelt Thank You",
       },
       {
         type: "paragraph",
-        text: "Psychosis is a symptom — not a diagnosis on its own — characterized by a break from reality. It can include hallucinations (hearing or seeing things others do not), delusions (strongly held false beliefs), and disorganized thinking or speech. Psychosis can occur in several conditions including schizophrenia, schizoaffective disorder, bipolar disorder, and severe depression.",
+        text: "We want to extend a huge thank you to everyone who joined our discussion. Your contributions and lived experiences help us build better tools and support for every family. Special thanks to our host Stephanie Greer, Patrick Menard for the Q&A, and Brittany Troupe for moderating the chat.",
       },
       {
-        type: "heading",
-        text: "Early Warning Signs to Watch For",
+        type: "subheading",
+        text: "Key Insights and Takeaways",
       },
       {
         type: "paragraph",
-        text: "The prodromal (pre-psychotic) phase often begins long before a full psychotic episode. Families frequently notice changes but struggle to name them. Common early signs include:",
+        text: "During the session, Stephanie emphasized that while our app is powerful, it remains a human-led experience. The technology is simply the bridge that keeps you connected to our experts, including Clinical Director Dr. Robert Laitman, our Nurse Practitioners, and our dedicated Guides.",
+      },
+      {
+        type: "paragraph",
+        text: "The conversation addressed the real world hurdles families face daily. Here are the highlights:",
       },
       {
         type: "bulletList",
         items: [
-          "Social withdrawal and loss of interest in previously enjoyed activities",
-          "Declining school or work performance",
-          "Changes in sleep — sleeping too much, too little, or at irregular hours",
-          "Increased suspiciousness or paranoia about others' intentions",
-          "Unusual or magical thinking (e.g., believing in special powers or that everyday events have hidden meaning)",
-          "Difficulty concentrating or following conversations",
-          "Neglect of personal hygiene or self-care",
-          "Flat or unusual emotional expression",
+          "Trust as Progress: Engaging a hesitant loved one begins with building trust, which is a primary indicator of recovery that leads to shared treatment goals.",
+          "Navigating In Between Moments: Serious mental illness is not 9 to 5, so the app allows you to share symptoms or questions immediately so your team can respond during monitored hours.",
+          "HIPAA as a Tool for Partnership: We believe providers should use clinical judgment to facilitate family involvement, ensuring caregivers are partners in care rather than being shut out.",
+          "Multiplayer Coordination: Group channels remove the burden of the messenger from the family, as the individual, family, and clinical team are all a part of the conversation simultaneously.",
+          "Actionable AI Coaching: Our AI Coaches allow caregivers to role play difficult conversations like voices and beliefs using principles of CBT for psychosis.",
+          "Groups: New moderated Groups allow members (both peers and caregivers) to connect safely and share lived experience with others on a similar path.",
         ],
       },
       {
-        type: "heading",
-        text: "Why Early Intervention Matters",
+        type: "subheading",
+        text: "Sneak Peek: Future Features",
       },
       {
         type: "paragraph",
-        text: "Research consistently shows that the duration of untreated psychosis (DUP) is one of the strongest predictors of long-term outcomes. The longer psychosis goes untreated, the more disruption occurs to brain development, social functioning, and educational or vocational trajectories.",
+        text: "We also shared a feature coming soon to the Doro Mind browser experience: a visual recovery interface. Members will be able to track 10 factors of the Global Assessment of Functioning, such as social functioning and housing, alongside personalized recovery goals.",
       },
       {
-        type: "callout",
-        text: "Studies suggest that individuals treated within the first year of psychosis onset are significantly more likely to achieve full remission compared to those with longer delays in care.",
-      },
-      {
-        type: "heading",
-        text: "What Families Can Do",
+        type: "subheading",
+        text: "Ready to start your journey?",
       },
       {
         type: "paragraph",
-        text: "If you notice a cluster of these warning signs — particularly if they appear suddenly or are worsening over time — it is important to seek a psychiatric evaluation promptly. You do not need to wait for a crisis.",
-      },
-      {
-        type: "bulletList",
-        items: [
-          "Document specific behaviors, changes, and when they started",
-          "Speak with a primary care physician as a first step",
-          "Seek a referral to a psychiatrist who specializes in early psychosis",
-          "Explore Coordinated Specialty Care (CSC) programs in your area",
-          "Reach out to Doro Mind for guidance and support navigating next steps",
-        ],
-      },
-      {
-        type: "quote",
-        text: "You are not overreacting. Trusting your instincts as a caregiver is one of the most powerful tools in early intervention.",
-      },
-      {
-        type: "paragraph",
-        text: "If you are worried about a loved one, we encourage you to reach out. Our team is here to help you navigate this process with clarity and compassion.",
+        text: "We would love to learn more about your story and see how Doro Mind can support your family.",
       },
     ],
   },
   {
-    slug: "how-family-support-affects-recovery",
-    title: "How Family Support Affects Recovery from Schizophrenia",
-    excerpt: "Decades of research confirm that family involvement is one of the most powerful predictors of long-term recovery. Here's what the evidence says — and what families can do.",
-    date: "February 28, 2026",
-    author: "The Doro Mind Team",
-    authorRole: "Clinical Editorial",
-    category: "Family & Caregiving",
-    readTime: "7 min read",
-    content: [
-      {
-        type: "paragraph",
-        text: "When a loved one is diagnosed with schizophrenia, the entire family is affected. But families are not just bystanders — they are one of the most critical elements of recovery. Research accumulated over five decades confirms that family involvement dramatically improves outcomes for people with schizophrenia and related conditions.",
-      },
-      {
-        type: "heading",
-        text: "The Evidence Is Clear",
-      },
-      {
-        type: "paragraph",
-        text: "Family psychoeducation — a structured approach to teaching families about mental illness and how to support their loved ones — has been shown to reduce relapse rates by up to 50% compared to standard care alone. Programs like NAVIGATE, Multi-Family Group Psychoeducation (MFG), and the LEAP Institute approach have demonstrated lasting benefits in both research settings and real-world clinical practice.",
-      },
-      {
-        type: "callout",
-        text: "A landmark meta-analysis of over 50 randomized controlled trials found that family intervention reduced the likelihood of relapse more effectively than medication alone.",
-      },
-      {
-        type: "heading",
-        text: "What Family Support Actually Looks Like",
-      },
-      {
-        type: "paragraph",
-        text: "Effective family support is not about managing or controlling a loved one's behavior. It is about learning how to create a low-stress, structured home environment while maintaining healthy relationships. Key elements include:",
-      },
-      {
-        type: "bulletList",
-        items: [
-          "Learning to recognize and respond to early warning signs of relapse",
-          "Reducing expressed emotion — including criticism and over-involvement — which research links to higher relapse rates",
-          "Supporting medication adherence without creating conflict",
-          "Setting clear, compassionate limits around disruptive behaviors",
-          "Taking care of your own mental health and wellbeing as a caregiver",
-          "Connecting with other families who understand the journey",
-        ],
-      },
-      {
-        type: "heading",
-        text: "The Caregiver Burden Problem",
-      },
-      {
-        type: "paragraph",
-        text: "Caregiving for someone with serious mental illness takes an enormous toll. Depression, anxiety, social isolation, and burnout are common among family caregivers — and when caregivers are struggling, their ability to provide consistent, helpful support diminishes.",
-      },
-      {
-        type: "paragraph",
-        text: "This is why Doro Mind's approach centers the entire family, not just the person with the diagnosis. We believe that supported caregivers produce better outcomes for everyone involved.",
-      },
-      {
-        type: "heading",
-        text: "How Doro Mind Partners with Families",
-      },
-      {
-        type: "bulletList",
-        items: [
-          "Family-inclusive care planning from day one",
-          "Psychoeducation to help families understand the illness and treatment",
-          "Coaching on how to respond during difficult episodes",
-          "Regular updates and communication between the care team and family members",
-          "Dedicated support for caregiver wellbeing",
-        ],
-      },
-      {
-        type: "quote",
-        text: "Recovery is a team sport. The starting point is family engagement.",
-      },
-      {
-        type: "paragraph",
-        text: "If you are caring for a loved one with schizophrenia or another serious mental illness, know that your role matters enormously — and that you deserve support too. We are here to help.",
-      },
-    ],
-  },
-  {
-    slug: "what-is-clozapine-and-when-is-it-used",
-    title: "What Is Clozapine — and When Is It Used?",
-    excerpt: "Clozapine is the most effective antipsychotic medication available, yet it remains significantly underutilized. Learn what it is, how it works, and who it may help.",
-    date: "February 14, 2026",
-    author: "Dr. Robert Laitman, MD",
-    authorRole: "Medical Director, Doro Mind",
-    category: "Treatment",
-    readTime: "8 min read",
-    content: [
-      {
-        type: "paragraph",
-        text: "Clozapine has been called the \"gold standard\" of antipsychotic treatment for good reason. It is the only medication approved by the FDA specifically for treatment-resistant schizophrenia, and it has the strongest evidence base for reducing suicidality among people with psychosis. Yet it is prescribed to only a small fraction of the people who could benefit from it.",
-      },
-      {
-        type: "heading",
-        text: "A Brief History",
-      },
-      {
-        type: "paragraph",
-        text: "Clozapine was developed in the 1950s and gained widespread use in Europe before being withdrawn in the 1970s following reports of a serious blood condition called agranulocytosis. It was reintroduced in the late 1980s with a mandatory blood monitoring requirement, which has since made it one of the most carefully managed medications in psychiatry.",
-      },
-      {
-        type: "heading",
-        text: "How Clozapine Works",
-      },
-      {
-        type: "paragraph",
-        text: "Clozapine works differently from most other antipsychotic medications. Rather than focusing primarily on dopamine D2 receptor blockade, it has a broad receptor profile that includes serotonin, histamine, and muscarinic receptors. This broader action is thought to account for its unique effectiveness — particularly for symptoms like negative symptoms (flat affect, social withdrawal, lack of motivation) and cognitive impairment that other medications often fail to address.",
-      },
-      {
-        type: "heading",
-        text: "Who Is a Candidate for Clozapine?",
-      },
-      {
-        type: "paragraph",
-        text: "Current clinical guidelines recommend considering Clozapine when:",
-      },
-      {
-        type: "bulletList",
-        items: [
-          "A patient has had an inadequate response to at least two different antipsychotic medications at adequate doses and duration",
-          "Symptoms remain severe and significantly impair daily functioning",
-          "There is a history of suicidal behavior or persistent suicidal ideation",
-          "Aggressive behavior has not responded to other treatments",
-        ],
-      },
-      {
-        type: "callout",
-        text: "Research suggests that many patients wait years — sometimes a decade or more — before being offered Clozapine, despite meeting criteria far earlier. This delay is associated with worse long-term outcomes.",
-      },
-      {
-        type: "heading",
-        text: "Understanding the Risks and How They Are Managed",
-      },
-      {
-        type: "paragraph",
-        text: "The most serious risk of Clozapine is agranulocytosis — a significant drop in white blood cells that reduces the body's ability to fight infection. This risk is managed through a mandatory blood monitoring program (the REMS program in the US) that requires regular complete blood counts (CBCs).",
-      },
-      {
-        type: "bulletList",
-        items: [
-          "Weekly blood monitoring for the first 6 months",
-          "Biweekly monitoring from months 6–12",
-          "Monthly monitoring after one year (if stable)",
-          "Additional monitoring for weight, blood sugar, lipids, and cardiac function",
-        ],
-      },
-      {
-        type: "paragraph",
-        text: "Other common side effects include sedation, weight gain, increased salivation, and constipation. These are manageable with the right support — and at Doro Mind, side-effect management is a core part of our Clozapine care approach.",
-      },
-      {
-        type: "heading",
-        text: "The EASE Protocol at Doro Mind",
-      },
-      {
-        type: "paragraph",
-        text: "Dr. Robert Laitman developed the EASE Protocol — a comprehensive, evidence-based framework for Clozapine initiation and management that minimizes side effects and maximizes therapeutic benefit. Our team guides families through every step, from the initial assessment to long-term monitoring and dose optimization.",
-      },
-      {
-        type: "quote",
-        text: "Clozapine is not a last resort — it is a first-choice medication for the right patient. Our job is to help families and clinicians recognize when that is.",
-      },
-      {
-        type: "paragraph",
-        text: "If you think Clozapine may be right for your loved one, or if you have been told they are treatment-resistant, we invite you to speak with our team.",
-      },
-    ],
-  },
-  {
-    slug: "navigating-the-mental-health-system",
-    title: "Navigating the Mental Health System: A Practical Guide for Caregivers",
-    excerpt: "The mental health system can feel like a maze. This guide breaks down the key terms, steps, and strategies to help you get your loved one the care they need.",
-    date: "January 30, 2026",
-    author: "The Doro Mind Team",
-    authorRole: "Clinical Editorial",
-    category: "Family & Caregiving",
-    readTime: "9 min read",
-    content: [
-      {
-        type: "paragraph",
-        text: "One of the most consistent things families tell us is that navigating the mental health system is itself exhausting and confusing — sometimes as hard as the illness itself. Waitlists, insurance denials, conflicting advice, and fragmented care make what should be a straightforward path into a frustrating obstacle course.",
-      },
-      {
-        type: "paragraph",
-        text: "This guide is not comprehensive, but it is a practical starting point for families who are trying to find their footing.",
-      },
-      {
-        type: "heading",
-        text: "Step 1: Understand the Landscape",
-      },
-      {
-        type: "paragraph",
-        text: "Mental health care is delivered through a fragmented patchwork of providers and settings. Knowing the difference between them helps you navigate more efficiently:",
-      },
-      {
-        type: "bulletList",
-        items: [
-          "Psychiatrist — a medical doctor who can diagnose, prescribe medication, and provide psychotherapy. For serious mental illness, a psychiatrist is usually essential.",
-          "Psychologist — a doctoral-level therapist who provides assessment and therapy but (in most states) cannot prescribe medication.",
-          "LMHC / LCSW / LMFT — licensed therapists who provide counseling and therapy.",
-          "Case Manager — coordinates services, insurance, housing, and other non-clinical needs.",
-          "Peer Specialist — someone with lived experience of mental illness who provides support and coaching.",
-          "PMHNP (Psychiatric Mental Health Nurse Practitioner) — advanced practice nurses who can diagnose and prescribe.",
-        ],
-      },
-      {
-        type: "heading",
-        text: "Step 2: Get the Right Diagnosis",
-      },
-      {
-        type: "paragraph",
-        text: "A correct diagnosis is foundational. Schizophrenia, schizoaffective disorder, and bipolar disorder with psychosis can look similar in acute phases but require different long-term treatment approaches. If you have doubts about a diagnosis, seeking a second opinion — particularly from a specialist in psychotic disorders — is entirely reasonable and often valuable.",
-      },
-      {
-        type: "heading",
-        text: "Step 3: Understand Your Insurance",
-      },
-      {
-        type: "bulletList",
-        items: [
-          "Request a list of in-network psychiatrists from your insurer — do not rely on general provider directories, which are often outdated.",
-          "Know your benefits: most plans are required to cover mental health services at parity with medical care under the Mental Health Parity and Addiction Equity Act.",
-          "If a service is denied, appeal — many initial denials are overturned on appeal.",
-          "Community mental health centers often offer sliding-scale fees for the uninsured or underinsured.",
-        ],
-      },
-      {
-        type: "heading",
-        text: "Step 4: Build Your Care Team",
-      },
-      {
-        type: "paragraph",
-        text: "The most effective care for serious mental illness is coordinated across a team — not siloed in one provider. Coordinated Specialty Care (CSC) programs are specifically designed for early psychosis and integrate psychiatric care, therapy, employment support, family education, and case management in one place.",
-      },
-      {
-        type: "callout",
-        text: "SAMHSA's Early Serious Mental Illness Treatment Locator (findtreatment.gov) can help you locate CSC programs in your area.",
-      },
-      {
-        type: "heading",
-        text: "Step 5: Know Your Rights",
-      },
-      {
-        type: "bulletList",
-        items: [
-          "You have the right to participate in your loved one's care (with their consent, or in some states during a crisis).",
-          "You can request a HIPAA-compliant \"right to know\" from their provider — this allows them to receive information from you without violating your loved one's privacy.",
-          "If your loved one lacks insight into their illness (called anosognosia), Assisted Outpatient Treatment (AOT) programs may be available in your state.",
-        ],
-      },
-      {
-        type: "quote",
-        text: "Being persistent, organized, and informed is often what separates families who find good care from those who remain stuck in the system.",
-      },
-      {
-        type: "heading",
-        text: "How Doro Mind Can Help",
-      },
-      {
-        type: "paragraph",
-        text: "Navigating these systems is part of what our Doro Guides do every day. If you are feeling overwhelmed or unsure where to start, our team can help you assess your options, connect with the right providers, and build a care plan that actually works for your family.",
-      },
-    ],
-  },
-  {
-    slug: "meaningful-recovery-what-it-means",
-    title: "Meaningful Recovery: What It Really Means for People with SMI",
-    excerpt: "Recovery from serious mental illness is possible — but it looks different than many people expect. Here's how Doro Mind defines meaningful recovery and what the path forward looks like.",
-    date: "January 15, 2026",
-    author: "Mimi Liu & Brady Richards",
-    authorRole: "Co-Founders, Doro Mind",
-    category: "Recovery",
+    slug: "beyond-psychosis-messy-middle-of-meaningful-recovery",
+    title: "Beyond Psychosis: Moving Past the Messy Middle of Meaningful Recovery",
+    excerpt: "A recap of our first YouTube Live session exploring the \"messy middle\" — a common and difficult phase of recovery where medication has stabilized symptoms but life has not yet fully reopened.",
+    date: "February 2, 2026",
+    author: "Doro Mind Team",
+    authorRole: "Doro Mind",
+    category: "Company",
     readTime: "5 min read",
     content: [
       {
         type: "paragraph",
-        text: "When we started Doro Mind, one of the first things we did was try to define what we were actually working toward. \"Recovery\" is a word that gets used a lot in mental health — but what does it actually mean for someone living with schizophrenia, schizoaffective disorder, or another serious mental illness?",
-      },
-      {
-        type: "heading",
-        text: "Recovery Is Not the Absence of Symptoms",
+        text: "Thank you to the 325+ attendees who joined us for our first YouTube Live session. It was an inspiring evening hosted by Patrick Menard and spent exploring the \"messy middle,\" a common and difficult phase of recovery where medication may have stabilized acute symptoms but life has not yet fully reopened.",
       },
       {
         type: "paragraph",
-        text: "The traditional medical model often defines recovery as symptom remission — and while that is an important goal, it is not the whole picture. Many people live with persistent symptoms while also working, maintaining relationships, and leading lives that are deeply meaningful to them.",
+        text: "If you missed the live conversation or want to revisit the stories shared by our guests, you can watch the full replay at: https://www.youtube.com/live/xMISsWwBP2Q",
+      },
+      {
+        type: "subheading",
+        text: "Perspectives on the Journey",
       },
       {
         type: "paragraph",
-        text: "At Doro Mind, we define meaningful recovery as a holistic, goal-oriented restoration of quality of life and daily functioning — where an individual has a sense of purpose and self, the ability to form relationships, and a role as a productive member of their community.",
-      },
-      {
-        type: "callout",
-        text: "Meaningful recovery aims to produce vital individuals with optimal physical functioning, free from pain both physically and emotionally, enjoying long and fulfilling lives.",
-      },
-      {
-        type: "heading",
-        text: "What the Research Shows",
-      },
-      {
-        type: "paragraph",
-        text: "Recovery from schizophrenia is more common than most people believe. Long-term follow-up studies (including the WHO International Study of Schizophrenia) show that approximately 50–70% of people with schizophrenia can achieve significant improvement or full recovery when they receive the right care.",
-      },
-      {
-        type: "paragraph",
-        text: "The critical word is \"right.\" Not all care is equal. Access to early intervention, evidence-based treatments (including Clozapine when appropriate), family support, and integrated case management dramatically changes outcomes.",
-      },
-      {
-        type: "heading",
-        text: "The Personal Dimension",
-      },
-      {
-        type: "paragraph",
-        text: "Recovery is also deeply personal. For one person, it might mean returning to college. For another, it might be holding a part-time job, rebuilding a relationship with their children, or simply having days where they feel like themselves again.",
+        text: "Our panel brought together unique viewpoints to help name and understand this recovery plateau:",
       },
       {
         type: "bulletList",
         items: [
-          "Having a sense of identity beyond the diagnosis",
-          "Pursuing goals that are meaningful to the individual — not just to their care team",
-          "Building and sustaining relationships",
-          "Contributing to family and community life",
-          "Experiencing hope about the future",
+          "Gale: Representing lived experience and the family perspective as a mother and caregiver.",
+          "Brittany Troupe: A Doro Guide and Family Coach who also brings her own lived experience as a caregiver.",
+          "Hannah Bock: Representing the medical perspective as a Psychiatric Nurse Practitioner and Associate Clinical Director at Doro Mind.",
         ],
       },
       {
-        type: "heading",
-        text: "How We Support Meaningful Recovery",
+        type: "paragraph",
+        text: "Special thanks to Stephanie Greer for moderating the audience participation and bringing in the voices of such a vibrant and engaged YouTube Live chat.",
+      },
+      {
+        type: "subheading",
+        text: "Patterns We Noticed Together",
       },
       {
         type: "paragraph",
-        text: "Everything at Doro Mind is built around this definition. Our clinical team is not just focused on medication management — we pay close attention to physical health, sleep, nutrition, side-effect burden, daily functioning, and social connectedness. Our Doro Guides walk alongside families to coordinate care and provide ongoing support between appointments.",
+        text: "Rather than providing a rigid roadmap, our guests shared several patterns that often emerge when families and individuals navigate this stage of recovery together:",
       },
       {
-        type: "quote",
-        text: "A diagnosis doesn't have to define a person. Nor does it define your role as a caregiver.",
+        type: "bulletList",
+        items: [
+          "The \"Push and Pull\" of Progress: Many families notice a natural tension between wanting to nudge a loved one toward the next step and the essential need to step back and allow for rest.",
+          "The Weight of \"Negative\" Symptoms: It is common for energy and motivation to lag behind medical stability, which can feel like trying to \"trudge through concrete\" just to get through the day.",
+          "The Shift from Sprinting to Hiking: We discussed moving away from a \"finish line\" mentality. Instead, recovery often looks like building endurance for a long journey and making plenty of space for recharging along the way.",
+          "Validating the \"Baby Steps\": We saw a pattern of success in celebrating small, consistent victories, such as making the bed, noting that these are the true building blocks of confidence.",
+          "Agency and Identity: A major theme was the importance of the individual regaining their own sense of agency while defining what a meaningful life looks like for them today.",
+        ],
+      },
+      {
+        type: "subheading",
+        text: "Moving Forward Together",
       },
       {
         type: "paragraph",
-        text: "If you are on this journey and wondering whether recovery is possible for your loved one — we want you to know that it is. And we want to help you get there.",
+        text: "During the session, we shared deeply personal reflections on releasing self-blame and recognizing that everyone involved is doing their best in a world they cannot fully control. Recovery is not a fixed point in time but a developing process. It is a shared journey of building a community that supports a full and resilient life.",
+      },
+      {
+        type: "subheading",
+        text: "Get Involved",
+      },
+      {
+        type: "paragraph",
+        text: "Your insights help us shape these conversations. If you are currently navigating the messy middle and looking for a supportive partner to walk with you, please know you do not have to do it alone. You can always reach out to our team of Guides at guides@doromind.com.",
       },
     ],
   },
   {
-    slug: "caring-for-yourself-as-a-caregiver",
-    title: "Caring for Yourself While Caring for a Loved One with SMI",
-    excerpt: "Caregiver burnout is real — and it affects the whole family. Learn why self-care isn't selfish, and practical steps to protect your own wellbeing on this journey.",
-    date: "January 5, 2026",
-    author: "The Doro Mind Team",
-    authorRole: "Clinical Editorial",
-    category: "Family & Caregiving",
-    readTime: "6 min read",
+    slug: "2025-10-20-treatment-and-hope-event",
+    title: "Our First Event Recap: Doro Mind's Treatment Philosophy and Proven Meaningful Recovery",
+    excerpt: "A recap of Doro Mind's first community event in NYC, where our clinicians discussed Serious Mental Illness, treatment philosophy, and the evidence behind meaningful recovery.",
+    date: "October 28, 2025",
+    author: "Doro Mind Team",
+    authorRole: "Doro Mind",
+    category: "Company",
+    readTime: "4 min read",
     content: [
       {
         type: "paragraph",
-        text: "If you are caring for a loved one with schizophrenia, bipolar disorder, or another serious mental illness, you are likely giving an enormous amount of yourself every day. Advocating at appointments, managing crises, monitoring medications, maintaining a stable home environment — the list is relentless.",
+        text: "We held our first community event in NYC! Kelly Chiang led a panel discussion with our clinicians, Dr. Robert Laitman and Hannah Bock, to better understand Serious Mental Illness (SMI), and get their perspectives on treatment and hope. Our core message: we have a proven model that leads to meaningful recovery for those with schizophrenia, bipolar 1, and related psychotic disorders.",
       },
       {
-        type: "paragraph",
-        text: "And yet, caregiver self-care is often the last thing families prioritize. This is a mistake — not because your needs matter more than your loved one's, but because your ability to provide consistent, compassionate support depends on your own reserves.",
-      },
-      {
-        type: "heading",
-        text: "Understanding Caregiver Burden",
-      },
-      {
-        type: "paragraph",
-        text: "Research consistently shows that caregivers of people with serious mental illness experience significantly higher rates of depression, anxiety, sleep problems, and physical health issues than the general population. They are also more likely to reduce or leave employment to provide care — with significant financial consequences.",
-      },
-      {
-        type: "callout",
-        text: "Studies estimate that over 60% of family caregivers of individuals with schizophrenia experience clinically significant levels of burden, with many meeting criteria for depression or anxiety disorders.",
-      },
-      {
-        type: "heading",
-        text: "Why Caregiver Wellbeing Matters for Recovery",
-      },
-      {
-        type: "paragraph",
-        text: "This is not just about you. Research on expressed emotion — the emotional climate within families — shows that high levels of stress, criticism, or over-involvement from caregivers are associated with higher relapse rates in people with schizophrenia. This is not a blame statement; it is a recognition that the whole family system matters.",
-      },
-      {
-        type: "paragraph",
-        text: "When caregivers are well-supported and emotionally regulated, they are better able to maintain the kind of calm, consistent presence that helps their loved one stabilize and recover.",
-      },
-      {
-        type: "heading",
-        text: "Practical Steps for Caregiver Wellbeing",
+        type: "subheading",
+        text: "About the Panelists",
       },
       {
         type: "bulletList",
         items: [
-          "Find your own therapist or counselor — someone you can speak to honestly without filtering for your loved one's feelings",
-          "Connect with a peer support group for families of people with SMI (NAMI Family Support Group is a good starting point)",
-          "Ask for help: delegate tasks to other family members, friends, or community resources",
-          "Set boundaries around crisis communication — you do not need to be available 24/7",
-          "Protect sleep as non-negotiable — sleep deprivation compounds stress and reduces resilience",
-          "Do at least one thing each week that has nothing to do with caregiving",
-          "Speak openly with your loved one's care team about your own wellbeing",
+          "Dr. Robert Laitman is the Clinical Director at Doro Mind, marathon runner, founder of Team Daniel (sponsored the film Into the Light), and published author (Meaningful Recovery from Schizophrenia & Serious Mental Illness with Clozapine). He is a fierce advocate who applies specialized knowledge, including the optimal use of clozapine, to raise the bar on treatment and family advocacy after navigating the system with his son.",
+          "Hannah Bock is the Associate Clinical Director at Doro Mind. Hannah brings front-line expertise from Rikers, Bellevue and NYC shelters, and leverages her background in tech to build sustainable, innovative support systems for marginalized populations.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "The research and clinical data they presented during the discussion underscore both a critical gap in standard care and a powerful opportunity for genuine recovery.",
+      },
+      {
+        type: "subheading",
+        text: "Key Insights from the Discussion",
+      },
+      {
+        type: "bulletList",
+        items: [
+          "The Power of Clozapine: Most effective antipsychotic, and the only FDA-indicated medication for suicide prevention (reducing risk by ~85%).",
+          "Proof in the Protocol: 70%+ of schizophrenia patients under our care achieve meaningful recovery vs. the 14% national average.",
+          "Family and caregiver advocacy is a key differentiator in successful treatment outcomes.",
+          "Recovery is long-term (slow): Patience and a long-term outlook are required. Meaningful recovery is a process, not an immediate event.",
+        ],
+      },
+      {
+        type: "callout",
+        text: "Let's continue to make meaningful recovery the new norm.",
+      },
+      {
+        type: "paragraph",
+        text: "A huge thank you to the 150+ attendees who joined us virtually and in NYC. Your participation drives awareness and hope.",
+      },
+    ],
+  },
+  {
+    slug: "inspiring-stories-of-recovery-from-into-the-light",
+    title: "Inspiring Stories of Recovery from Into The Light",
+    excerpt: "The film \"Into the Light: Meaningful Recovery from Psychosis\" features Dr. Robert Laitman and offers powerful personal stories interwoven with insights from leading medical professionals.",
+    date: "August 28, 2024",
+    author: "Doro Mind Team",
+    authorRole: "Doro Mind",
+    category: "Care",
+    readTime: "3 min read",
+    content: [
+      {
+        type: "paragraph",
+        text: "When it comes to SMI there is so much that science has proven about what works — yet the medical practice and patient access to treatment lag behind. The new film, Into the Light: Meaningful Recovery from Psychosis, will fill you with new hope for recovery and arm you with the hard evidence we need to make change. This is an eye opening exploration with powerful personal stories interwoven in with insights from leading medical professionals.",
+      },
+      {
+        type: "paragraph",
+        text: "The creation of Into The Light was sponsored by Team Daniel (a 501c3 non-profit). The film features Doro Mind medical director, Dr. Robert Laitman, as well as his son, Daniel Laitman who share details of families personal journey when Daniel was diagnosed with schizophrenia. They highlight the transformative power of finding proper treatment with clozapine and uncover the barriers that many other face in access to the right care. Following Daniel's recovery, Dr. Robert Laitman and his wife, Dr. Ann Mandel, have worked tirelessly to serve patients and families affected by psychosis with life saving new treatment approaches. This film is a chance to meet those families as well as learn from leading experts on the state-of-the-art approaches to psychosis treatment.",
+      },
+      {
+        type: "paragraph",
+        text: "Narrated by Brooke Adams and Tony Shalhoub, this is a message of hope and real help. The film features Xavier Amador Ph.D, the LEAP Method, and Author: I am Not Sick I Don't Need Help; Lisa Dixon MD, CUIMC; Ken Duckworth MD, CMO NAMI National, and Author: You Are Not Alone; Miriam Feldman, Co-Founder: SCZ: Three Moms in the Trenches and Author: He Came In With It; along with many other leading experts.",
+      },
+      {
+        type: "callout",
+        text: "Watch Into the Light: Meaningful Recovery from Psychosis at intothelightmeaningfulrecovery.com",
+      },
+    ],
+  },
+  {
+    slug: "the-diagnosis-journey",
+    title: "The Diagnosis Journey",
+    excerpt: "Getting a psychiatric diagnosis for a loved one is rarely straightforward. Here's what you need to know about how diagnoses are made, why they matter, and when to seek a second opinion.",
+    date: "August 27, 2024",
+    author: "Deborah Beckwin",
+    authorRole: "Content Strategist & Former Mental Health Worker",
+    authorBio: "Deborah Beckwin is a content strategist based in Seattle, Washington, helping business owners and companies with crafting their content. Previously, Deborah worked as a mental health worker in Chicago, serving people with severe mental illness and substance use issues. She has also worked as a project manager at the Feinberg School of Medicine's Department of Psychiatry at Northwestern University, supporting mental health outcomes research for children in Illinois' child welfare system.",
+    category: "Research",
+    readTime: "6 min read",
+    content: [
+      {
+        type: "paragraph",
+        text: "Getting a psychiatric diagnosis for a loved one is not as straightforward as receiving a diagnosis for a physical illness, like strep throat or cancer, where there's a throat swab or blood work looking for a specific marker.",
+      },
+      {
+        type: "paragraph",
+        text: "Instead, psychiatrists rely on the Diagnostic and Statistical Manual of Mental Disorders (DSM), physical exams, and monitoring of symptoms over time.",
+      },
+      {
+        type: "paragraph",
+        text: "Plus, it's often the case that there are multiple diagnoses. In particular, depressive disorders tend to happen along with anxiety and substance use disorders. Recent research has found that there are genetic links between the following disorders: autism, attention deficit hyperactivity disorder (ADHD), bipolar disorder, major depressive disorder, and schizophrenia. Additionally, symptoms can overlap with various disorders, so finding the right diagnosis can be a challenge.",
+      },
+      {
+        type: "heading",
+        text: "Finding the Right Diagnosis",
+      },
+      {
+        type: "paragraph",
+        text: "Even though diagnosing a mental health disorder can be challenging, it's still worth finding the right diagnosis for your loved one. It can be initially emotionally hard to deal with a diagnosis. You and your loved one may be experiencing all kinds of emotions: grief, shock, anger, sadness, guilt, shame, and/or disbelief. And then, on top of that, ensuring that it is the correct diagnosis may take some time.",
+      },
+      {
+        type: "paragraph",
+        text: "And it's all a part of the journey.",
+      },
+      {
+        type: "paragraph",
+        text: "Getting the right diagnosis is important for several reasons. The right diagnosis can be a useful guide for treatment, because if you have the wrong diagnosis, it can send your loved one down the wrong path with tough consequences.",
+      },
+      {
+        type: "paragraph",
+        text: "For example, if your loved one has depression but is being treated for bipolar disorder, that misdiagnosis can cause them to be on the wrong medication or receive the wrong treatment — either can cause unintentional physical or emotional harm.",
+      },
+      {
+        type: "paragraph",
+        text: "Having the right diagnosis is also important for billing insurance for services because they require it. It's also important for getting Social Security disability insurance (SSDI).",
+      },
+      {
+        type: "heading",
+        text: "Questions to Consider",
+      },
+      {
+        type: "paragraph",
+        text: "Because psychiatric diagnoses are intricate and important for getting the right treatment and support, it's important that you and your loved one understand how diagnoses were made, what symptoms to expect, and how they've been assessed.",
+      },
+      {
+        type: "paragraph",
+        text: "Here are some questions to consider as you reflect on your loved one's diagnosis journey:",
+      },
+      {
+        type: "bulletList",
+        items: [
+          "When was the initial diagnosis made?",
+          "Have additional diagnoses been given over time?",
+          "Has there been any re-evaluation since the initial diagnosis? By whom? When? How?",
+          "What are the expected symptoms for each diagnosis?",
+          "Are there overlapping symptoms for each diagnosis?",
+          "Have the diagnoses changed over time? If so, what were the reasons given?",
+          "Are there any symptoms that haven't been diagnosed or addressed?",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "If your loved one has not had their diagnoses re-evaluated in a while, or you or your loved one does not feel the diagnoses fit, or treatment seems to have stalled, or there are new or unaddressed symptoms — it's probably time for your loved one to be re-evaluated.",
+      },
+      {
+        type: "paragraph",
+        text: "As their caregiver, you are one of your loved one's most powerful advocates. You should feel empowered to talk to your loved one's healthcare providers to have them take a more thorough look.",
+      },
+      {
+        type: "paragraph",
+        text: "If they aren't responsive or you don't feel your concerns are being heard or properly addressed, you should also feel empowered to find a second opinion and/or find new healthcare providers that will listen and respond.",
+      },
+      {
+        type: "heading",
+        text: "Conclusion",
+      },
+      {
+        type: "paragraph",
+        text: "A diagnosis is part of the beginning of a journey of healing and recovery for your loved one. So it's important to revisit it, to make sure it still fits, that treatment still works, that your loved one is getting the care that they need.",
+      },
+      {
+        type: "paragraph",
+        text: "Having a correct diagnosis is an important part of an ongoing conversation that you and your loved one should have to ensure they're getting the best care and treatment available to them. So make sure you're keeping that conversation going and current and with the right people.",
+      },
+    ],
+  },
+  {
+    slug: "understanding-a-loved-ones-recovery-from-mental-illness",
+    title: "Understanding a Loved One's Recovery from Mental Illness",
+    excerpt: "There may not be a cure for your loved one's illness, but there can be recovery — recovery to the point that people can live full, enjoyable lives. Here's what recovery actually looks like.",
+    date: "August 27, 2024",
+    author: "Deborah Beckwin",
+    authorRole: "Content Strategist & Former Mental Health Worker",
+    authorBio: "Deborah Beckwin is a content strategist based in Seattle, Washington, helping business owners and companies with crafting their content. Previously, Deborah worked as a mental health worker in Chicago, serving people with severe mental illness and substance use issues. She has also worked as a project manager at the Feinberg School of Medicine's Department of Psychiatry at Northwestern University, supporting mental health outcomes research for children in Illinois' child welfare system.",
+    category: "Research",
+    readTime: "8 min read",
+    content: [
+      {
+        type: "paragraph",
+        text: "As you take care of your loved one, you may have wondered if the current challenges they're facing (e.g., taking medication on time, doing their daily tasks, remaining sober) will ever change or lessen over time. Although every person's journey is unique, having a severe mental illness isn't the end. There is hope to be found.",
+      },
+      {
+        type: "paragraph",
+        text: "You may think that your caregiving just keeps them alive, but it's doing a lot more than that. You're helping them to create a stable life and future for themselves. The same goes for having good treatment and support from medical providers and others.",
+      },
+      {
+        type: "paragraph",
+        text: "There may not be a cure for your loved one's illness, but there can be recovery — recovery to the point that people can live full, enjoyable lives.",
+      },
+      {
+        type: "heading",
+        text: "Recovery as a Journey",
+      },
+      {
+        type: "paragraph",
+        text: "First let's talk about what recovery is like when we're talking about mental health.",
+      },
+      {
+        type: "paragraph",
+        text: "You've probably heard of recovery in terms of a substance use disorder, where you focus on a journey of wellbeing, not a destination like abstinence or being 'cured.' It allows for relapse being a part of the recovery process, not as a failure or detour.",
+      },
+      {
+        type: "paragraph",
+        text: "The same goes for mental health recovery. Instead of focusing on a life without a mental illness, the focus is on managing symptoms and living a fulfilled life. Your caregiving can be vital to your loved one's recovery journey.",
+      },
+      {
+        type: "paragraph",
+        text: "Research has shown that over time, people can recover from severe mental illness or have remission from their illness, and the likelihood grows as a person ages. Treatment for illnesses such as bipolar disorder, depression, and schizophrenia is effective at promoting recovery.",
+      },
+      {
+        type: "paragraph",
+        text: "Recovery rates vary and you may find these rates higher than you'd expect. With schizophrenia, studies have shown that it can range from between 46 to 84 percent of people recover. Treatment for depression typically helps 60 to 80 percent of patients. With bipolar disorder, it's been reported that 80 percent of people treated recover.",
+      },
+      {
+        type: "heading",
+        text: "Elements of Recovery",
+      },
+      {
+        type: "paragraph",
+        text: "Treatment is just one part of a stable life with a severe mental illness. The Substance Abuse and Mental Health Services Administration (SAMHSA) identified four life dimensions that support recovery:",
+      },
+      {
+        type: "bulletList",
+        items: [
+          "Health – maintaining one's physical and emotional wellbeing through informed, healthy choices",
+          "Home – a safe, stable place to live",
+          "Purpose – having meaningful activities, such as volunteering, a job, or school; also involves having the resources, income, and independence to take part in society",
+          "Community – supportive relationships such as family and friends, providing love and hope",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "SAMHSA also provided 10 guiding principles of recovery that can guide your caregiving and support of your loved one:",
+      },
+      {
+        type: "bulletList",
+        items: [
+          "Hope. Recovery as a journey has to be believed in, that things will get better. Hope is the foundation and activator of the recovery journey.",
+          "Person-driven. The recovery journey is your loved one's and they're in the driver's seat of their life. You are a trusted companion and guide.",
+          "Many pathways. There is not just one way to engage in a recovery journey. We're all different. What works for one person may not work for another.",
+          "Holistic. Recovery is a comprehensive process, involving spirit, mind, body — as well as a community.",
+          "Peers and allies. Peer support for both your loved one and yourself can be crucial for recovery.",
+          "Relational. Community support from several sources — from family and friends, from support groups, from spiritual communities — can create a vital web of support.",
+          "Culturally relevant. Treatment and support your loved one receives should be personalized to their cultural background, values, and traditions.",
+          "Trauma-informed. The treatment and support your loved one receives should be trauma-informed, focusing on creating safety and trust.",
+          "Strengths and responsibilities. We all have strengths that we can offer to each other and draw upon for resilience.",
+          "Respect. Communities and families should respect, accept, and appreciate people like your loved one who is in recovery.",
         ],
       },
       {
         type: "heading",
-        text: "When to Seek Professional Support",
+        text: "A Picture of Recovery",
       },
       {
         type: "paragraph",
-        text: "If you are experiencing persistent sadness, anxiety that does not lift, difficulty functioning at work or in relationships, or thoughts of hopelessness — please seek support for yourself. These are signs that you need care, not a sign of weakness.",
+        text: "Recovery is not linear, and your loved one's journey may look different than anyone else's. It can look like three steps forward, two steps back, but progress is still being made. That could look like changes in medication, relationships, job status, health and wellbeing, or substance use.",
+      },
+      {
+        type: "paragraph",
+        text: "Ultimately, when recovery is going well, your loved one knows that they are safe, supported, loved, and accepted by not just you, but also by other friends and family. They live in a safe environment. They feel plugged into their communities through volunteering, working, playing, and/or making friends.",
+      },
+      {
+        type: "paragraph",
+        text: "Recovery does not happen in a straight line. With severe mental illness, you're most likely looking at a lifelong diagnosis. It does not mean it's the end of the story for your loved one.",
       },
       {
         type: "quote",
-        text: "You cannot pour from an empty cup. Taking care of yourself is part of taking care of your loved one.",
+        text: "What it does mean is a new story emerges, springing from an old life. It's a new story of empowered, informed choices, of community acceptance, of self-confidence, and of love.",
+      },
+      {
+        type: "paragraph",
+        text: "Whatever recovery means for your loved one, it means their goals must be supported by hope that the recovery process does work. The journey may look like a squiggly line, but there is ultimately forward movement.",
+      },
+    ],
+  },
+  {
+    slug: "5-things-you-can-do-if-someone-you-care-about-is-hearing-voices",
+    title: "Hearing Voices: 5 Things You Can Do If Someone You Care About Is Hearing Voices",
+    excerpt: "If your loved one tells you they are hearing voices, here are 5 tips to be supportive of their needs — from validating their experience to connecting them with the right professionals.",
+    date: "August 27, 2024",
+    author: "Matthew Montañez",
+    authorRole: "Former Co-founder & CTO, Akin Mental Health",
+    authorBio: "Matthew is the former Co-founder and CTO of Akin Mental Health. He is passionate about finding ways to support families navigating mental illness based on his own experience with his brother.",
+    category: "Research",
+    readTime: "7 min read",
+    content: [
+      {
+        type: "paragraph",
+        text: "I've spent countless hours trying to convince my brother that the voices in his head weren't real. Years later, he's convinced me that they are.",
+      },
+      {
+        type: "paragraph",
+        text: "It's normal to feel concerned when a loved one hears voices. You might fear that the voices, also known as auditory hallucinations, are a symptom of a lifelong severe mental illness. You might try to deny or explain away the experience for yourself and your loved one: maybe the TV was on in the other room, or maybe it was a dream. This is how I felt when I first learned that my brother was hearing voices.",
+      },
+      {
+        type: "paragraph",
+        text: "If your loved one tells you that they are hearing voices, here are 5 tips that you can follow to be supportive of their needs.",
       },
       {
         type: "heading",
-        text: "How Doro Mind Supports Caregivers",
+        text: "1. Validate and Empathize",
       },
       {
         type: "paragraph",
-        text: "Caregiver support is built into both of our programs — Doro Care and Doro Compass. We work with the whole family, providing psychoeducation, regular communication, and dedicated attention to the wellbeing of those who show up day after day for their loved ones.",
+        text: "When first learning about a loved one's voices, a common gut reaction is to deny their experience, or try convincing them that the voices aren't real. The problem is: the experience is very real to your loved one. When you try to convince them that it isn't, you may drive a wedge between the two of you and suggest to your loved one that they should hide or suppress what they're going through.",
       },
       {
         type: "paragraph",
-        text: "You are not alone in this. Reach out to our team any time.",
+        text: "Even though it's difficult to imagine what it's like to hear voices, it's important to show your loved one that you're willing to listen and try to understand what they're experiencing.",
+      },
+      {
+        type: "paragraph",
+        text: "Rather than fixate on what the voices are saying, try to empathize with the feelings that your loved one is expressing. If your loved one is expressing paranoia and is distressed by the voices, you can acknowledge that feeling, and offer to help them feel safer in their environment.",
+      },
+      {
+        type: "callout",
+        text: "The goal is for your loved one to feel comfortable reaching out to you for support if the voices become distressing.",
+      },
+      {
+        type: "heading",
+        text: "2. Be Curious",
+      },
+      {
+        type: "paragraph",
+        text: "If your loved one is open to it, ask them to describe the voices to you. Is it one voice or many? Who are they? When did they arrive? What do they like to talk about?",
+      },
+      {
+        type: "paragraph",
+        text: "The purpose isn't to interrogate your loved one or convince them that the voices aren't real, but to better understand what their experience is like. Having this discussion can help you gain better insight into the purpose that the voices serve in their lives. This also helps to make the experience of hearing voices feel less ominous, more manageable, and sometimes even valuable.",
+      },
+      {
+        type: "heading",
+        text: "3. Learn More About Voice Hearing",
+      },
+      {
+        type: "paragraph",
+        text: "It's estimated that 1 out of every 10 people will experience hearing voices at some point in their lives. Voices can be distressing or they can be positive. A person may hear voices once, for a period of time, or continuously throughout their lives.",
+      },
+      {
+        type: "paragraph",
+        text: "Voices are sometimes described as thoughts and emotions that are hard to cope with — like difficult feelings stemming from trauma — that our brains externalize for our own protection.",
+      },
+      {
+        type: "paragraph",
+        text: "The experience of hearing voices is often associated with a severe mental illness. However, it's not true that every person requires a diagnosis or medication to manage their voices. In fact, many people live well with voices. Many voice hearers find that the key to living well with voices is to change their relationship with the voices.",
+      },
+      {
+        type: "heading",
+        text: "4. Connect Your Loved One with Peers",
+      },
+      {
+        type: "paragraph",
+        text: "Learning from other voice hearers can be an incredibly powerful experience for you and your loved one.",
+      },
+      {
+        type: "paragraph",
+        text: "The Hearing Voices Network is a wonderful resource which offers peer support groups where voice hearers can share their experiences without judgment.",
+      },
+      {
+        type: "paragraph",
+        text: "Recently, I joined a Hearing Voices Network support group with my brother. He was able to ask others questions about their experiences. We discovered that voices have lots of variety: some seem to be spirits, others animals, others ancestors. This was a valuable insight for both of us.",
+      },
+      {
+        type: "heading",
+        text: "5. Connect Your Loved One with Professionals",
+      },
+      {
+        type: "paragraph",
+        text: "If your loved one is distressed, you can offer to connect them to a mental health professional who can assess whether or not a diagnosis and, therefore, treatment might be appropriate. Keep in mind that diagnoses are tools intended to support your loved one and guide their treatment.",
+      },
+      {
+        type: "paragraph",
+        text: "Diagnoses often change over time, and it's never helpful to identify your loved one solely by their psychiatric diagnosis. Some voice hearers benefit from medication that can be prescribed by a psychiatrist, but medication isn't the only option.",
+      },
+      {
+        type: "paragraph",
+        text: "CBT for psychosis (CBTp) and Compassion Focused Therapy are two types of therapy that can help a person learn to effectively manage auditory hallucinations.",
+      },
+      {
+        type: "paragraph",
+        text: "If your loved one has recently started hearing voices, you might investigate First Episode Psychosis programs in your area that can help evaluate your loved one. These programs often include family members in the treatment process.",
+      },
+      {
+        type: "heading",
+        text: "Conclusion",
+      },
+      {
+        type: "paragraph",
+        text: "It can be very difficult to accept that your loved one hears voices and to understand what that experience is like. I know, it took me over a decade to stop arguing with my brother and start listening. Once you accept that your loved one may be experiencing a reality different than yours, there are many ways that you can be supportive. At Doro Mind, we've developed a program to help friends and family members like you build the knowledge and skills to better support your loved one when mental health challenges arise.",
+      },
+    ],
+  },
+  {
+    slug: "anosognosia-a-practical-explanation-for-families-navigating-schizophrenia",
+    title: "Anosognosia: A Practical Explanation for Families Navigating Schizophrenia",
+    excerpt: "Anosognosia — sometimes called \"lack of insight\" — affects about 50% of people diagnosed with schizophrenia. Understanding it can help families shift their perspective and focus on what actually helps.",
+    date: "August 26, 2024",
+    author: "Stephanie Greer, PhD",
+    authorRole: "Director of Product Management, Doro Mind",
+    authorBio: "Stephanie Greer holds a PhD in neuroscience from UC Berkeley, and has led development of evidence based digital health products at Apple health special projects and Hopelab. Stephanie is the former co-founder of Akin Mental Health where she worked with hundreds of families supporting loved ones with mental illness.",
+    category: "Research",
+    readTime: "10 min read",
+    content: [
+      {
+        type: "heading",
+        text: "What does anosognosia mean and where does it come from?",
+      },
+      {
+        type: "paragraph",
+        text: "Anosognosia is a medical term derived from a combination of Greek words — a (without), nosos (disease) and gnosis (knowledge). The literal translation is \"lack of knowledge of the disease,\" although Anosognosia is often referred to as \"lack of insight\".",
+      },
+      {
+        type: "paragraph",
+        text: "Anosognosia was originally used by neurologists. The neurologists were treating patients with brain damage and noticed a puzzling symptom. Some of the patients were unable to perceive their injuries. For example, someone with the condition may have a paralyzed leg yet continue to believe that their leg is normal and not paralyzed. When pressed about why they can't stand, move or lift their leg, they respond in one of two ways. Some may insist that they can move their leg, but don't want to at the moment. While others say they have moved their legs and become frustrated with people who tell them they haven't.",
+      },
+      {
+        type: "paragraph",
+        text: "Neurologists also use the term Anosognosia for changes in Alzheimer's disease when a person may be unaware that they are losing abilities and memories.",
+      },
+      {
+        type: "heading",
+        text: "Anosognosia and schizophrenia",
+      },
+      {
+        type: "paragraph",
+        text: "Anosognosia is a common problem in schizophrenia. Many people diagnosed with schizophrenia reject the diagnosis intensely and persistently even when there appears to be obvious evidence of the symptoms. Dr. Xavier Amador, psychologist and author of the book I'm Not Sick, I Don't Need Help, has led the way in building recognition and awareness of anosognosia in schizophrenia.",
+      },
+      {
+        type: "paragraph",
+        text: "Dr. Amador has lobbied successfully for its inclusion in notes on schizophrenia and schizoaffective disorder diagnoses in the Diagnostic and Statistical Manual (DSM). The DSM is the gold standard for diagnostic information in the U.S. In the DSM, \"low\" or \"absent insight\" can describe symptoms in many other diagnoses as well, including OCD, body dysmorphia, and bipolar, among others. Dr. Amador's research estimates that 50% of people with a schizophrenia diagnosis have persistent anosognosia that does not go away with medication.",
+      },
+      {
+        type: "paragraph",
+        text: "Dr. Amador knows personally about the struggles that families go through when a loved one has anosognosia. To help families, he has developed the LEAP method (which stands for listen, empathize, agree, and partner) for communicating with people experiencing anosognosia.",
+      },
+      {
+        type: "heading",
+        text: "Controversy over the application of anosognosia in schizophrenia",
+      },
+      {
+        type: "paragraph",
+        text: "While there is agreement among many experts that anosognosia is an appropriate term that applies to schizophrenia and psychosis — there is still considerable controversy over the use of this term among psychiatrists, mental health advocates, and people with schizophrenia. Many psychiatrists and psychologists with expertise in schizophrenia prefer to discuss \"lack of insight\" which can be on a spectrum and is also expected to change over time.",
+      },
+      {
+        type: "paragraph",
+        text: "A central problem in the controversy is that claiming someone has anosognosia can invalidate their own lived experience and be disempowering. Disempowering a person living with extreme experiences, like psychosis, may actively work against helping them to develop insight.",
+      },
+      {
+        type: "paragraph",
+        text: "There is now considerable evidence that it is possible for insight (and therefore anosognosia) to change over time. Work from Dr. Turkington in the UK shows that when surveyed overtime, a person with schizophrenia who typically denies the condition and any symptoms will have variability in their insight over the course of weeks or months.",
+      },
+      {
+        type: "paragraph",
+        text: "There are also specific therapies including cognitive behavioral therapy for psychosis (CBTp) that work to improve insight over time and help someone to connect their thoughts and behaviors to their goals and values. Dr. Paul Lysaker and colleagues have also developed a manualized treatment program called Metacognitive Reflection and Insight Therapy (MERIT) to address insight.",
+      },
+      {
+        type: "callout",
+        text: "Rather than seeing the adult brain as a fixed machine — we now know that the brain has the ability to change, adapt, and heal in dramatic ways long into adulthood.",
+      },
+      {
+        type: "paragraph",
+        text: "A key, and dangerous, issue in the controversy over the existence of anosognosia in schizophrenia is that it has been inappropriately used to justify the use of physical force, restraints and use of forced medication or sedation. These tactics can be traumatizing to anyone, regardless of the presence or absence of anosognosia. Research shows these tactics can cause long term damage and make recovery less likely.",
+      },
+      {
+        type: "heading",
+        text: "What does anosognosia feel like?",
+      },
+      {
+        type: "paragraph",
+        text: "Clearly, it is difficult to know firsthand what it is like to experience anosognosia. It is natural to assume that holding beliefs that conflict with everyone around you would be distressing, confusing, and isolating. We can learn a lot from the people whose insight changed over time and can reflect on times when they denied or disagreed with their diagnosis.",
+      },
+      {
+        type: "paragraph",
+        text: "Professor Elyn Saks shared her personal story in the American Journal of Psychiatry. She describes herself \"as a person with schizophrenia who denied for decades that she was ill, even in the face of many, many episodes of clear psychosis.\" In the article, she explains how her reasoning changed over time with new experiences. Professor Saks emphasizes the importance of being able to talk with others about her thought process for rejecting the diagnosis.",
+      },
+      {
+        type: "heading",
+        text: "How do I deal with anosognosia as a family member?",
+      },
+      {
+        type: "paragraph",
+        text: "At first, it can be a relief to learn the term 'anosognosia' and finally be able to put a name to what otherwise feels like dealing with a brick wall. It's natural for family members to start out assuming that symptoms of anosognosia are instead very hurtful behaviors such as: intentional lies, manipulation tactics, means of escaping responsibility, gaslighting tactics, or forms of denial.",
+      },
+      {
+        type: "paragraph",
+        text: "When you start to recognize anosognosia as an unintentional consequence of the condition, it can help you shift your perspective and focus on helping your loved one. Your own mental health will improve when you can make sense of something that has felt meaningless, bewildering, or hurtful.",
+      },
+      {
+        type: "paragraph",
+        text: "Still, as a family member, the recognition of anosognosia is not enough to help you with the day to day challenges. It is painful when you cannot share reality with someone that you care about. Parents will often feel a sense of ambiguous grief — yearning for their adult child to recognize and share their experience of the world together.",
+      },
+      {
+        type: "quote",
+        text: "In the face of different worlds, the goal for many families becomes: how can I work together with my loved one even when we see the world very differently?",
+      },
+      {
+        type: "paragraph",
+        text: "Just as insight and anosognosia are on a spectrum, so too is the kind of engagement that is possible with your loved one. With the right support, communication tools, and treatment, there are ways to work together even when you find yourself in different worlds.",
+      },
+    ],
+  },
+  {
+    slug: "akin-mental-health-is-proudly-moving-to-doro-mind",
+    title: "Akin Mental Health is Proudly Moving to Doro Mind",
+    excerpt: "Today, Akin Mental Health is proudly moving to become part of Doro Mind — a mission- and values-aligned home to advance the vision of family support for serious mental illness.",
+    date: "August 26, 2024",
+    author: "Stephanie Greer, PhD",
+    authorRole: "Director of Product Management, Doro Mind",
+    authorBio: "Stephanie Greer holds a PhD in neuroscience from UC Berkeley, and has led development of evidence based digital health products at Apple health special projects and Hopelab. Stephanie is the former co-founder of Akin Mental Health where she worked with hundreds of families supporting loved ones with mental illness.",
+    category: "Company",
+    readTime: "9 min read",
+    content: [
+      {
+        type: "paragraph",
+        text: "Today, as we kick off mental health awareness month, I'm thrilled to announce that Akin Mental Health is proudly moving to become part of Doro Mind. The seeds of this transition began to take root many months ago and this newly forged partnership has taken a labor of love to bring together. I couldn't imagine a more mission- and values-aligned home for Akin than Doro Mind to advance our vision of family support for serious mental illness (SMI).",
+      },
+      {
+        type: "paragraph",
+        text: "For current members of Akin, please know that your accounts will remain active and you can take your time with the self-guided program. We'll be sending you member specific communications as the transition progresses over the months ahead.",
+      },
+      {
+        type: "heading",
+        text: "Akin's Story",
+      },
+      {
+        type: "paragraph",
+        text: "In the late summer of 2020 from a home office carved out of our living room/playroom/kitchen, in our San Francisco apartment, under COVID shelter-in-place, I reached out on a newly-minted Mental Health Startup Slack channel to ask a simple question: \"Does anyone else have experience as a family member to a loved one with serious mental illness like bipolar-1 or schizophrenia? Would you be willing to talk with me?\"",
+      },
+      {
+        type: "paragraph",
+        text: "One of the first responses I got was from a stranger, Matthew Montañez, who shared with me the winding road his family traveled as his brother navigated schizoaffective disorder over the preceding two decades. I shared my story too, and it began to dawn on me that I wasn't alone in my experiences. We didn't know it at the time but this would be the beginning of a deep partnership to build Akin Mental Health, with the mission to improve the well-being of families impacted by serious mental illness (SMI).",
+      },
+      {
+        type: "paragraph",
+        text: "I mention this origin story because it is at the core of what Akin has always been about: families impacted by SMI getting together to connect with each other, share learnings, build skills and work hard to improve the path for everyone.",
+      },
+      {
+        type: "paragraph",
+        text: "Over the next few months, we explored different ways to support families and crystallized our ideas about the company we wanted to build. We incorporated in May 2021, pitched investors and received our first company funding a year (to the day) from that first conversation about our own families' struggles.",
+      },
+      {
+        type: "paragraph",
+        text: "Akin's Family Program has now reached hundreds of families, our newsletter has grown to thousands of followers, and our relationships within our own families have taken on new depth. Our mighty team of six (at our peak) are the most genuine, whole-hearted and talented people I've ever had the pleasure of working with.",
+      },
+      {
+        type: "paragraph",
+        text: "The stories of the families I've walked beside as a co-founder and a Family Guide at Akin have touched my heart deeply. What I am most proud of when I think about this journey is this: no matter how much they engaged, families told us that Akin gave them hope. Over nearly 200 live workshops, that was the one word we heard most at the end of each session: hope.",
+      },
+      {
+        type: "heading",
+        text: "Turning to a New Chapter",
+      },
+      {
+        type: "paragraph",
+        text: "Many companies struggled with the financial realities that hit in 2023, and Akin was no exception. While we tried dozens of approaches to business model, investor pitches, and grant applications, ultimately we needed to cut down on costs and on what we were able to offer through Akin.",
+      },
+      {
+        type: "paragraph",
+        text: "As much as the financial outlook took center stage, there was a new worry keeping me up at night. I started to question whether our model of only engaging with the family members of people with SMI, would ever be enough to make the impact we wanted to see in the world. We would hear things like:",
+      },
+      {
+        type: "bulletList",
+        items: [
+          "\"I hear you tell me that the evidence shows teams have treatment outcomes and we need to collaborate – but there is no team. No one else will help. I'm the only one left. Now what?\"",
+          "\"My son came home after months, you would be proud of how I used the new communication skills and we had the best conversation we've had in years. I thought he might start seeing a doctor again but we couldn't set up any appointments in time, and then he left.\"",
+          "\"I reached out to the psychiatrist like you taught me, shared that I wanted to help, and told them what is happening while my daughter is living with me. The only reply I got said that they would not read my emails and I shouldn't send any more.\"",
+        ],
+      },
+      {
+        type: "heading",
+        text: "Recovery Happens in Collaboration",
+      },
+      {
+        type: "paragraph",
+        text: "In our workshops at Akin, we always started our sessions with a quick reminder of our four principles for family support: (1) Mental illness impacts the whole family; (2) Your response matters; (3) You matter; (4) Recovery happens in collaboration.",
+      },
+      {
+        type: "paragraph",
+        text: "Of all the family members I've met who have loved ones navigating SMI, I don't think I've met anyone who embodies that last principle \"recovery happens in collaboration\" as deeply as Mimi Liu and the team she has built at Doro Mind.",
+      },
+      {
+        type: "callout",
+        text: "I'm proud to have joined Doro Mind as Director of Product Management, and proud to be able to continue the work we started with Akin with another incredible team.",
+      },
+      {
+        type: "heading",
+        text: "What Happens Next?",
+      },
+      {
+        type: "paragraph",
+        text: "First, we would love to hear from you! Please don't hesitate to reach out to stephanie@doromind.com if you want to ask questions, share thoughts or give us input into how we should approach this next chapter. We want to collaborate!",
+      },
+      {
+        type: "paragraph",
+        text: "Second, if you are currently an Akin member with access to our self-guided program, your access will remain open. Akin members will receive separate email communication about potential changes to the account in future months.",
+      },
+      {
+        type: "paragraph",
+        text: "Finally, we invite you to explore what we are building at Doro Mind. If your family is looking for improved access to expert support navigating psychosis, check out Doro Consult. If you're looking for a new care team that understands recovery — stay tuned for the launch of Doro Care.",
       },
     ],
   },

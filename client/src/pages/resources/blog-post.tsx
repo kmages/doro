@@ -266,6 +266,30 @@ export default function BlogPost() {
             </div>
           </section>
 
+          {/* ── AUTHOR ── */}
+          {post.author && (
+            <section style={{ background: CREAM, borderTop: `1px solid rgba(0,0,0,0.07)` }}>
+              <div className="max-w-3xl mx-auto px-6 py-12">
+                <p className="text-xs font-bold tracking-[0.25em] uppercase mb-5" style={{ color: ORANGE }}>About the Author</p>
+                <div className="flex items-start gap-5">
+                  <div className="w-14 h-14 rounded-full flex items-center justify-center text-white font-bold text-xl flex-shrink-0"
+                    style={{ background: MID }}>
+                    {post.author.charAt(0)}
+                  </div>
+                  <div>
+                    <p className="font-semibold text-lg leading-snug mb-0.5" style={{ color: DARK }}>{post.author}</p>
+                    <p className="text-sm mb-3" style={{ color: ORANGE }}>{post.authorRole}</p>
+                    {post.authorBio ? (
+                      <p className="text-sm leading-relaxed" style={{ color: OLIVE }}>{post.authorBio}</p>
+                    ) : (
+                      <p className="text-sm leading-relaxed" style={{ color: OLIVE }}>Doro Mind is a mental health service provider partnering with families to treat schizophrenia, bipolar disorder, and related brain disorders through expert clinical care and compassionate support.</p>
+                    )}
+                  </div>
+                </div>
+              </div>
+            </section>
+          )}
+
           {/* ── PREV / NEXT ── */}
           {(prevPost || nextPost) && (
             <section style={{ background: CREAM }}>
