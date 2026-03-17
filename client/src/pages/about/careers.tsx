@@ -1,6 +1,7 @@
 import { useState } from "react";
+import SiteHeader, { navLinks } from "@/components/SiteHeader";
 import doroLogo from "@assets/Doro-Mind-Logo-256_1773696261328.png";
-import { Menu, ChevronDown, MapPin, Phone, ChevronUp, Mail, Stethoscope, Briefcase } from "lucide-react";
+import { MapPin, Phone, ChevronDown, ChevronUp, Mail, Stethoscope, Briefcase } from "lucide-react";
 import { useSEO } from "@/hooks/use-seo";
 
 const DARK = "#252E29";
@@ -9,33 +10,6 @@ const MID = "#3D5245";
 const ORANGE = "#F09343";
 const CREAM = "#FCFCF4";
 const OLIVE = "#566B5E";
-
-const navLinks = [
-  {
-    label: "Treatment Options", href: "#",
-    children: [
-      { label: "Doro Care", href: "/treatment-options/doro-care" },
-      { label: "Doro Compass", href: "/treatment-options/doro-compass" },
-    ],
-  },
-  {
-    label: "Resources", href: "#",
-    children: [
-      { label: "Blog", href: "/resources/blog" },
-    ],
-  },
-  { label: "For Providers", href: "/for-providers" },
-  {
-    label: "About Doro Mind", href: "#",
-    children: [
-      { label: "Our Story", href: "/about/story" },
-      { label: "Our Clinical Director", href: "/about/medical-director" },
-      { label: "The Doro Team", href: "/about/team" },
-      { label: "Careers", href: "/about/careers" },
-    ],
-  },
-];
-
 
 function BulletList({ items }: { items: readonly string[] }) {
   return (
@@ -318,87 +292,12 @@ export default function Careers() {
     ogDescription: "Join a forward-thinking team dedicated to revolutionizing mental health care for people with serious mental illness. Open roles available.",
   });
 
-  const [activeDropdown, setActiveDropdown] = useState<string | null>(null);
-  const [mobileOpen, setMobileOpen] = useState(false);
-  const [mobileExpanded, setMobileExpanded] = useState<string | null>(null);
   const [footerForm, setFooterForm] = useState({ name: "", email: "", phone: "", message: "", mailing: false });
 
   return (
     <div className="min-h-screen font-sans" style={{ background: `linear-gradient(180deg, #e8e2d4 0%, ${CREAM} 35%, ${CREAM} 100%)` }}>
 
-      {/* ── HEADER ── */}
-      <header className="sticky top-0 z-50" style={{ background: DARK }}>
-        <div className="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
-          <a href="/" className="flex items-center gap-2 flex-shrink-0" data-testid="link-logo">
-            <img src={doroLogo} alt="Doro Mind" className="h-9 w-9 object-contain" />
-            <span className="text-white font-bold tracking-[0.2em] text-lg uppercase">Doro Mind</span>
-          </a>
-          <nav className="hidden md:flex items-center gap-1">
-            {navLinks.map(link => (
-              <div key={link.label} className="relative"
-                onMouseEnter={() => link.children && setActiveDropdown(link.label)}
-                onMouseLeave={() => setActiveDropdown(null)}>
-                <a href={link.href}
-                  className="flex items-center gap-1 text-white/85 hover:text-white text-sm transition-colors px-3 py-2 rounded"
-                  onClick={e => link.children && e.preventDefault()}>
-                  {link.label}
-                  {link.children && <ChevronDown size={13} className="opacity-60 mt-0.5" />}
-                </a>
-                {link.children && activeDropdown === link.label && (
-                  <div className="absolute top-full left-0 pt-1 min-w-[220px]">
-                    <div className="rounded-lg shadow-xl overflow-hidden border border-white/10" style={{ background: "#1E2822" }}>
-                      {link.children.map(child => (
-                        <a key={child.label} href={child.href}
-                          className="block px-4 py-2.5 text-sm text-white/80 hover:text-white hover:bg-white/10 transition-colors">
-                          {child.label}
-                        </a>
-                      ))}
-                    </div>
-                  </div>
-                )}
-              </div>
-            ))}
-          </nav>
-          <div className="hidden md:flex flex-col items-end gap-1 flex-shrink-0">
-            <a href="https://app.doromind.com/start" target="_blank" rel="noopener noreferrer"
-              className="px-5 py-2 rounded text-white text-sm font-semibold transition-opacity hover:opacity-90"
-              style={{ background: ORANGE }}>GET SUPPORT</a>
-            <a href="https://go.doromind.com/welcome-call" target="_blank" rel="noopener noreferrer"
-              className="text-xs font-semibold tracking-wide transition-opacity hover:opacity-80"
-              style={{ color: ORANGE }}>BOOK A CALL &rsaquo;</a>
-          </div>
-          <button className="md:hidden text-white" onClick={() => setMobileOpen(o => !o)}>
-            <Menu size={24} />
-          </button>
-        </div>
-        {mobileOpen && (
-          <div className="md:hidden px-6 pb-5 flex flex-col gap-1 border-t border-white/10" style={{ background: DARK }}>
-            {navLinks.map(link => (
-              <div key={link.label}>
-                <button className="w-full flex items-center justify-between text-white/85 text-sm py-2.5 border-b border-white/10"
-                  onClick={() => {
-                    if (link.children) setMobileExpanded(mobileExpanded === link.label ? null : link.label);
-                    else window.location.href = link.href;
-                  }}>
-                  <span>{link.label}</span>
-                  {link.children && <ChevronDown size={14} className={`transition-transform ${mobileExpanded === link.label ? "rotate-180" : ""}`} />}
-                </button>
-                {link.children && mobileExpanded === link.label && (
-                  <div className="pl-4 flex flex-col gap-0">
-                    {link.children.map(child => (
-                      <a key={child.label} href={child.href}
-                        className="text-white/65 text-sm py-2 border-b border-white/5 hover:text-white/90 transition-colors">{child.label}</a>
-                    ))}
-                  </div>
-                )}
-              </div>
-            ))}
-            <a href="https://app.doromind.com/start" target="_blank" rel="noopener noreferrer"
-              className="px-5 py-2 rounded text-white text-sm font-semibold text-center mt-3"
-              style={{ background: ORANGE }}>GET SUPPORT</a>
-          </div>
-        )}
-      </header>
+      <SiteHeader />
 
       {/* ── HERO ── */}
       <section style={{ background: DARK }}>

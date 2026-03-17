@@ -1,11 +1,12 @@
 import { useState, useEffect } from "react";
 import { useSEO } from "@/hooks/use-seo";
+import SiteHeader, { navLinks } from "@/components/SiteHeader";
 import heroImage from "@assets/Hero-image-homepage2x_1773696220635.png";
 import doroLogo from "@assets/Doro-Mind-Logo-256_1773696261328.png";
 import drLaitman from "@assets/Dr._Rob_Laitman_1773788577208.jpg";
 import {
-  Brain, Scale, Activity, Pill, Users, Check, X, Menu, ChevronDown,
-  MapPin, Phone, ChevronLeft, ChevronRight, Heart, Shield, Clock,
+  Brain, Scale, Activity, Pill, Users, Check, X,
+  MapPin, Phone, ChevronLeft, ChevronRight, ChevronDown, Heart, Shield, Clock,
   Star, Info
 } from "lucide-react";
 
@@ -16,38 +17,6 @@ const ORANGE = "#F09343";
 const CREAM = "#FCFCF4";
 const OLIVE = "#566B5E";
 
-
-const navLinks = [
-  {
-    label: "Treatment Options",
-    href: "#",
-    children: [
-      { label: "Doro Care", href: "/treatment-options/doro-care" },
-      { label: "Doro Compass", href: "/treatment-options/doro-compass" },
-    ],
-  },
-  {
-    label: "Resources",
-    href: "#",
-    children: [
-      { label: "Blog", href: "/resources/blog" },
-    ],
-  },
-  {
-    label: "For Providers",
-    href: "/for-providers",
-  },
-  {
-    label: "About Doro Mind",
-    href: "#",
-    children: [
-      { label: "Our Story", href: "/about/story" },
-      { label: "Our Clinical Director", href: "/about/medical-director" },
-      { label: "The Doro Team", href: "/about/team" },
-      { label: "Careers", href: "/about/careers" },
-    ],
-  },
-];
 
 const conditions = [
   { icon: Brain, label: "Psychosis" },
@@ -186,9 +155,6 @@ export default function Home() {
     ogDescription: "Expert psychiatric care and family support for serious mental illness — serving NY, NJ, CT with virtual support nationwide.",
   });
 
-  const [mobileOpen, setMobileOpen] = useState(false);
-  const [mobileExpanded, setMobileExpanded] = useState<string | null>(null);
-  const [activeDropdown, setActiveDropdown] = useState<string | null>(null);
   const [testimonialIdx, setTestimonialIdx] = useState(0);
   const [openFaq, setOpenFaq] = useState<number | null>(null);
   const [form, setForm] = useState({ firstName: "", lastName: "", email: "", phone: "", message: "", mailing: true });
@@ -205,101 +171,7 @@ export default function Home() {
   return (
     <div className="min-h-screen font-sans" style={{ background: `linear-gradient(180deg, #e8e2d4 0%, ${CREAM} 35%, ${CREAM} 100%)` }}>
 
-      {/* ── HEADER ── */}
-      <header className="sticky top-0 z-50" style={{ background: DARK }}>
-        <div className="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
-          <a href="/" className="flex items-center gap-2 flex-shrink-0" data-testid="link-logo">
-            <img src={doroLogo} alt="Doro Mind" className="h-9 w-9 object-contain" />
-            <span className="text-white font-bold tracking-[0.2em] text-lg uppercase">Doro Mind</span>
-          </a>
-
-          {/* Desktop nav */}
-          <nav className="hidden md:flex items-center gap-1">
-            {navLinks.map(link => (
-              <div key={link.label} className="relative"
-                onMouseEnter={() => link.children && setActiveDropdown(link.label)}
-                onMouseLeave={() => setActiveDropdown(null)}>
-                <a
-                  href={link.href}
-                  className="flex items-center gap-1 text-white/85 hover:text-white text-sm transition-colors px-3 py-2 rounded"
-                  data-testid={`link-nav-${link.label.toLowerCase().replace(/\s+/g, '-')}`}
-                  onClick={e => link.children && e.preventDefault()}>
-                  {link.label}
-                  {link.children && <ChevronDown size={13} className="opacity-60 mt-0.5" />}
-                </a>
-
-                {link.children && activeDropdown === link.label && (
-                  <div className="absolute top-full left-0 pt-1 min-w-[220px]">
-                    <div className="rounded-lg shadow-xl overflow-hidden border border-white/10"
-                      style={{ background: "#1E2822" }}>
-                      {link.children.map(child => (
-                        <a key={child.label} href={child.href}
-                          className="block px-4 py-2.5 text-sm text-white/80 hover:text-white hover:bg-white/10 transition-colors"
-                          data-testid={`link-nav-${child.label.toLowerCase().replace(/\s+/g, '-')}`}>
-                          {child.label}
-                        </a>
-                      ))}
-                    </div>
-                  </div>
-                )}
-              </div>
-            ))}
-          </nav>
-
-          <div className="hidden md:flex flex-col items-end gap-1 flex-shrink-0">
-            <a href="https://app.doromind.com/start" target="_blank" rel="noopener noreferrer"
-              className="px-5 py-2 rounded text-white text-sm font-semibold transition-opacity hover:opacity-90"
-              style={{ background: ORANGE }} data-testid="button-get-support">
-              GET SUPPORT
-            </a>
-            <a href="https://go.doromind.com/welcome-call" target="_blank" rel="noopener noreferrer"
-              className="text-xs font-semibold tracking-wide transition-opacity hover:opacity-80"
-              style={{ color: ORANGE }} data-testid="link-book-call">
-              BOOK A CALL &rsaquo;
-            </a>
-          </div>
-
-          <button className="md:hidden text-white" onClick={() => setMobileOpen(o => !o)} data-testid="button-mobile-menu">
-            <Menu size={24} />
-          </button>
-        </div>
-
-        {/* Mobile nav */}
-        {mobileOpen && (
-          <div className="md:hidden px-6 pb-5 flex flex-col gap-1 border-t border-white/10" style={{ background: DARK }}>
-            {navLinks.map(link => (
-              <div key={link.label}>
-                <button
-                  className="w-full flex items-center justify-between text-white/85 text-sm py-2.5 border-b border-white/10"
-                  onClick={() => {
-                    if (link.children) setMobileExpanded(mobileExpanded === link.label ? null : link.label);
-                    else window.location.href = link.href;
-                  }}
-                  data-testid={`button-mobile-nav-${link.label.toLowerCase().replace(/\s+/g, '-')}`}>
-                  <span>{link.label}</span>
-                  {link.children && <ChevronDown size={14} className={`transition-transform ${mobileExpanded === link.label ? 'rotate-180' : ''}`} />}
-                </button>
-                {link.children && mobileExpanded === link.label && (
-                  <div className="pl-4 flex flex-col gap-0">
-                    {link.children.map(child => (
-                      <a key={child.label} href={child.href}
-                        className="text-white/65 text-sm py-2 border-b border-white/5 hover:text-white/90 transition-colors"
-                        data-testid={`link-mobile-nav-${child.label.toLowerCase().replace(/\s+/g, '-')}`}>
-                        {child.label}
-                      </a>
-                    ))}
-                  </div>
-                )}
-              </div>
-            ))}
-            <a href="https://app.doromind.com/start" target="_blank" rel="noopener noreferrer"
-              className="px-5 py-2 rounded text-white text-sm font-semibold text-center mt-3"
-              style={{ background: ORANGE }} data-testid="button-mobile-get-support">
-              GET SUPPORT
-            </a>
-          </div>
-        )}
-      </header>
+      <SiteHeader />
 
       {/* ── HERO ── */}
       <section className="relative overflow-hidden" style={{ background: `linear-gradient(180deg, ${DARK} 0%, ${MID} 50%, ${DARK} 100%)` }}>
