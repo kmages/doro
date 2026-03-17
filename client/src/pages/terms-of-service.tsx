@@ -519,7 +519,7 @@ export default function TermsOfService() {
               <p className="text-white/40 text-xs font-semibold uppercase tracking-widest mb-4">Legal</p>
               <ul className="space-y-2">
                 <li><a href="/terms-of-service" className="text-white/60 text-sm hover:text-white transition-colors">Terms of Service</a></li>
-                <li><a href="#" className="text-white/60 text-sm hover:text-white transition-colors">Privacy Policy</a></li>
+                <li><a href="/privacy-policy" className="text-white/60 text-sm hover:text-white transition-colors">Privacy Policy</a></li>
               </ul>
             </div>
             <div>
@@ -562,7 +562,7 @@ export default function TermsOfService() {
           <div className="border-t border-white/10 pt-6 flex flex-col md:flex-row justify-between items-center gap-3">
             <p className="text-white/35 text-xs">2026 All Rights Reserved</p>
             <div className="flex gap-4">
-              <a href="#" className="text-white/35 text-xs hover:text-white/60 transition-colors">Privacy Policy</a>
+              <a href="/privacy-policy" className="text-white/35 text-xs hover:text-white/60 transition-colors">Privacy Policy</a>
               <span className="text-white/20">|</span>
               <a href="/terms-of-service" className="text-white/35 text-xs hover:text-white/60 transition-colors">Terms and Conditions</a>
             </div>
