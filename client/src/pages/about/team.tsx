@@ -275,7 +275,7 @@ export default function DoroTeam() {
             <div className="flex gap-4">
               <a href="#" className="text-white/35 text-xs hover:text-white/60 transition-colors">Privacy Policy</a>
               <span className="text-white/20">|</span>
-              <a href="#" className="text-white/35 text-xs hover:text-white/60 transition-colors">Terms and Conditions</a>
+              <a href="/terms-of-service" className="text-white/35 text-xs hover:text-white/60 transition-colors">Terms and Conditions</a>
             </div>
           </div>
         </div>

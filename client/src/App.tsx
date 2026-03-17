@@ -14,6 +14,7 @@ import Careers from "@/pages/about/careers";
 import Blog from "@/pages/resources/blog";
 import BlogPost from "@/pages/resources/blog-post";
 import ForProviders from "@/pages/for-providers";
+import TermsOfService from "@/pages/terms-of-service";
 import { useEffect } from "react";
 import { initGA } from "./lib/analytics";
 import { useAnalytics } from "./hooks/use-analytics";
@@ -33,6 +34,7 @@ function Router() {
       <Route path="/resources/blog" component={Blog} />
       <Route path="/resources/blog/:slug" component={BlogPost} />
       <Route path="/for-providers" component={ForProviders} />
+      <Route path="/terms-of-service" component={TermsOfService} />
       <Route component={NotFound} />
     </Switch>
   );

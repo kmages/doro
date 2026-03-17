@@ -12,6 +12,7 @@ This is the DoroMind.com marketing website. DoroMind is a mental health service 
 - `/about/careers` — Careers page (two job postings with expandable accordions: Doro Guide, Marketing & Events Manager)
 - `/resources/blog` — Blog listing page (6 example posts, filterable by category)
 - `/resources/blog/:slug` — Individual blog post page (full article, prev/next nav, related posts)
+- `/terms-of-service` — Terms of Service page (exact text from doromind.com, last revised April 24th, 2024)
 
 ## Current State
 The website is a full marketing landing page with all sections matching the approved design:
