@@ -118,7 +118,7 @@ export default function DoroCompass() {
           <p className="text-lg leading-relaxed mb-5" style={{ color: DARK }}>
             Whether you're managing hospital transitions, seeking a Clozapine provider in your area, or trying to understand the next steps for care, Doro Compass can help.
           </p>
-          <p className="text-lg leading-relaxed" style={{ color: OLIVE }}>
+          <p className="text-lg leading-relaxed" style={{ color: DARK }}>
             At Doro Mind, we understand that caregivers are essential partners in the recovery of your loved ones struggling with schizophrenia, psychosis, bipolar disorder, and related conditions. Our services are designed with families in mind, offering one-to-one personalized guidance, easy-to-schedule meetings, care option reviews, and much more.
           </p>
         </div>
@@ -245,7 +245,7 @@ export default function DoroCompass() {
             <p className="text-xs font-bold tracking-[0.3em] uppercase mb-3" style={{ color: ORANGE }}>Getting Started</p>
             <h2 className="text-3xl font-semibold mb-5" style={{ color: DARK }}>How to Start with Doro Compass</h2>
             <p className="text-base leading-relaxed mb-5" style={{ color: OLIVE }}>
-              Getting started with Doro Compass is simple. During your <strong style={{ color: DARK }}>free welcome call</strong>, you speak with our enrollment team who will learn more about your situation, answer your questions, and help determine whether Doro Compass is the right fit for your needs.
+              Getting started with Doro Compass is simple. During your <strong>free welcome call</strong>, you speak with our enrollment team who will learn more about your situation, answer your questions, and help determine whether Doro Compass is the right fit for your needs.
             </p>
             <p className="text-base leading-relaxed mb-8" style={{ color: OLIVE }}>
               Doro Compass is a flexible, month-to-month membership designed to adapt as your needs evolve. You don't have to figure it all out alone — with Doro Compass, you will always have a trusted guide by your side.

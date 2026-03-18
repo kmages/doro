@@ -343,14 +343,6 @@ export default function Home() {
           <p className="text-base leading-relaxed mb-6" style={{ color: OLIVE }}>
             Every family's situation is different. Our short quiz assesses <strong style={{ color: DARK }}>10 important dimensions of recovery</strong> for you or your loved one and generates an <strong style={{ color: DARK }}>example personalized care plan</strong> — helping you understand where you are today and what kind of support could make the greatest difference.
           </p>
-          <div className="flex flex-wrap justify-center gap-2 mb-8">
-            {["Clinical Stability", "Medication Management", "Family Involvement", "Social Connection", "Daily Functioning", "Safety Planning", "Housing & Environment", "Physical Wellness", "Meaningful Activity", "Quality of Life"].map(dim => (
-              <span key={dim} className="text-xs font-medium px-3 py-1 rounded-full border"
-                style={{ color: MID, borderColor: "#c5d4c9", background: "#f5f8f6" }}>
-                {dim}
-              </span>
-            ))}
-          </div>
           <a href="https://app.doromind.com/quiz" target="_blank" rel="noopener noreferrer"
             className="inline-block px-8 py-3 rounded text-white text-sm font-semibold transition-opacity hover:opacity-90"
             style={{ background: ORANGE }} data-testid="button-take-quiz">

@@ -56,7 +56,7 @@ export default function Blog() {
       </section>
 
       {/* ── CATEGORY FILTER ── */}
-      <section style={{ background: DARK2 }}>
+      <section className="sticky top-16 z-40" style={{ background: DARK2 }}>
         <div className="max-w-5xl mx-auto px-6 py-5 flex flex-wrap gap-2">
           {CATEGORIES.map(cat => (
             <button

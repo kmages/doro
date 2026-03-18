@@ -147,7 +147,7 @@ export default function DoroCare() {
           <p className="text-lg leading-relaxed mb-5" style={{ color: DARK }}>
             At Doro Mind, we created Doro Care to offer a clear, supportive path forward. Our program provides expert counseling and medication management from providers who specialize in serious mental illness.
           </p>
-          <p className="text-lg leading-relaxed" style={{ color: OLIVE }}>
+          <p className="text-lg leading-relaxed" style={{ color: DARK }}>
             Rooted in expertise and delivered with compassion, our Doro Care program ensures your loved one receives the treatment they need to move toward recovery — while empowering you with the guidance, resources, and support to care for your loved one with confidence.
           </p>
         </div>
@@ -264,7 +264,7 @@ export default function DoroCare() {
             <p className="text-base leading-relaxed mb-5" style={{ color: OLIVE }}>
               Our expert-led program is designed to meet your loved one exactly where they are, while offering you the support you need as a caregiver through our membership plans.
             </p>
-            <p className="text-base leading-relaxed mb-8" style={{ color: DARK }}>
+            <p className="text-base leading-relaxed mb-8" style={{ color: OLIVE }}>
               During your <strong>free welcome call</strong>, you speak with our enrollment team who will listen to your concerns, answer your questions, and understand how we can help your family. We will then send you a membership proposal outlining the next steps.
             </p>
             <a href="https://app.doromind.com/start" target="_blank" rel="noopener noreferrer"
