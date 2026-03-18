@@ -3,7 +3,7 @@ import { useEffect } from "react";
 interface SEOProps {
   title: string;
   description: string;
-  canonical: string;
+  canonical?: string;
   ogTitle?: string;
   ogDescription?: string;
   ogType?: string;
@@ -36,7 +36,9 @@ export function useSEO({ title, description, canonical, ogTitle, ogDescription, 
     setMetaTag('meta[property="og:title"]', "property", "og:title", ogTitle ?? title);
     setMetaTag('meta[property="og:description"]', "property", "og:description", ogDescription ?? description);
     setMetaTag('meta[property="og:type"]', "property", "og:type", ogType);
-    setMetaTag('meta[property="og:url"]', "property", "og:url", canonical);
-    setLinkTag("canonical", canonical);
+    if (canonical) {
+      setMetaTag('meta[property="og:url"]', "property", "og:url", canonical);
+      setLinkTag("canonical", canonical);
+    }
   }, [title, description, canonical, ogTitle, ogDescription, ogType]);
 }

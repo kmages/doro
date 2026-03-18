@@ -9,7 +9,7 @@ import doroCompassImg from "@assets/Group-2383_1773791030383.png";
 import foundersImg from "@assets/founders_1773803517183.png";
 import contactImg from "@assets/Frame-143724550_1773803679162.png";
 import {
-  Brain, Scale, Activity, Pill, Users, Check, X,
+  Brain, Scale, Activity, Pill, Users, Check, X, Heart,
   MapPin, Phone, ChevronLeft, ChevronRight, ChevronDown, Shield, Clock,
   Star, Info
 } from "lucide-react";
