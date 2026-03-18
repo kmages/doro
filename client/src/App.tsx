@@ -25,7 +25,6 @@ function Router() {
   
   return (
     <Switch>
-      <Route path="/" component={Home} />
       <Route path="/treatment-options/doro-care" component={DoroCare} />
       <Route path="/treatment-options/doro-compass" component={DoroCompass} />
       <Route path="/about/story" component={OurStory} />
@@ -37,6 +36,7 @@ function Router() {
       <Route path="/for-providers" component={ForProviders} />
       <Route path="/terms-of-service" component={TermsOfService} />
       <Route path="/privacy-policy" component={PrivacyPolicy} />
+      <Route path="/" component={Home} />
       <Route component={NotFound} />
     </Switch>
   );
