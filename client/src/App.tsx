@@ -14,6 +14,7 @@ import Careers from "@/pages/about/careers";
 import Blog from "@/pages/resources/blog";
 import BlogPost from "@/pages/resources/blog-post";
 import ForProviders from "@/pages/for-providers";
+import Psychosis from "@/pages/conditions/psychosis";
 import TermsOfService from "@/pages/terms-of-service";
 import PrivacyPolicy from "@/pages/privacy-policy";
 import Waitlist from "@/pages/waitlist";
@@ -35,6 +36,7 @@ function Router() {
       <Route path="/about/careers" component={Careers} />
       <Route path="/resources/blog" component={Blog} />
       <Route path="/resources/blog/:slug" component={BlogPost} />
+      <Route path="/conditions/psychosis" component={Psychosis} />
       <Route path="/for-providers" component={ForProviders} />
       <Route path="/terms-of-service" component={TermsOfService} />
       <Route path="/privacy-policy" component={PrivacyPolicy} />

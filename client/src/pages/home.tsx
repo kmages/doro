@@ -466,7 +466,7 @@ export default function Home() {
                 </div>
               ))}
             </div>
-            <a href="#" className="text-sm font-bold tracking-wide uppercase hover:underline"
+            <a href="/treatment-options/doro-care" className="text-sm font-bold tracking-wide uppercase hover:underline"
               style={{ color: ORANGE }} data-testid="link-explore-doro-care">
               EXPLORE DORO CARE &rsaquo;
             </a>
@@ -491,7 +491,7 @@ export default function Home() {
                 </div>
               ))}
             </div>
-            <a href="#" className="text-sm font-bold tracking-wide uppercase hover:underline"
+            <a href="/treatment-options/doro-compass" className="text-sm font-bold tracking-wide uppercase hover:underline"
               style={{ color: ORANGE }} data-testid="link-explore-doro-compass">
               EXPLORE DORO COMPASS &rsaquo;
             </a>
