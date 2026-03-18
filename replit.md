@@ -14,6 +14,7 @@ This is the DoroMind.com marketing website. DoroMind is a mental health service 
 - `/resources/blog/:slug` — Individual blog post page (full article, prev/next nav, related posts)
 - `/terms-of-service` — Terms of Service page (exact text from doromind.com, last revised April 24th, 2024)
 - `/privacy-policy` — Privacy Policy page (exact text from doromind.com)
+- `/waitlist` — Waitlist page (exact content from doromind.com/waitlist; linked from footers only, not main nav)
 
 ## Current State
 The website is a full marketing landing page with all sections matching the approved design:

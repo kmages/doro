@@ -823,7 +823,9 @@ export default function Home() {
             <div className="flex gap-4">
               <a href="/privacy-policy" className="text-white/35 text-xs hover:text-white/60 transition-colors" data-testid="link-privacy">Privacy Policy</a>
               <span className="text-white/20">|</span>
-              <a href="#" className="text-white/35 text-xs hover:text-white/60 transition-colors" data-testid="link-terms">Terms and Conditions</a>
+              <a href="/terms-of-service" className="text-white/35 text-xs hover:text-white/60 transition-colors" data-testid="link-terms">Terms and Conditions</a>
+              <span className="text-white/20">|</span>
+              <a href="/waitlist" className="text-white/35 text-xs hover:text-white/60 transition-colors" data-testid="link-waitlist">Waitlist</a>
             </div>
           </div>
         </div>

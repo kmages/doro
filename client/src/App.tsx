@@ -16,6 +16,7 @@ import BlogPost from "@/pages/resources/blog-post";
 import ForProviders from "@/pages/for-providers";
 import TermsOfService from "@/pages/terms-of-service";
 import PrivacyPolicy from "@/pages/privacy-policy";
+import Waitlist from "@/pages/waitlist";
 import { useEffect } from "react";
 import { initGA } from "./lib/analytics";
 import { useAnalytics } from "./hooks/use-analytics";
@@ -36,6 +37,7 @@ function Router() {
       <Route path="/for-providers" component={ForProviders} />
       <Route path="/terms-of-service" component={TermsOfService} />
       <Route path="/privacy-policy" component={PrivacyPolicy} />
+      <Route path="/waitlist" component={Waitlist} />
       <Route path="/" component={Home} />
       <Route component={NotFound} />
     </Switch>

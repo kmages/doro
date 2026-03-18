@@ -415,6 +415,8 @@ export default function DoroCare() {
               <a href="/privacy-policy" className="text-white/35 text-xs hover:text-white/60 transition-colors">Privacy Policy</a>
               <span className="text-white/20">|</span>
               <a href="/terms-of-service" className="text-white/35 text-xs hover:text-white/60 transition-colors">Terms and Conditions</a>
+              <span className="text-white/20">|</span>
+              <a href="/waitlist" className="text-white/35 text-xs hover:text-white/60 transition-colors">Waitlist</a>
             </div>
           </div>
         </div>
