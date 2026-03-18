@@ -335,17 +335,25 @@ export default function Home() {
       {/* ── FINDING SUPPORT ── */}
       <section className="bg-white">
         <div className="max-w-3xl mx-auto px-6 py-16 text-center">
-          <div className="flex items-center gap-4 mb-4">
+          <div className="flex items-center gap-4 mb-6">
             <div className="flex-1 h-px bg-gray-200" />
             <h2 className="text-2xl font-semibold whitespace-nowrap" style={{ color: DARK }}>Finding the Right Support Can Be Challenging</h2>
             <div className="flex-1 h-px bg-gray-200" />
           </div>
-          <p className="text-gray-500 mb-6">Our experts specialize in complex situations.</p>
-          <a href="https://go.doromind.com/welcome-call" target="_blank" rel="noopener noreferrer"
-            className="text-sm font-bold tracking-wide uppercase hover:underline block mb-4"
-            style={{ color: ORANGE }} data-testid="link-explore-steps">
-            EXPLORE YOUR NEXT STEPS &rsaquo;
-          </a>
+          <p className="text-base leading-relaxed mb-4" style={{ color: OLIVE }}>
+            Every family's situation is different — and choosing the right level of care is one of the most important decisions you'll make. Our short quiz is designed to help you understand where you are today and what kind of support could make the greatest difference.
+          </p>
+          <p className="text-base leading-relaxed mb-6" style={{ color: OLIVE }}>
+            In just a few minutes, you'll receive an <strong style={{ color: DARK }}>example personalized care plan</strong> based on an assessment of <strong style={{ color: DARK }}>10 important dimensions of recovery</strong> — including clinical stability, medication management, family involvement, social connection, daily functioning, safety planning, and more. Whether this is for you or a loved one, the quiz meets you where you are and helps map a path forward.
+          </p>
+          <div className="flex flex-wrap justify-center gap-2 mb-8">
+            {["Clinical Stability", "Medication Management", "Family Involvement", "Social Connection", "Daily Functioning", "Safety Planning", "Housing & Environment", "Physical Wellness", "Meaningful Activity", "Quality of Life"].map(dim => (
+              <span key={dim} className="text-xs font-medium px-3 py-1 rounded-full border"
+                style={{ color: MID, borderColor: "#c5d4c9", background: "#f5f8f6" }}>
+                {dim}
+              </span>
+            ))}
+          </div>
           <a href="https://app.doromind.com/quiz" target="_blank" rel="noopener noreferrer"
             className="inline-block px-8 py-3 rounded text-white text-sm font-semibold transition-opacity hover:opacity-90"
             style={{ background: ORANGE }} data-testid="button-take-quiz">
