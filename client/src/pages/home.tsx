@@ -239,7 +239,7 @@ export default function Home() {
             <div className="absolute top-8 -left-2 w-12 h-12 rounded-full opacity-15" style={{ background: ORANGE }} />
             <h2 className="text-3xl font-semibold relative z-10" style={{ color: DARK }}>We Help With</h2>
           </div>
-          <div className="md:col-span-3 grid grid-cols-3 gap-6">
+          <div className="md:col-span-3 grid grid-cols-2 sm:grid-cols-3 gap-6">
             {conditions.map(({ icon: Icon, label }) => (
               <div key={label} className="flex flex-col items-center gap-3 text-center" data-testid={`item-condition-${label.replace(/\s+/g, '-').toLowerCase()}`}>
                 <div className="w-16 h-16 rounded-full flex items-center justify-center" style={{ background: DARK2 }}>
@@ -336,9 +336,9 @@ export default function Home() {
       <section className="bg-white">
         <div className="max-w-3xl mx-auto px-6 py-16 text-center">
           <div className="flex items-center gap-4 mb-6">
-            <div className="flex-1 h-px bg-gray-200" />
-            <h2 className="text-2xl font-semibold whitespace-nowrap" style={{ color: DARK }}>Finding the Right Support Can Be Challenging</h2>
-            <div className="flex-1 h-px bg-gray-200" />
+            <div className="hidden sm:block flex-1 h-px bg-gray-200" />
+            <h2 className="text-2xl font-semibold" style={{ color: DARK }}>Finding the Right Support Can Be Challenging</h2>
+            <div className="hidden sm:block flex-1 h-px bg-gray-200" />
           </div>
           <p className="text-base leading-relaxed mb-6" style={{ color: OLIVE }}>
             Every family's situation is different. Our short quiz assesses <strong style={{ color: DARK }}>10 important dimensions of recovery</strong> for you or your loved one and generates an <strong style={{ color: DARK }}>example personalized care plan</strong>, helping you understand where you are today and what kind of support could make the greatest difference.
@@ -435,7 +435,7 @@ export default function Home() {
       <section style={{ background: CREAM }}>
         <div className="max-w-5xl mx-auto px-6 pb-16">
           <div className="rounded-2xl overflow-hidden grid md:grid-cols-2" style={{ background: MID }}>
-            <div className="p-10 flex flex-col justify-center">
+            <div className="p-6 md:p-10 flex flex-col justify-center">
               <h2 className="text-3xl font-semibold text-white mb-4">Help that is Helpful</h2>
               <p className="text-white/70 text-sm leading-relaxed mb-8">
                 Leaving the hospital with a paper prescription note and a pat on the back isn't going to cut it. Your life doesn't pause because a loved one is struggling. We understand that you need real help.
@@ -446,7 +446,7 @@ export default function Home() {
                 GET STARTED
               </a>
             </div>
-            <div className="p-10 flex flex-col gap-5">
+            <div className="p-6 md:p-10 flex flex-col gap-5">
               {helpFeatures.map(({ title, sub }) => (
                 <div key={title} className="flex gap-4 items-start">
                   <div className="w-9 h-9 rounded-full flex-shrink-0 flex items-center justify-center border border-white/25">
@@ -653,7 +653,7 @@ export default function Home() {
           </div>
           <div>
             <h2 className="text-2xl font-semibold mb-6" style={{ color: DARK }}>Contact Us</h2>
-            <div className="grid grid-cols-2 gap-4 mb-4">
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-4">
               <div>
                 <label className="text-xs text-gray-500 block mb-1">First Name *</label>
                 <input type="text" value={form.firstName} onChange={e => setForm({ ...form, firstName: e.target.value })}
@@ -667,7 +667,7 @@ export default function Home() {
                   style={{ color: DARK }} data-testid="input-last-name" />
               </div>
             </div>
-            <div className="grid grid-cols-2 gap-4 mb-4">
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-4">
               <div>
                 <label className="text-xs text-gray-500 block mb-1">Email *</label>
                 <input type="email" value={form.email} onChange={e => setForm({ ...form, email: e.target.value })}

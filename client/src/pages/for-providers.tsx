@@ -190,7 +190,7 @@ export default function ForProviders() {
           </p>
 
           {status === "success" ? (
-            <div className="rounded-2xl p-10 flex flex-col items-center text-center gap-5" style={{ background: MID }}>
+            <div className="rounded-2xl p-6 md:p-10 flex flex-col items-center text-center gap-5" style={{ background: MID }}>
               <CheckCircle2 size={48} color={ORANGE} strokeWidth={1.5} />
               <h3 className="text-2xl font-semibold text-white">Referral Received</h3>
               <p className="text-white/65 text-sm leading-relaxed max-w-sm">
