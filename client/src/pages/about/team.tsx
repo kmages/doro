@@ -1,5 +1,6 @@
 import { useState } from "react";
 import SiteHeader from "@/components/SiteHeader";
+import SiteFooter from "@/components/SiteFooter";
 import doroLogo from "@assets/Doro-Mind-Logo-256_1773696261328.png";
 import drLaitman from "@assets/Dr._Rob_Laitman_1773788577208.jpg";
 import hannahBock from "@assets/Hannah_Bock_03_25_1773804593659.jpg";
@@ -110,8 +111,6 @@ export default function DoroTeam() {
     ogTitle: "The Doro Team | Doro Mind",
     ogDescription: "Meet the clinicians at Doro Mind — bringing expertise, lived experience, and deep compassion to families navigating serious mental illness.",
   });
-
-  const [footerForm, setFooterForm] = useState({ name: "", email: "", message: "" });
 
   return (
     <div className="min-h-screen font-sans" style={{ background: `linear-gradient(180deg, #e8e2d4 0%, ${CREAM} 35%, ${CREAM} 100%)` }}>
@@ -224,77 +223,7 @@ export default function DoroTeam() {
         </div>
       </section>
 
-      {/* ── FOOTER ── */}
-      <footer style={{ background: DARK }}>
-        <div className="max-w-7xl mx-auto px-6 py-16">
-          <div className="grid md:grid-cols-4 gap-10 mb-12">
-            <div className="md:col-span-1">
-              <img src={doroLogo} alt="Doro Mind" className="h-7 w-auto mb-4" />
-              <p className="text-xs leading-relaxed mb-4" style={{ color: "rgba(255,255,255,0.45)" }}>
-                Partnering with families to treat schizophrenia, bipolar, and related brain disorders.
-              </p>
-              <div className="flex flex-col gap-2">
-                <div className="flex items-start gap-2">
-                  <MapPin size={12} style={{ color: ORANGE, marginTop: 2, flexShrink: 0 }} />
-                  <p className="text-xs" style={{ color: "rgba(255,255,255,0.4)" }}>418 Broadway, #5249, Albany, NY 12207</p>
-                </div>
-                <div className="flex items-center gap-2">
-                  <Phone size={12} style={{ color: ORANGE, flexShrink: 0 }} />
-                  <p className="text-xs" style={{ color: "rgba(255,255,255,0.4)" }}>(888) 535-3676</p>
-                </div>
-              </div>
-            </div>
-
-            <div>
-              <p className="text-xs font-bold tracking-[0.2em] uppercase mb-4" style={{ color: "rgba(255,255,255,0.5)" }}>Treatment</p>
-              <div className="flex flex-col gap-2.5">
-                {[["Doro Care", "/treatment-options/doro-care"], ["Doro Compass", "/treatment-options/doro-compass"]].map(([label, href]) => (
-                  <a key={label} href={href} className="text-xs hover:text-white transition-colors" style={{ color: "rgba(255,255,255,0.4)" }}>{label}</a>
-                ))}
-              </div>
-            </div>
-
-            <div>
-              <p className="text-xs font-bold tracking-[0.2em] uppercase mb-4" style={{ color: "rgba(255,255,255,0.5)" }}>Company</p>
-              <div className="flex flex-col gap-2.5">
-                {[["Our Story", "/about/story"], ["Our Clinical Director", "/about/medical-director"], ["The Doro Team", "/about/team"], ["Careers", "/about/careers"], ["For Providers", "/for-providers"], ["Blog", "/resources/blog"]].map(([label, href]) => (
-                  <a key={label} href={href} className="text-xs hover:text-white transition-colors" style={{ color: "rgba(255,255,255,0.4)" }}>{label}</a>
-                ))}
-              </div>
-            </div>
-
-            <div>
-              <p className="text-xs font-bold tracking-[0.2em] uppercase mb-4" style={{ color: "rgba(255,255,255,0.5)" }}>Contact Us</p>
-              <div className="flex flex-col gap-2.5">
-                <input placeholder="Name" value={footerForm.name} onChange={e => setFooterForm(f => ({ ...f, name: e.target.value }))}
-                  className="w-full px-3 py-2 rounded-lg text-xs outline-none"
-                  style={{ background: "rgba(255,255,255,0.07)", color: "rgba(255,255,255,0.8)", border: "1px solid rgba(255,255,255,0.12)" }} />
-                <input placeholder="Email" value={footerForm.email} onChange={e => setFooterForm(f => ({ ...f, email: e.target.value }))}
-                  className="w-full px-3 py-2 rounded-lg text-xs outline-none"
-                  style={{ background: "rgba(255,255,255,0.07)", color: "rgba(255,255,255,0.8)", border: "1px solid rgba(255,255,255,0.12)" }} />
-                <textarea placeholder="Message" rows={3} value={footerForm.message} onChange={e => setFooterForm(f => ({ ...f, message: e.target.value }))}
-                  className="w-full px-3 py-2 rounded-lg text-xs outline-none resize-none"
-                  style={{ background: "rgba(255,255,255,0.07)", color: "rgba(255,255,255,0.8)", border: "1px solid rgba(255,255,255,0.12)" }} />
-                <button className="w-full py-2 rounded-lg text-xs font-bold tracking-wide uppercase hover:opacity-90 transition-opacity"
-                  style={{ background: ORANGE, color: "#fff", fontFamily: "'Montserrat', sans-serif" }}>SEND</button>
-              </div>
-            </div>
-          </div>
-
-          <div className="border-t border-white/10 pt-6 flex flex-col md:flex-row justify-between items-center gap-3">
-            <p className="text-white/35 text-xs">2026 All Rights Reserved</p>
-            <div className="flex gap-4">
-              <a href="/privacy-policy" className="text-white/35 text-xs hover:text-white/60 transition-colors">Privacy Policy</a>
-              <span className="text-white/20">|</span>
-              <a href="/terms-of-service" className="text-white/35 text-xs hover:text-white/60 transition-colors">Terms and Conditions</a>
-              <span className="text-white/20">|</span>
-              <a href="/waitlist" className="text-white/35 text-xs hover:text-white/60 transition-colors">Waitlist</a>
-              <span className="text-white/20">|</span>
-              <a href="/member-portal-guide" className="text-white/35 text-xs hover:text-white/60 transition-colors">Member Portal Guide</a>
-            </div>
-          </div>
-        </div>
-      </footer>
+      <SiteFooter />
 
     </div>
   );
