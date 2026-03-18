@@ -340,11 +340,8 @@ export default function Home() {
             <h2 className="text-2xl font-semibold whitespace-nowrap" style={{ color: DARK }}>Finding the Right Support Can Be Challenging</h2>
             <div className="flex-1 h-px bg-gray-200" />
           </div>
-          <p className="text-base leading-relaxed mb-4" style={{ color: OLIVE }}>
-            Every family's situation is different — and choosing the right level of care is one of the most important decisions you'll make. Our short quiz is designed to help you understand where you are today and what kind of support could make the greatest difference.
-          </p>
           <p className="text-base leading-relaxed mb-6" style={{ color: OLIVE }}>
-            In just a few minutes, you'll receive an <strong style={{ color: DARK }}>example personalized care plan</strong> based on an assessment of <strong style={{ color: DARK }}>10 important dimensions of recovery</strong> — including clinical stability, medication management, family involvement, social connection, daily functioning, safety planning, and more. Whether this is for you or a loved one, the quiz meets you where you are and helps map a path forward.
+            Every family's situation is different. Our short quiz assesses <strong style={{ color: DARK }}>10 important dimensions of recovery</strong> for you or your loved one and generates an <strong style={{ color: DARK }}>example personalized care plan</strong> — helping you understand where you are today and what kind of support could make the greatest difference.
           </p>
           <div className="flex flex-wrap justify-center gap-2 mb-8">
             {["Clinical Stability", "Medication Management", "Family Involvement", "Social Connection", "Daily Functioning", "Safety Planning", "Housing & Environment", "Physical Wellness", "Meaningful Activity", "Quality of Life"].map(dim => (
