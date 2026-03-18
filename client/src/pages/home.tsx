@@ -6,6 +6,7 @@ import doroLogo from "@assets/Doro-Mind-Logo-256_1773696261328.png";
 import drLaitman from "@assets/Dr._Rob_Laitman_1773788577208.jpg";
 import doroCareImg from "@assets/Group-2392_1773790993654.png";
 import doroCompassImg from "@assets/Group-2383_1773791030383.png";
+import foundersImg from "@assets/founders_1773803517183.png";
 import {
   Brain, Scale, Activity, Pill, Users, Check, X,
   MapPin, Phone, ChevronLeft, ChevronRight, ChevronDown, Heart, Shield, Clock,
@@ -366,10 +367,8 @@ export default function Home() {
         {/* Founders */}
         <div className="max-w-5xl mx-auto px-6 py-16 grid md:grid-cols-2 gap-12 items-center">
           <div className="flex justify-center">
-            <div className="w-64 h-64 rounded-full overflow-hidden shadow-lg" style={{ background: "linear-gradient(135deg, #e8e0d4 0%, #d4c8b8 100%)" }}>
-              <div className="w-full h-full rounded-full flex items-center justify-center">
-                <Users size={64} color="rgba(61,82,69,0.3)" strokeWidth={1} />
-              </div>
+            <div className="rounded-2xl overflow-hidden shadow-xl w-full max-w-sm">
+              <img src={foundersImg} alt="Mimi Liu, Brady Richards, and Dr. Rob Laitman — Doro Mind founders" className="w-full h-auto object-cover" />
             </div>
           </div>
           <div>

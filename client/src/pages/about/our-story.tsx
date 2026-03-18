@@ -1,6 +1,7 @@
 import { useState } from "react";
 import SiteHeader, { navLinks } from "@/components/SiteHeader";
 import doroLogo from "@assets/Doro-Mind-Logo-256_1773696261328.png";
+import foundersImg from "@assets/founders_1773803517183.png";
 import { MapPin, Phone, Heart, Users, Shield, Zap } from "lucide-react";
 import { useSEO } from "@/hooks/use-seo";
 
@@ -95,6 +96,11 @@ export default function OurStory() {
         <div className="max-w-5xl mx-auto px-6 py-16">
           <p className="text-xs font-bold tracking-[0.3em] uppercase mb-4" style={{ color: ORANGE }}>How It Started</p>
           <h2 className="text-3xl font-semibold mb-10" style={{ color: DARK }}>Founded by People Who Lived It</h2>
+          {/* Founders photo */}
+          <div className="rounded-2xl overflow-hidden shadow-xl mb-10">
+            <img src={foundersImg} alt="Mimi Liu, Brady Richards, and Dr. Rob Laitman — Doro Mind founders" className="w-full h-auto object-cover" />
+          </div>
+
           <div className="grid md:grid-cols-2 gap-10 mb-12">
             {/* Mimi */}
             <div className="rounded-2xl overflow-hidden" style={{ background: DARK2 }}>
