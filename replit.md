@@ -68,12 +68,10 @@ client/
 │   ├── data/
 │   │   └── blog-posts.ts         # Blog post data (6 example posts)
 │   ├── pages/
-│   │   ├── home.tsx               # Main landing page
+│   │   ├── home.tsx               # Main landing page (FAQPage JSON-LD schema)
 │   │   ├── doro-care.tsx
 │   │   ├── doro-compass.tsx
 │   │   ├── for-providers.tsx      # Referral form, POST /api/referrals
-│   │   ├── conditions/
-│   │   │   └── psychosis.tsx
 │   │   ├── about/
 │   │   │   ├── our-story.tsx
 │   │   │   └── careers.tsx        # Job postings accordion

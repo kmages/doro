@@ -24,6 +24,7 @@ export default function BlogPost() {
     canonical: `https://doromind.com/resources/blog/${params.slug ?? ""}`,
     ogTitle: post ? post.title : "Doro Mind Blog",
     ogDescription: post ? post.excerpt : "",
+    ogType: "article",
   });
 
   const postIndex = post ? BLOG_POSTS.findIndex(p => p.slug === post.slug) : -1;

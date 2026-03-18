@@ -160,6 +160,26 @@ export default function Home() {
     ogDescription: "Expert psychiatric care and family support for serious mental illness — serving NY, NJ, CT with virtual support nationwide.",
   });
 
+  useEffect(() => {
+    const schema = {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": faqs.map(({ q, a }) => ({
+        "@type": "Question",
+        "name": q,
+        "acceptedAnswer": { "@type": "Answer", "text": a },
+      })),
+    };
+    const el = document.getElementById("faq-schema");
+    if (el) { el.textContent = JSON.stringify(schema); return; }
+    const script = document.createElement("script");
+    script.id = "faq-schema";
+    script.type = "application/ld+json";
+    script.textContent = JSON.stringify(schema);
+    document.head.appendChild(script);
+    return () => { document.getElementById("faq-schema")?.remove(); };
+  }, []);
+
   const [testimonialIdx, setTestimonialIdx] = useState(0);
   const [openFaq, setOpenFaq] = useState<number | null>(null);
   const [form, setForm] = useState({ firstName: "", lastName: "", email: "", phone: "", message: "", mailing: true });
