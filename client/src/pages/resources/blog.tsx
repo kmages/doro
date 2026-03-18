@@ -171,7 +171,7 @@ export default function Blog() {
           <a href="https://app.doromind.com/start" target="_blank" rel="noopener noreferrer"
             className="px-8 py-3 rounded text-white font-semibold text-sm transition-opacity hover:opacity-90 flex-shrink-0"
             style={{ background: ORANGE }}>
-            GET SUPPORT
+            GET STARTED
           </a>
         </div>
       </section>

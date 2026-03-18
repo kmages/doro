@@ -391,7 +391,7 @@ export default function Psychosis() {
             <a href="https://app.doromind.com/start" target="_blank" rel="noopener noreferrer"
               className="inline-block px-7 py-2.5 rounded text-white font-semibold text-sm transition-opacity hover:opacity-90"
               style={{ background: ORANGE }}>
-              GET SUPPORT
+              GET STARTED
             </a>
           </div>
           <div className="flex flex-wrap gap-2.5">

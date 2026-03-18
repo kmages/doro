@@ -110,7 +110,7 @@ export default function SiteHeader() {
             style={{ background: ORANGE, color: "#fff", fontFamily: "'Montserrat', sans-serif" }}
             data-testid="button-get-support-header"
           >
-            GET SUPPORT
+            GET STARTED
           </a>
           <a
             href="https://go.doromind.com/welcome-call"
@@ -181,7 +181,7 @@ export default function SiteHeader() {
                 className="text-center py-2.5 rounded-full text-xs font-bold tracking-wide uppercase"
                 style={{ background: ORANGE, color: "#fff", fontFamily: "'Montserrat', sans-serif" }}
               >
-                GET SUPPORT
+                GET STARTED
               </a>
               <a
                 href="https://go.doromind.com/welcome-call"
