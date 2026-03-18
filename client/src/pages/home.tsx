@@ -3,7 +3,7 @@ import { useSEO } from "@/hooks/use-seo";
 import SiteHeader, { navLinks } from "@/components/SiteHeader";
 import heroImage from "@assets/Hero-image-homepage2x_1773696220635.png";
 import doroLogo from "@assets/Doro-Mind-Logo-256_1773696261328.png";
-import drLaitman from "@assets/Dr._Rob_Laitman_1773788577208.jpg";
+import drLaitmanHome from "@assets/rob_1773804401806.png";
 import doroCareImg from "@assets/Group-2392_1773790993654.png";
 import doroCompassImg from "@assets/Group-2383_1773791030383.png";
 import foundersImg from "@assets/founders_1773803517183.png";
@@ -355,8 +355,7 @@ export default function Home() {
           </div>
           <div className="flex justify-center">
             <div className="w-56 h-56 rounded-full overflow-hidden shadow-lg flex-shrink-0">
-              <img src={drLaitman} alt="Dr. Robert Laitman, MD" className="w-full h-full object-cover"
-                style={{ objectPosition: 'center 15%', transform: 'scale(1.55)', transformOrigin: '50% 20%' }} />
+              <img src={drLaitmanHome} alt="Dr. Robert Laitman, MD" className="w-full h-full object-cover" />
             </div>
           </div>
         </div>
