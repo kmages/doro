@@ -55,9 +55,9 @@ export default function Blog() {
         </div>
       </section>
 
-      {/* ── CATEGORY FILTER ── */}
-      <section className="sticky top-16 z-40" style={{ background: DARK2 }}>
-        <div className="max-w-5xl mx-auto px-6 py-5 flex flex-wrap gap-2">
+      {/* ── CATEGORY FILTER (fixed) ── */}
+      <div className="fixed top-16 left-0 right-0 z-40" style={{ background: DARK2 }}>
+        <div className="max-w-5xl mx-auto px-6 py-4 flex flex-wrap gap-2">
           {CATEGORIES.map(cat => (
             <button
               key={cat}
@@ -71,7 +71,9 @@ export default function Blog() {
             </button>
           ))}
         </div>
-      </section>
+      </div>
+      {/* spacer so content doesn't hide behind fixed bar */}
+      <div className="h-14" />
 
       {/* ── POSTS ── */}
       <section style={{ background: CREAM }}>
