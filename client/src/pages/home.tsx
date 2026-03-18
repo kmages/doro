@@ -355,7 +355,8 @@ export default function Home() {
           </div>
           <div className="flex justify-center">
             <div className="w-56 h-56 rounded-full overflow-hidden shadow-lg flex-shrink-0">
-              <img src={drLaitman} alt="Dr. Robert Laitman, MD" className="w-full h-full object-cover object-top" />
+              <img src={drLaitman} alt="Dr. Robert Laitman, MD" className="w-full h-full object-cover"
+                style={{ objectPosition: 'center 15%', transform: 'scale(1.55)', transformOrigin: '50% 20%' }} />
             </div>
           </div>
         </div>
