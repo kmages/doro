@@ -83,7 +83,7 @@ export default function DoroCompass() {
     description: "Doro Compass offers expert guidance, care coordination, and family support for serious mental illness anywhere in the U.S. Get help navigating schizophrenia, bipolar disorder, Clozapine, and more.",
     canonical: "https://doromind.com/treatment-options/doro-compass",
     ogTitle: "Doro Compass | SMI Guidance Nationwide | Doro Mind",
-    ogDescription: "Expert guidance and steady support for families navigating serious mental illness — available anywhere in the U.S.",
+    ogDescription: "Expert guidance and steady support for families navigating serious mental illness, available anywhere in the U.S.",
   });
 
   return (
@@ -99,7 +99,7 @@ export default function DoroCompass() {
             Doro Compass
           </h1>
           <p className="text-white/75 text-lg leading-relaxed mb-8 max-w-2xl">
-            Expert guidance and steady support for families navigating serious mental illness — available nationwide.
+            Expert guidance and steady support for families navigating serious mental illness, available nationwide.
           </p>
           <a href="https://app.doromind.com/start" target="_blank" rel="noopener noreferrer"
             className="inline-block px-8 py-3 rounded text-white font-semibold text-sm transition-opacity hover:opacity-90"
@@ -137,7 +137,7 @@ export default function DoroCompass() {
               Our service is designed for families who need guidance anywhere in the U.S., even if you already have a provider.
             </p>
             <p className="text-white/75 text-sm leading-relaxed">
-              Doro Compass offers a safe space where you can understand what's happening, explore treatment options, and make informed, thoughtful choices — with expert advice, local care coordination, and practical tools to help you move forward with confidence.
+              Doro Compass offers a safe space where you can understand what's happening, explore treatment options, and make informed, thoughtful choices, with expert advice, local care coordination, and practical tools to help you move forward with confidence.
             </p>
           </div>
           <div className="flex justify-center">
@@ -184,7 +184,7 @@ export default function DoroCompass() {
               <div key={i} className="rounded-xl p-8" style={{ background: MID }}>
                 <div className="text-4xl font-serif mb-4 leading-none" style={{ color: ORANGE }}>&ldquo;</div>
                 <p className="text-white/90 text-sm leading-relaxed mb-5">{t.quote}</p>
-                <p className="text-white/55 text-xs font-medium">— {t.name}</p>
+                <p className="text-white/55 text-xs font-medium">{t.name}</p>
               </div>
             ))}
           </div>
@@ -248,7 +248,7 @@ export default function DoroCompass() {
               Getting started with Doro Compass is simple. During your <strong>free welcome call</strong>, you speak with our enrollment team who will learn more about your situation, answer your questions, and help determine whether Doro Compass is the right fit for your needs.
             </p>
             <p className="text-base leading-relaxed mb-8" style={{ color: OLIVE }}>
-              Doro Compass is a flexible, month-to-month membership designed to adapt as your needs evolve. You don't have to figure it all out alone — with Doro Compass, you will always have a trusted guide by your side.
+              Doro Compass is a flexible, month-to-month membership designed to adapt as your needs evolve. You don't have to figure it all out alone. With Doro Compass, you will always have a trusted guide by your side.
             </p>
             <a href="https://app.doromind.com/start" target="_blank" rel="noopener noreferrer"
               className="inline-block px-8 py-3 rounded text-white font-semibold text-sm transition-opacity hover:opacity-90"

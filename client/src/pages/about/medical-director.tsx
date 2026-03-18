@@ -28,11 +28,11 @@ const recognition = [
 
 export default function MedicalDirector() {
   useSEO({
-    title: "Our Clinical Director — Dr. Robert Laitman, MD | Doro Mind",
+    title: "Our Clinical Director, Dr. Robert Laitman, MD | Doro Mind",
     description: "Dr. Robert Laitman is a psychiatric internist and Clinical Director at Doro Mind, specializing in Clozapine management and the treatment of serious mental illness.",
     canonical: "https://doromind.com/about/medical-director",
     ogTitle: "Dr. Robert Laitman, MD | Doro Mind",
-    ogDescription: "Meet Dr. Robert Laitman — internationally recognized expert in Clozapine management and Clinical Director at Doro Mind.",
+    ogDescription: "Meet Dr. Robert Laitman, internationally recognized expert in Clozapine management and Clinical Director at Doro Mind.",
   });
 
   return (

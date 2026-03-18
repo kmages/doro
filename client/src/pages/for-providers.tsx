@@ -13,10 +13,10 @@ const CREAM = "#FCFCF4";
 const OLIVE = "#566B5E";
 
 const services = [
-  { icon: Pill, title: "Expert Clozapine Therapy", body: "Slow titration protocols, side-effect management, and ongoing bloodwork monitoring — led by Dr. Robert Laitman, a nationally recognized Clozapine specialist." },
-  { icon: Users, title: "Integrated, Comprehensive Care", body: "Psychiatric medication management, peer recovery coaching, case management, therapy, and family advocacy — coordinated across a cross-disciplinary team." },
-  { icon: Video, title: "Hybrid In-Person & Telehealth", body: "In-person care in the Greater New York area with telehealth available nationwide through Doro Compass — meeting your patients wherever they are." },
-  { icon: Stethoscope, title: "Caregiver & Family Support", body: "Ongoing support for caregivers and families — because we know that when caregivers are strong, recovery is more possible." },
+  { icon: Pill, title: "Expert Clozapine Therapy", body: "Slow titration protocols, side-effect management, and ongoing bloodwork monitoring, led by Dr. Robert Laitman, a nationally recognized Clozapine specialist." },
+  { icon: Users, title: "Integrated, Comprehensive Care", body: "Psychiatric medication management, peer recovery coaching, case management, therapy, and family advocacy, coordinated across a cross-disciplinary team." },
+  { icon: Video, title: "Hybrid In-Person & Telehealth", body: "In-person care in the Greater New York area with telehealth available nationwide through Doro Compass, meeting your patients wherever they are." },
+  { icon: Stethoscope, title: "Caregiver & Family Support", body: "Ongoing support for caregivers and families, because we know that when caregivers are strong, recovery is more possible." },
 ];
 
 const conditions = [
@@ -50,7 +50,7 @@ const EMPTY: FormState = {
 export default function ForProviders() {
   useSEO({
     title: "For Providers | Refer a Patient | Doro Mind",
-    description: "Partner with Doro Mind to refer patients with serious mental illness. We specialize in Clozapine management, schizophrenia, bipolar disorder, and psychosis — in-person in Greater NY and telehealth nationwide.",
+    description: "Partner with Doro Mind to refer patients with serious mental illness. We specialize in Clozapine management, schizophrenia, bipolar disorder, and psychosis, in-person in Greater NY and telehealth nationwide.",
     canonical: "https://doromind.com/for-providers",
     ogTitle: "For Providers | Doro Mind",
     ogDescription: "Refer patients with SMI to Doro Mind's expert psychiatric team. Clozapine specialists, integrated care, and caregiver support.",
@@ -117,7 +117,7 @@ export default function ForProviders() {
             Partner With Us
           </h1>
           <p className="text-white/75 text-xl leading-relaxed max-w-2xl mb-8">
-            Healing from serious mental illness takes a team effort. At Doro Mind, collaboration is at the heart of what we do — working closely with referring providers to ensure patients with SMI receive the comprehensive, compassionate support they deserve.
+            Healing from serious mental illness takes a team effort. At Doro Mind, collaboration is at the heart of what we do, working closely with referring providers to ensure patients with SMI receive the comprehensive, compassionate support they deserve.
           </p>
           <a href="#referral-form"
             className="inline-block px-8 py-3 rounded text-white font-semibold text-sm transition-opacity hover:opacity-90"
@@ -149,7 +149,7 @@ export default function ForProviders() {
             <p className="text-xs font-bold tracking-[0.2em] uppercase mb-4" style={{ color: ORANGE }}>Our Clinical Director</p>
             <h3 className="text-2xl font-semibold text-white mb-4">Dr. Robert Laitman, MD</h3>
             <p className="text-white/70 text-sm leading-relaxed mb-4">
-              Dr. Laitman is an expert in Clozapine management and leads our clinical care. He specializes in slow titration protocols, side-effect management, and whole-person care — ensuring patients receive highly personalized and closely monitored treatment, with medication plans tailored to their unique needs.
+              Dr. Laitman is an expert in Clozapine management and leads our clinical care. He specializes in slow titration protocols, side-effect management, and whole-person care, ensuring patients receive highly personalized and closely monitored treatment, with medication plans tailored to their unique needs.
             </p>
             <div className="border-t border-white/10 pt-4 mt-2">
               <p className="text-white/45 text-xs font-semibold tracking-wide uppercase">Specialty</p>

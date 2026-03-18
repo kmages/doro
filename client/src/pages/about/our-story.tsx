@@ -17,29 +17,29 @@ const pillars = [
   {
     icon: Users,
     title: "Families Are Central",
-    body: "Decades of research confirm what caregivers already know: family involvement is a key factor in meaningful, long-term recovery. We partner with families from day one — supporting the entire family unit, not just your loved one with SMI.",
+    body: "Decades of research confirm what caregivers already know: family involvement is a key factor in meaningful, long-term recovery. We partner with families from day one, supporting the entire family unit, not just your loved one with SMI.",
   },
   {
     icon: Shield,
     title: "Expert in Complex SMI",
-    body: "We specialize in treating complex serious mental illnesses — schizophrenia, schizoaffective disorder, and related psychotic conditions. Our team brings deep clinical knowledge, lived experience, and compassionate care to every stage of the recovery journey.",
+    body: "We specialize in treating complex serious mental illnesses, including schizophrenia, schizoaffective disorder, and related psychotic conditions. Our team brings deep clinical knowledge, lived experience, and compassionate care to every stage of the recovery journey.",
   },
   {
     icon: Heart,
     title: "Whole-Person Care",
-    body: "Mental health recovery is connected to physical health, daily routines, medication side effects, relationships, and a sense of purpose. We take a whole-person approach — clinically effective, practical, and deeply compassionate.",
+    body: "Mental health recovery is connected to physical health, daily routines, medication side effects, relationships, and a sense of purpose. We take a whole-person approach: clinically effective, practical, and deeply compassionate.",
   },
   {
     icon: Zap,
     title: "Flexible When You Need It",
-    body: "Life with SMI is unpredictable. We offer in-person care in the Greater New York area and virtual support available nationwide — responsive, timely, and easy to reach whenever you need us most.",
+    body: "Life with SMI is unpredictable. We offer in-person care in the Greater New York area and virtual support available nationwide, responsive, timely, and easy to reach whenever you need us most.",
   },
 ];
 
 export default function OurStory() {
   useSEO({
     title: "Our Story | About Doro Mind | Mental Health for SMI Families",
-    description: "Learn how Doro Mind was founded by Mimi Liu and Brady Richards — two people who lived the challenges of serious mental illness within their own families and built the support system they wished they had.",
+    description: "Learn how Doro Mind was founded by Mimi Liu and Brady Richards, two people who lived the challenges of serious mental illness within their own families and built the support system they wished they had.",
     canonical: "https://doromind.com/about/story",
     ogTitle: "Our Story | Doro Mind",
     ogDescription: "Founded by Mimi Liu and Brady Richards, Doro Mind was built to make meaningful recovery the norm for people with serious mental illness.",
@@ -60,7 +60,7 @@ export default function OurStory() {
           {/* Mission callout */}
           <div className="max-w-2xl border-l-4 pl-6" style={{ borderColor: ORANGE }}>
             <p className="text-white/85 text-xl leading-relaxed">
-              We are on a mission to make meaningful recovery the norm for people with serious mental illness. We understand recovery doesn't happen in isolation — it is a team sport, including strong, supported caregivers.
+              We are on a mission to make meaningful recovery the norm for people with serious mental illness. We understand recovery doesn't happen in isolation; it is a team sport, including strong, supported caregivers.
             </p>
           </div>
         </div>
@@ -73,7 +73,7 @@ export default function OurStory() {
             <p className="text-xs font-bold tracking-[0.3em] uppercase mb-4" style={{ color: ORANGE }}>What We Mean by Recovery</p>
             <h2 className="text-3xl font-semibold mb-5" style={{ color: DARK }}>Meaningful Recovery</h2>
             <p className="text-base leading-relaxed mb-4" style={{ color: OLIVE }}>
-              Meaningful recovery is a holistic, goal-oriented restoration of quality of life and daily functioning — where an individual has a sense of purpose and self, enabling them to form relationships and be a productive member of their community and society.
+              Meaningful recovery is a holistic, goal-oriented restoration of quality of life and daily functioning, where an individual has a sense of purpose and self, enabling them to form relationships and be a productive member of their community and society.
             </p>
             <p className="text-base leading-relaxed" style={{ color: OLIVE }}>
               It aims to produce vital individuals with optimal physical functioning, free from pain both physically and emotionally, enjoying long and fulfilling lives.
@@ -81,7 +81,7 @@ export default function OurStory() {
           </div>
           <div className="rounded-2xl p-8" style={{ background: DARK2 }}>
             <p className="text-white/80 text-base leading-relaxed mb-5">
-              Our team offers more than services — we offer a partnership. Whether you're looking for answers, stability, or simply someone who understands what you're going through, we are here to help.
+              Our team offers more than services; we offer a partnership. Whether you're looking for answers, stability, or simply someone who understands what you're going through, we are here to help.
             </p>
             <p className="text-white/60 text-sm leading-relaxed">
               We provide direct access to expert providers, compassionate guidance tailored to your situation, and a care team that believes recovery is possible with the right support, at the right time.
@@ -97,7 +97,7 @@ export default function OurStory() {
           <h2 className="text-3xl font-semibold mb-10" style={{ color: DARK }}>Founded by People Who Lived It</h2>
           {/* Founders photo */}
           <div className="rounded-2xl overflow-hidden shadow-xl mb-10">
-            <img src={foundersImg} alt="Mimi Liu, Brady Richards, and Dr. Rob Laitman — Doro Mind founders" className="w-full h-auto object-cover" />
+            <img src={foundersImg} alt="Mimi Liu, Brady Richards, and Dr. Rob Laitman, Doro Mind founders" className="w-full h-auto object-cover" />
           </div>
 
           <div className="grid md:grid-cols-2 gap-10 mb-12">
@@ -108,7 +108,7 @@ export default function OurStory() {
                 <p className="text-xs font-bold tracking-[0.2em] uppercase mb-1" style={{ color: ORANGE }}>Co-Founder</p>
                 <h3 className="text-2xl font-semibold text-white mb-4">Mimi Liu</h3>
                 <p className="text-white/70 text-sm leading-relaxed">
-                  Mimi has walked alongside a loved one through the complexities of diagnosis, treatment, and the pursuit of recovery. Her personal experience shaped her understanding of what families truly need — and what the system too often fails to provide.
+                  Mimi has walked alongside a loved one through the complexities of diagnosis, treatment, and the pursuit of recovery. Her personal experience shaped her understanding of what families truly need, and what the system too often fails to provide.
                 </p>
               </div>
             </div>
@@ -119,7 +119,7 @@ export default function OurStory() {
                 <p className="text-xs font-bold tracking-[0.2em] uppercase mb-1" style={{ color: ORANGE }}>Co-Founder</p>
                 <h3 className="text-2xl font-semibold text-white mb-4">Brady Richards</h3>
                 <p className="text-white/70 text-sm leading-relaxed">
-                  Brady has navigated serious mental illness within his own family — living firsthand the isolation, confusion, and hope that come with caring for a loved one with SMI. That lived experience is at the core of how Doro Mind approaches care.
+                  Brady has navigated serious mental illness within his own family, living firsthand the isolation, confusion, and hope that come with caring for a loved one with SMI. That lived experience is at the core of how Doro Mind approaches care.
                 </p>
               </div>
             </div>
@@ -127,20 +127,20 @@ export default function OurStory() {
           {/* Story prose */}
           <div className="max-w-3xl mx-auto">
             <p className="text-base leading-relaxed mb-5" style={{ color: DARK }}>
-              Together, Mimi and Brady shared a simple but powerful mission: to build the kind of support system they wished they had — one that combines clinical excellence with real-world understanding.
+              Together, Mimi and Brady shared a simple but powerful mission: to build the kind of support system they wished they had, one that combines clinical excellence with real-world understanding.
             </p>
             <p className="text-base leading-relaxed mb-5" style={{ color: OLIVE }}>
-              When they looked at the state of mental health care, they weren't just seeing a broken system — they were seeing the pockets of hope hidden within it. Individual practitioners, programs, and treatment protocols with clear, outsized results. Recovery rates as high as 70% or more with the right care.
+              When they looked at the state of mental health care, they weren't just seeing a broken system. They were seeing the pockets of hope hidden within it. Individual practitioners, programs, and treatment protocols with clear, outsized results. Recovery rates as high as 70% or more with the right care.
             </p>
             <p className="text-base leading-relaxed mb-10" style={{ color: OLIVE }}>
-              Doro Mind was created to dramatically increase access to these approaches. Their belief, grounded in evidence, is that recovery is not only possible but achievable — with the right care, guidance, and support system in place.
+              Doro Mind was created to dramatically increase access to these approaches. Their belief, grounded in evidence, is that recovery is not only possible but achievable, with the right care, guidance, and support system in place.
             </p>
             {/* Pullquote */}
             <div className="rounded-2xl p-8 text-center" style={{ background: DARK }}>
               <p className="text-xl md:text-2xl font-semibold text-white leading-snug mb-4">
                 &ldquo;A diagnosis doesn't have to define a person. Nor does it define your role as a caregiver.&rdquo;
               </p>
-              <p className="text-sm" style={{ color: ORANGE }}>— Mimi Liu &amp; Brady Richards, Co-Founders</p>
+              <p className="text-sm" style={{ color: ORANGE }}>Mimi Liu &amp; Brady Richards, Co-Founders</p>
             </div>
           </div>
         </div>
@@ -152,7 +152,7 @@ export default function OurStory() {
           <p className="text-xs font-bold tracking-[0.3em] uppercase mb-3" style={{ color: ORANGE }}>Why Doro Mind</p>
           <h2 className="text-3xl font-semibold text-white mb-4">Built Around Your Family's Journey</h2>
           <p className="text-white/65 text-base leading-relaxed mb-10 max-w-2xl">
-            Life with SMI is unpredictable, emotional, and intensely challenging. Through our programs — Doro Care and Doro Compass — we tailor our approach to your family's unique journey, providing expert guidance, compassionate care, and steady, practical support for lasting recovery.
+            Life with SMI is unpredictable, emotional, and intensely challenging. Through our programs, Doro Care and Doro Compass, we tailor our approach to your family's unique journey, providing expert guidance, compassionate care, and steady, practical support for lasting recovery.
           </p>
           <div className="grid md:grid-cols-2 gap-5">
             {pillars.map(({ icon: Icon, title, body }) => (
@@ -177,7 +177,7 @@ export default function OurStory() {
             <p className="text-xs font-bold tracking-[0.3em] uppercase mb-3" style={{ color: ORANGE }}>Clinical Expertise</p>
             <h2 className="text-3xl font-semibold mb-5" style={{ color: DARK }}>Deep Experience with Clozapine &amp; the EASE Protocol</h2>
             <p className="text-base leading-relaxed mb-4" style={{ color: OLIVE }}>
-              At Doro Mind, we bring deep expertise in managing serious mental illnesses through Clozapine — a medication known for its effectiveness when other treatments have failed. Our approach is built around the EASE Protocol, a comprehensive, evidence-based framework for Clozapine management that maximizes its benefits while minimizing risks.
+              At Doro Mind, we bring deep expertise in managing serious mental illnesses through Clozapine, a medication known for its effectiveness when other treatments have failed. Our approach is built around the EASE Protocol, a comprehensive, evidence-based framework for Clozapine management that maximizes its benefits while minimizing risks.
             </p>
             <p className="text-base leading-relaxed" style={{ color: OLIVE }}>
               We understand the complexities of Clozapine therapy, and our approach ensures safety, stability, and meaningful recovery for your loved one.
@@ -217,7 +217,7 @@ export default function OurStory() {
                 Our team recognizes that mental health recovery is connected to physical health, daily routines, medication side effects, relationships, and a sense of purpose. We try to understand the full picture of your loved one's life so that treatment is not only clinically effective but also practical and compassionate.
               </p>
               <p className="text-base leading-relaxed" style={{ color: OLIVE }}>
-                We pay close attention to side-effect management and prioritize physical health — offering support for nutrition, sleep, metabolic health, and movement. Recovery is about more than the mind. It is about helping your loved one feel better in every sense and giving them a real chance at reclaiming the life they deserve.
+                We pay close attention to side-effect management and prioritize physical health, offering support for nutrition, sleep, metabolic health, and movement. Recovery is about more than the mind. It is about helping your loved one feel better in every sense and giving them a real chance at reclaiming the life they deserve.
               </p>
             </div>
           </div>

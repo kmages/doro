@@ -128,7 +128,7 @@ export default function DoroCare() {
             Doro Care
           </h1>
           <p className="text-white/75 text-lg leading-relaxed mb-8 max-w-2xl">
-            Expert psychiatric care and family support for serious mental illness — available in New York, New Jersey, Connecticut, and California.
+            Expert psychiatric care and family support for serious mental illness, available in New York, New Jersey, Connecticut, and California.
           </p>
           <a href="https://app.doromind.com/start" target="_blank" rel="noopener noreferrer"
             className="inline-block px-8 py-3 rounded text-white font-semibold text-sm transition-opacity hover:opacity-90"
@@ -148,7 +148,7 @@ export default function DoroCare() {
             At Doro Mind, we created Doro Care to offer a clear, supportive path forward. Our program provides expert counseling and medication management from providers who specialize in serious mental illness.
           </p>
           <p className="text-lg leading-relaxed" style={{ color: DARK }}>
-            Rooted in expertise and delivered with compassion, our Doro Care program ensures your loved one receives the treatment they need to move toward recovery — while empowering you with the guidance, resources, and support to care for your loved one with confidence.
+            Rooted in expertise and delivered with compassion, our Doro Care program ensures your loved one receives the treatment they need to move toward recovery, while empowering you with the guidance, resources, and support to care for your loved one with confidence.
           </p>
         </div>
       </section>
@@ -163,7 +163,7 @@ export default function DoroCare() {
               With the Doro Care program, we provide a dedicated treatment team that supports you in navigating psychosis, bipolar disorder, schizophrenia, and related conditions. Unlike traditional systems that require switching providers at different stages, your Doro Care team stays with you, offering consistent and flexible support throughout the treatment journey.
             </p>
             <p className="text-white/75 text-sm leading-relaxed">
-              Our approach centers on whole-person care, meaningful recovery, and active family involvement. We combine advanced clinical expertise — including specialization in Clozapine treatment — with a commitment to improving physical health, quality of life, and long-term wellness.
+              Our approach centers on whole-person care, meaningful recovery, and active family involvement. We combine advanced clinical expertise, including specialization in Clozapine treatment, with a commitment to improving physical health, quality of life, and long-term wellness.
             </p>
           </div>
           <div className="flex justify-center">
@@ -205,7 +205,7 @@ export default function DoroCare() {
               <div key={i} className="rounded-xl p-8" style={{ background: MID }}>
                 <div className="text-4xl font-serif mb-4 leading-none" style={{ color: ORANGE }}>&ldquo;</div>
                 <p className="text-white/90 text-sm leading-relaxed mb-5">{t.quote}</p>
-                <p className="text-white/55 text-xs font-medium">— {t.name}</p>
+                <p className="text-white/55 text-xs font-medium">{t.name}</p>
               </div>
             ))}
           </div>
@@ -278,7 +278,7 @@ export default function DoroCare() {
               { n: "1", step: "Reach Out", desc: 'Fill out our online form or click Get Started to connect with our care team.' },
               { n: "2", step: "Free Welcome Call", desc: "Speak with our enrollment team who will listen to your concerns, answer your questions, and understand how we can help." },
               { n: "3", step: "Receive Your Proposal", desc: "We send you a personalized membership proposal outlining your next steps." },
-              { n: "4", step: "Meet Your Guide", desc: "You'll be introduced to your dedicated guide — your consistent point of contact throughout care." },
+              { n: "4", step: "Meet Your Guide", desc: "You'll be introduced to your dedicated guide, your consistent point of contact throughout care." },
             ].map(({ n, step, desc }) => (
               <div key={n} className="flex gap-4 items-start">
                 <div className="w-9 h-9 rounded-full flex-shrink-0 flex items-center justify-center font-bold text-sm text-white" style={{ background: DARK2 }}>{n}</div>

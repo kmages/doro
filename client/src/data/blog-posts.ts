@@ -96,7 +96,7 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: "beyond-psychosis-messy-middle-of-meaningful-recovery",
     title: "Beyond Psychosis: Moving Past the Messy Middle of Meaningful Recovery",
-    excerpt: "A recap of our first YouTube Live session exploring the \"messy middle\" — a common and difficult phase of recovery where medication has stabilized symptoms but life has not yet fully reopened.",
+    excerpt: "A recap of our first YouTube Live session exploring the \"messy middle\", a common and difficult phase of recovery where medication has stabilized symptoms but life has not yet fully reopened.",
     date: "February 2, 2026",
     author: "Doro Mind Team",
     authorRole: "Doro Mind",
@@ -308,7 +308,7 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         type: "paragraph",
-        text: "For example, if your loved one has depression but is being treated for bipolar disorder, that misdiagnosis can cause them to be on the wrong medication or receive the wrong treatment — either can cause unintentional physical or emotional harm.",
+        text: "For example, if your loved one has depression but is being treated for bipolar disorder, that misdiagnosis can cause them to be on the wrong medication or receive the wrong treatment, either can cause unintentional physical or emotional harm.",
       },
       {
         type: "paragraph",
@@ -340,7 +340,7 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         type: "paragraph",
-        text: "If your loved one has not had their diagnoses re-evaluated in a while, or you or your loved one does not feel the diagnoses fit, or treatment seems to have stalled, or there are new or unaddressed symptoms — it's probably time to for your loved one to be re-evaluated.",
+        text: "If your loved one has not had their diagnoses re-evaluated in a while, or you or your loved one does not feel the diagnoses fit, or treatment seems to have stalled, or there are new or unaddressed symptoms, it's probably time to for your loved one to be re-evaluated.",
       },
       {
         type: "paragraph",
@@ -367,7 +367,7 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: "understanding-a-loved-ones-recovery-from-mental-illness",
     title: "Understanding a Loved One's Recovery from Mental Illness",
-    excerpt: "There may not be a cure for your loved one's illness, but there can be recovery — recovery to the point that people can live full, enjoyable lives. Here's what recovery actually looks like.",
+    excerpt: "There may not be a cure for your loved one's illness, but there can be recovery, recovery to the point that people can live full, enjoyable lives. Here's what recovery actually looks like.",
     date: "August 27, 2024",
     author: "Deborah Beckwin",
     authorRole: "Content Strategist & Former Mental Health Worker",
@@ -385,7 +385,7 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         type: "paragraph",
-        text: "There may not be a cure for your loved one's illness, but there can be recovery — recovery to the point that people can live full, enjoyable lives.",
+        text: "There may not be a cure for your loved one's illness, but there can be recovery, recovery to the point that people can live full, enjoyable lives.",
       },
       {
         type: "heading",
@@ -446,9 +446,9 @@ export const BLOG_POSTS: BlogPost[] = [
           "Hope. Recovery as a journey has to be believed in, that things will get better. Hope is the foundation and activator of the recovery journey.",
           "Person-driven. The recovery journey is your loved one's and they're in the driver's seat of their life. You are a trusted companion and guide. They get to choose their life goals and their support system. The amount of autonomy your loved one has will depend on your loved one's age (i.e., if they're a child vs. an adult, your support and guidance will vary in intensity) and mental capabilities, but honoring their autonomy is an important key to recovery.",
           "Many pathways. There is not just one way to engage in a recovery journey. We're all different. We all have our unique backgrounds and histories and biologies, so what works for one person may not work for another. Recognizing what works for your loved one makes their journey tailored to them and their needs.",
-          "Holistic. Recovery is a comprehensive process, involving spirit, mind, body — as well as a community. It involves examining work, home, friends, spirituality, family, health, treatment, self-care practices — recovery is a whole-life process and services that your loved one receives should be looking at their whole life in a coordinated, integrative way.",
+          "Holistic. Recovery is a comprehensive process, involving spirit, mind, body, as well as a community. It involves examining work, home, friends, spirituality, family, health, treatment, self-care practices, recovery is a whole-life process and services that your loved one receives should be looking at their whole life in a coordinated, integrative way.",
           "Peers and allies. Peer support for both your loved one and yourself can be crucial for recovery, such as giving and receiving help through mutual aid support groups. Recovery can be steered by an individual but can be supported by peers and one's community.",
-          "Relational. Who are the people in your loved one's life cheering them on, encouraging them to keep going, holding onto hope for them when they can't hold it for themselves? Community support from several sources — from family and friends, from support groups, from spiritual communities, from peers — can create a vital web of support for your loved one. It can also empower your loved one to leave unsupportive relationships and venture into new, more supportive relationships.",
+          "Relational. Who are the people in your loved one's life cheering them on, encouraging them to keep going, holding onto hope for them when they can't hold it for themselves? Community support from several sources, from family and friends, from support groups, from spiritual communities, from peers, can create a vital web of support for your loved one. It can also empower your loved one to leave unsupportive relationships and venture into new, more supportive relationships.",
           "Culturally relevant. We're unique because of where we're born, who we're born to, what we experience, and our beliefs. All of those things should be taken into account with the recovery process. Treatment and support your loved one receives should be personalized to their cultural background, values, and traditions. What does your loved one uniquely need?",
           "Trauma-informed. Many times, trauma (e.g., abuse, neglect, war, natural disaster) can be the prologue to a mental illness or substance use disorder. So the treatment and support your loved one receives should be trauma-informed, focusing on creating safety and trust in a collaborative, empowering environment.",
           "Strengths and responsibilities. Collectively and individually, we all have strengths that we can offer to each other and draw upon for resilience. Individuals can and should speak up for themselves and communities should examine how inclusive and supportive they are to people who are in recovery. We have a responsibility to support each other, just as you support your loved one.",
@@ -485,7 +485,7 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         type: "paragraph",
-        text: "They are physically and emotionally well or are on their way there. There's a focus on their strengths and responsibilities — what are they good at and what can they offer to their communities?",
+        text: "They are physically and emotionally well or are on their way there. There's a focus on their strengths and responsibilities, what are they good at and what can they offer to their communities?",
       },
       {
         type: "paragraph",
@@ -516,7 +516,7 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: "5-things-you-can-do-if-someone-you-care-about-is-hearing-voices",
     title: "Hearing Voices: 5 Things You Can Do If Someone You Care About Is Hearing Voices",
-    excerpt: "If your loved one tells you they are hearing voices, here are 5 tips to be supportive of their needs — from validating their experience to connecting them with the right professionals.",
+    excerpt: "If your loved one tells you they are hearing voices, here are 5 tips to be supportive of their needs, from validating their experience to connecting them with the right professionals.",
     date: "August 27, 2024",
     author: "Matthew Montañez",
     authorRole: "Former Co-founder & CTO, Akin Mental Health",
@@ -649,7 +649,7 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: "anosognosia-a-practical-explanation-for-families-navigating-schizophrenia",
     title: "Anosognosia: A Practical Explanation for Families Navigating Schizophrenia",
-    excerpt: "Anosognosia — sometimes called \"lack of insight\" — affects about 50% of people diagnosed with schizophrenia. Understanding it can help families shift their perspective and focus on what actually helps.",
+    excerpt: "Anosognosia, sometimes called \"lack of insight\", affects about 50% of people diagnosed with schizophrenia. Understanding it can help families shift their perspective and focus on what actually helps.",
     date: "August 26, 2024",
     author: "Stephanie Greer, PhD",
     authorRole: "Director of Product Management, Doro Mind",
@@ -802,7 +802,7 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: "akin-mental-health-is-proudly-moving-to-doro-mind",
     title: "Akin Mental Health is Proudly Moving to Doro Mind",
-    excerpt: "Today, Akin Mental Health is proudly moving to become part of Doro Mind — a mission- and values-aligned home to advance the vision of family support for serious mental illness.",
+    excerpt: "Today, Akin Mental Health is proudly moving to become part of Doro Mind, a mission- and values-aligned home to advance the vision of family support for serious mental illness.",
     date: "August 26, 2024",
     author: "Stephanie Greer, PhD",
     authorRole: "Director of Product Management, Doro Mind",

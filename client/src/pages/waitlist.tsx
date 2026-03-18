@@ -69,7 +69,7 @@ const faqs = [
     q: "Can I update my information while on the waitlist?",
     a: (
       <>
-        Yes. If anything changes—such as your availability, contact information, or program preference—email us anytime using{" "}
+        Yes. If anything changes, such as your availability, contact information, or program preference, email us anytime using{" "}
         <a href="mailto:member-services@doromind.com" className="underline" style={{ color: ORANGE }}>
           member-services@doromind.com
         </a>{" "}

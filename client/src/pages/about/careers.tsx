@@ -214,8 +214,8 @@ const jobs = [
     category: "Product & Marketing",
     title: "Marketing & Events Manager",
     type: "Full-time or Part-time",
-    summary: "Build awareness of Doro Mind's services and grow our community — both online and offline. Lead content strategy across LinkedIn, Instagram, and YouTube, organize events for our community, and shape how we communicate our brand.",
-    roleDescription: "We're looking for a mission-driven Marketing & Events Manager to build awareness of Doro Mind's services and grow our community — both online and offline. You'll lead content strategy and execution across social media platforms (LinkedIn, Instagram, YouTube), organize events for our community (virtual and in-person in the Greater New York Area), and shape how we communicate our brand, our mission, and the voices of those we serve. We're looking for someone with both the operating and execution expertise to manage content end to end.\n\nThis is a rare opportunity to build something from 0→1 with a deeply meaningful mission and a team that cares.",
+    summary: "Build awareness of Doro Mind's services and grow our community, both online and offline. Lead content strategy across LinkedIn, Instagram, and YouTube, organize events for our community, and shape how we communicate our brand.",
+    roleDescription: "We're looking for a mission-driven Marketing & Events Manager to build awareness of Doro Mind's services and grow our community, both online and offline. You'll lead content strategy and execution across social media platforms (LinkedIn, Instagram, YouTube), organize events for our community (virtual and in-person in the Greater New York Area), and shape how we communicate our brand, our mission, and the voices of those we serve. We're looking for someone with both the operating and execution expertise to manage content end to end.\n\nThis is a rare opportunity to build something from 0 to 1 with a deeply meaningful mission and a team that cares.",
     responsibilities: [
       {
         heading: "Manage Community Events",
@@ -239,7 +239,7 @@ const jobs = [
           "Collaborate with our team (including designers, founders, and clinical leads) to produce videos, posts, and thought leadership pieces",
           "Track and analyze performance metrics to grow engagement and refine strategy",
           "Develop and execute content strategies for LinkedIn, Instagram, and YouTube",
-          "Create, curate, and schedule engaging content that resonates with our core audiences: individuals with psychosis, family caregivers — and builds our domain authority in the space",
+          "Create, curate, and schedule engaging content that resonates with our core audiences: individuals with psychosis, family caregivers, and builds our domain authority in the space",
           "Write compelling, emotionally resonant copy that reflects the voices and stories of those with lived experience",
         ],
       },
@@ -259,7 +259,7 @@ const jobs = [
       "Strong storyteller who can write and create across multiple formats",
       "Organized, self-starting, and comfortable wearing many hats in a fast-moving environment",
       "Confident project manager who can drive content calendars, campaigns, and events from start to finish",
-      "Deeply empathetic — especially toward families and individuals navigating mental illness",
+      "Deeply empathetic, especially toward families and individuals navigating mental illness",
       "Bonus: You have lived experience (personal or family) with serious mental illness, including schizophrenia or bipolar disorder with psychosis",
     ],
     bonusSkills: [

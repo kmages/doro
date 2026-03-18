@@ -259,7 +259,7 @@ export default function BlogPost() {
             <div className="max-w-5xl mx-auto px-6 py-12 flex flex-col md:flex-row items-center justify-between gap-6">
               <div>
                 <p className="text-white font-semibold text-xl mb-1">Need support for your family?</p>
-                <p className="text-white/55 text-sm">Our team is here to help you navigate serious mental illness — with expert care and compassion.</p>
+                <p className="text-white/55 text-sm">Our team is here to help you navigate serious mental illness, with expert care and compassion.</p>
               </div>
               <div className="flex flex-col items-end gap-2 flex-shrink-0">
                 <a href="https://app.doromind.com/start" target="_blank" rel="noopener noreferrer"

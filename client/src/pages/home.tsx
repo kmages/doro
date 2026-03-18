@@ -107,7 +107,7 @@ const tableRows = [
   { feature: "Psychiatric medication management", standard: "check", compass: "info", care: "check" },
   { feature: "Medication management for side effects & physical health", standard: "x", compass: "info", care: "check" },
   { feature: "Full family inclusion & family coaching", standard: "x", compass: "check", care: "check" },
-  { feature: "Dedicated care guide — There when you need them", standard: "x", compass: "check", care: "check" },
+  { feature: "Dedicated care guide: there when you need them", standard: "x", compass: "check", care: "check" },
   { feature: "Consultation with outside providers & care navigation support", standard: "x", compass: "star", care: "check" },
   { feature: "On-demand messaging with your care team between visits", standard: "x", compass: "check", care: "check" },
   { feature: "One monthly payment for full team support", standard: "x", compass: "check", care: "check" },
@@ -117,23 +117,23 @@ const tableRows = [
 const howItWorks = [
   { n: 1, title: "GET IN TOUCH", desc: "Complete our simple request form. We'll assess your needs and send a personalized membership proposal." },
   { n: 2, title: "MEET YOUR TEAM", desc: "Join the program, share your story, and connect with your dedicated care guide and expert clinician." },
-  { n: 3, title: "TAKE STEPS TO MEANINGFUL RECOVERY", desc: "We'll be with you through the ups and downs — from crisis to recovery." },
+  { n: 3, title: "TAKE STEPS TO MEANINGFUL RECOVERY", desc: "We'll be with you through the ups and downs, from crisis to recovery." },
 ];
 
 const faqs = [
-  { q: "What is the difference between Doro Care and Doro Compass?", a: "Doro Care is a full psychiatric treatment team including medication management, available in NY, NJ, CT, and CA. Doro Compass provides expert guidance, family support, and care coordination — available nationwide to anyone who needs help navigating the system." },
+  { q: "What is the difference between Doro Care and Doro Compass?", a: "Doro Care is a full psychiatric treatment team including medication management, available in NY, NJ, CT, and CA. Doro Compass provides expert guidance, family support, and care coordination, available nationwide to anyone who needs help navigating the system." },
   { q: "How much does Doro Mind cost? Do you take insurance?", a: "We offer membership-based plans. Contact us to learn about current pricing and insurance options. We work with families to find solutions that fit their situation." },
   { q: "How do we get started?", a: "Simply click 'Get Started' or visit app.doromind.com/start. Our team will reach out to assess your needs and explain your options." },
   { q: "Can you work directly with me as the parent/spouse/family member?", a: "Yes. Family inclusion is a core part of our approach. We believe that involving the family as part of the care team leads to better outcomes for everyone." },
   { q: "Do you only work with patients needing Clozapine?", a: "No. While we have deep expertise in Clozapine management, we support individuals with a wide range of serious mental health conditions including schizophrenia, psychosis, and bipolar disorder." },
-  { q: "What if our situation is very complex or we've struggled with many other treatments?", a: "Complex cases are our specialty. Our team — including Dr. Robert Laitman — has extensive experience with treatment-resistant conditions and will not give up when others have." },
+  { q: "What if our situation is very complex or we've struggled with many other treatments?", a: "Complex cases are our specialty. Our team, including Dr. Robert Laitman, has extensive experience with treatment-resistant conditions and will not give up when others have." },
   { q: "Is this a crisis service? What if we need help immediately?", a: "Doro Mind is not a crisis hotline. If you are in immediate danger, call 911 or 988 (Suicide & Crisis Lifeline). For urgent but non-emergency situations, our care team is available through the Doro Mind app." },
 ];
 
 function TableCell({ type }: { type: string }) {
   if (type === "check") return <Check className="mx-auto" size={20} color={ORANGE} strokeWidth={2.5} />;
   if (type === "x") return <X className="mx-auto" size={18} color="#888" strokeWidth={2} />;
-  if (type === "dash") return <span className="text-gray-400 text-lg">—</span>;
+  if (type === "dash") return <span className="text-gray-400 text-lg">-</span>;
   if (type === "info") return (
     <div className="flex flex-col items-center gap-0.5">
       <Info size={14} color="rgba(255,255,255,0.6)" />
@@ -154,10 +154,10 @@ function TableCell({ type }: { type: string }) {
 export default function Home() {
   useSEO({
     title: "Doro Mind | Treatment for Schizophrenia, Bipolar & Psychosis",
-    description: "Doro Mind partners with families to treat schizophrenia, psychosis, bipolar disorder, and related serious mental illnesses. Expert psychiatric care in NY, NJ, CT — plus nationwide virtual support.",
+    description: "Doro Mind partners with families to treat schizophrenia, psychosis, bipolar disorder, and related serious mental illnesses. Expert psychiatric care in NY, NJ, CT, plus nationwide virtual support.",
     canonical: "https://doromind.com/",
     ogTitle: "Doro Mind | Mental Health Treatment for Families",
-    ogDescription: "Expert psychiatric care and family support for serious mental illness — serving NY, NJ, CT with virtual support nationwide.",
+    ogDescription: "Expert psychiatric care and family support for serious mental illness, serving NY, NJ, CT with virtual support nationwide.",
   });
 
   useEffect(() => {
@@ -289,7 +289,7 @@ export default function Home() {
                   {testimonials.map((t, i) => (
                     <div key={i} style={{ gridArea: "1/1", visibility: i === testimonialIdx ? "visible" : "hidden" }}>
                       <p className="text-white/90 text-sm leading-relaxed mb-6">{t.quote}</p>
-                      <p className="text-white/60 text-xs font-medium">— {t.name}</p>
+                      <p className="text-white/60 text-xs font-medium">{t.name}</p>
                     </div>
                   ))}
                 </div>
@@ -341,7 +341,7 @@ export default function Home() {
             <div className="flex-1 h-px bg-gray-200" />
           </div>
           <p className="text-base leading-relaxed mb-6" style={{ color: OLIVE }}>
-            Every family's situation is different. Our short quiz assesses <strong style={{ color: DARK }}>10 important dimensions of recovery</strong> for you or your loved one and generates an <strong style={{ color: DARK }}>example personalized care plan</strong> — helping you understand where you are today and what kind of support could make the greatest difference.
+            Every family's situation is different. Our short quiz assesses <strong style={{ color: DARK }}>10 important dimensions of recovery</strong> for you or your loved one and generates an <strong style={{ color: DARK }}>example personalized care plan</strong>, helping you understand where you are today and what kind of support could make the greatest difference.
           </p>
           <a href="https://app.doromind.com/quiz" target="_blank" rel="noopener noreferrer"
             className="inline-block px-8 py-3 rounded text-white text-sm font-semibold transition-opacity hover:opacity-90"
@@ -363,7 +363,7 @@ export default function Home() {
               Dr. Laitman is dedicated to transforming the treatment paradigm for psychosis. He is an internationally recognized expert in Clozapine management, driven by his family's personal journey supporting his son through schizophrenia.
             </p>
             <p className="text-sm italic leading-relaxed mb-5 pl-4 border-l-2" style={{ color: MID, borderColor: ORANGE }}>
-              &ldquo;Recovery is not only possible — it's achievable with the right care.&rdquo;
+              &ldquo;Recovery is not only possible; it's achievable with the right care.&rdquo;
             </p>
             <a href="/about/medical-director" className="text-sm font-bold tracking-wide uppercase hover:underline"
               style={{ color: ORANGE }} data-testid="link-meet-dr-laitman">
@@ -386,7 +386,7 @@ export default function Home() {
         <div className="max-w-5xl mx-auto px-6 py-16 grid md:grid-cols-2 gap-12 items-center">
           <div className="flex justify-center">
             <div className="rounded-2xl overflow-hidden shadow-xl w-full max-w-sm">
-              <img src={foundersImg} alt="Mimi Liu, Brady Richards, and Dr. Rob Laitman — Doro Mind founders" className="w-full h-auto object-cover" />
+              <img src={foundersImg} alt="Mimi Liu, Brady Richards, and Dr. Rob Laitman, Doro Mind founders" className="w-full h-auto object-cover" />
             </div>
           </div>
           <div>
@@ -395,7 +395,7 @@ export default function Home() {
             <h2 className="text-4xl md:text-5xl italic mb-4" style={{ fontFamily: "'PT Serif', serif", color: DARK, fontWeight: 400 }}>lived experience.</h2>
             <p className="text-sm italic mb-5 pl-4 border-l-2" style={{ color: OLIVE, borderColor: ORANGE }}>&ldquo;Beyond expertise, there's empathy.&rdquo;</p>
             <p className="text-sm leading-relaxed mb-2" style={{ color: OLIVE }}>
-              Brady and Mimi founded Doro Mind with over 38 years in healthcare tech and a shared understanding of mental health recovery — both having supported their siblings. This firsthand understanding fuels our mission.
+              Brady and Mimi founded Doro Mind with over 38 years in healthcare tech and a shared understanding of mental health recovery, both having supported their siblings. This firsthand understanding fuels our mission.
             </p>
             <p className="text-sm font-semibold mb-6" style={{ color: DARK }}>To close the gap in accessible, effective, and truly compassionate care.</p>
             <div className="grid grid-cols-2 gap-6 mb-6">
@@ -646,7 +646,7 @@ export default function Home() {
           <div className="flex justify-center pt-4">
             <img
               src={contactImg}
-              alt="A couple supporting each other — illustrating family care"
+              alt="A couple supporting each other, illustrating family care"
               className="w-72 h-auto"
               data-testid="img-contact"
             />

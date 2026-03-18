@@ -23,7 +23,7 @@ const CATEGORY_COLORS: Record<string, string> = {
 export default function Blog() {
   useSEO({
     title: "Blog | Resources | Doro Mind",
-    description: "Insights, education, and guidance on serious mental illness, psychosis, schizophrenia, Clozapine treatment, and family caregiving — from the Doro Mind clinical team.",
+    description: "Insights, education, and guidance on serious mental illness, psychosis, schizophrenia, Clozapine treatment, and family caregiving, from the Doro Mind clinical team.",
     canonical: "https://doromind.com/resources/blog",
     ogTitle: "Doro Mind Blog",
     ogDescription: "Expert insights on serious mental illness, recovery, Clozapine, and family caregiving.",
@@ -50,7 +50,7 @@ export default function Blog() {
             Doro Mind Blog
           </h1>
           <p className="text-white/70 text-xl leading-relaxed max-w-2xl">
-            Insights, guidance, and education on serious mental illness — for families, caregivers, and anyone who wants to understand recovery better.
+            Insights, guidance, and education on serious mental illness, for families, caregivers, and anyone who wants to understand recovery better.
           </p>
         </div>
       </section>
