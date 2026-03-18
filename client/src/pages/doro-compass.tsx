@@ -245,7 +245,7 @@ export default function DoroCompass() {
             <p className="text-xs font-bold tracking-[0.3em] uppercase mb-3" style={{ color: ORANGE }}>Getting Started</p>
             <h2 className="text-3xl font-semibold mb-5" style={{ color: DARK }}>How to Start with Doro Compass</h2>
             <p className="text-base leading-relaxed mb-5" style={{ color: OLIVE }}>
-              Getting started with Doro Compass is simple. During your <strong style={{ color: DARK }}>first free session</strong>, you speak with one of our care guides who will learn more about your situation, answer your questions, and help determine whether Doro Compass is the right fit for your needs.
+              Getting started with Doro Compass is simple. During your <strong style={{ color: DARK }}>free welcome call</strong>, you speak with our enrollment team who will learn more about your situation, answer your questions, and help determine whether Doro Compass is the right fit for your needs.
             </p>
             <p className="text-base leading-relaxed mb-8" style={{ color: OLIVE }}>
               Doro Compass is a flexible, month-to-month membership designed to adapt as your needs evolve. You don't have to figure it all out alone — with Doro Compass, you will always have a trusted guide by your side.
@@ -258,7 +258,7 @@ export default function DoroCompass() {
           </div>
           <div className="flex flex-col gap-5">
             {[
-              { n: "1", step: "Free First Session", desc: "Speak with one of our care guides who will learn about your situation and answer your questions." },
+              { n: "1", step: "Free Welcome Call", desc: "Speak with our enrollment team who will learn about your situation and answer your questions." },
               { n: "2", step: "Complete Intake & Enroll", desc: "Complete a brief intake form and officially enroll in the flexible month-to-month membership." },
               { n: "3", step: "Meet Your Dedicated Guide", desc: "You'll be matched with a guide to navigate the challenges of serious mental illness with expert, coordinated support." },
             ].map(({ n, step, desc }) => (
