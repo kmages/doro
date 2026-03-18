@@ -521,6 +521,7 @@ export default function TermsOfService() {
                 <li><a href="/terms-of-service" className="text-white/60 text-sm hover:text-white transition-colors">Terms of Service</a></li>
                 <li><a href="/privacy-policy" className="text-white/60 text-sm hover:text-white transition-colors">Privacy Policy</a></li>
                 <li><a href="/waitlist" className="text-white/60 text-sm hover:text-white transition-colors">Waitlist</a></li>
+                <li><a href="/member-portal-guide" className="text-white/60 text-sm hover:text-white transition-colors">Member Portal Guide</a></li>
               </ul>
             </div>
             <div>
@@ -568,6 +569,8 @@ export default function TermsOfService() {
               <a href="/terms-of-service" className="text-white/35 text-xs hover:text-white/60 transition-colors">Terms and Conditions</a>
               <span className="text-white/20">|</span>
               <a href="/waitlist" className="text-white/35 text-xs hover:text-white/60 transition-colors">Waitlist</a>
+              <span className="text-white/20">|</span>
+              <a href="/member-portal-guide" className="text-white/35 text-xs hover:text-white/60 transition-colors">Member Portal Guide</a>
             </div>
           </div>
         </div>
