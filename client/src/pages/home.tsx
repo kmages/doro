@@ -7,9 +7,10 @@ import drLaitman from "@assets/Dr._Rob_Laitman_1773788577208.jpg";
 import doroCareImg from "@assets/Group-2392_1773790993654.png";
 import doroCompassImg from "@assets/Group-2383_1773791030383.png";
 import foundersImg from "@assets/founders_1773803517183.png";
+import contactImg from "@assets/Frame-143724550_1773803679162.png";
 import {
   Brain, Scale, Activity, Pill, Users, Check, X,
-  MapPin, Phone, ChevronLeft, ChevronRight, ChevronDown, Heart, Shield, Clock,
+  MapPin, Phone, ChevronLeft, ChevronRight, ChevronDown, Shield, Clock,
   Star, Info
 } from "lucide-react";
 
@@ -625,12 +626,13 @@ export default function Home() {
       {/* ── CONTACT US ── */}
       <section style={{ background: CREAM }}>
         <div className="max-w-5xl mx-auto px-6 py-16 grid md:grid-cols-2 gap-12 items-start">
-          <div className="flex justify-center pt-8">
-            <div className="w-64 h-64 rounded-full overflow-hidden" style={{ background: "radial-gradient(circle, #f0c080 0%, #e8956a 60%, #c87040 100%)" }}>
-              <div className="w-full h-full flex items-center justify-center">
-                <Heart size={72} color="rgba(255,255,255,0.4)" strokeWidth={1} />
-              </div>
-            </div>
+          <div className="flex justify-center pt-4">
+            <img
+              src={contactImg}
+              alt="A couple supporting each other — illustrating family care"
+              className="w-72 h-auto"
+              data-testid="img-contact"
+            />
           </div>
           <div>
             <h2 className="text-2xl font-semibold mb-6" style={{ color: DARK }}>Contact Us</h2>
