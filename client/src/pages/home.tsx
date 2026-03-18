@@ -10,7 +10,7 @@ import doroCompassImg from "@assets/Group-2383_1773791030383.png";
 import foundersImg from "@assets/founders_1773803517183.png";
 import contactImg from "@assets/Frame-143724550_1773803679162.png";
 import {
-  Brain, Scale, Activity, Pill, Users, Check, X, Heart,
+  Brain, Scale, Activity, Pill, Users, Check, X, Heart, Zap,
   MapPin, Phone, ChevronLeft, ChevronRight, ChevronDown, Shield, Clock,
   Star, Info
 } from "lucide-react";
@@ -25,7 +25,7 @@ const OLIVE = "#566B5E";
 
 const conditions = [
   { icon: Brain, label: "Psychosis" },
-  { icon: Brain, label: "Schizophrenia" },
+  { icon: Zap, label: "Schizophrenia" },
   { icon: Scale, label: "Weight\nManagement" },
   { icon: Activity, label: "Bipolar\nDisorder" },
   { icon: Pill, label: "Clozapine" },
