@@ -265,7 +265,7 @@ export default function DoroCare() {
               Our expert-led program is designed to meet your loved one exactly where they are, while offering you the support you need as a caregiver through our membership plans.
             </p>
             <p className="text-base leading-relaxed mb-8" style={{ color: DARK }}>
-              During your <strong>first free session</strong>, we listen to your concerns, answer your questions, and understand how we can help your family. We will then send you a membership proposal outlining the next steps.
+              During your <strong>free welcome call</strong>, you speak with our enrollment team who will listen to your concerns, answer your questions, and understand how we can help your family. We will then send you a membership proposal outlining the next steps.
             </p>
             <a href="https://app.doromind.com/start" target="_blank" rel="noopener noreferrer"
               className="inline-block px-8 py-3 rounded text-white font-semibold text-sm transition-opacity hover:opacity-90"
@@ -276,7 +276,7 @@ export default function DoroCare() {
           <div className="flex flex-col gap-5">
             {[
               { n: "1", step: "Reach Out", desc: 'Fill out our online form or click Get Started to connect with our care team.' },
-              { n: "2", step: "Free First Session", desc: "We listen to your concerns, answer your questions, and understand how we can help." },
+              { n: "2", step: "Free Welcome Call", desc: "Speak with our enrollment team who will listen to your concerns, answer your questions, and understand how we can help." },
               { n: "3", step: "Receive Your Proposal", desc: "We send you a personalized membership proposal outlining your next steps." },
               { n: "4", step: "Meet Your Guide", desc: "You'll be introduced to your dedicated guide — your consistent point of contact throughout care." },
             ].map(({ n, step, desc }) => (
