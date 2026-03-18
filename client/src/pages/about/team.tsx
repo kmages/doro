@@ -2,6 +2,7 @@ import { useState } from "react";
 import SiteHeader from "@/components/SiteHeader";
 import doroLogo from "@assets/Doro-Mind-Logo-256_1773696261328.png";
 import drLaitman from "@assets/Dr._Rob_Laitman_1773788577208.jpg";
+import hannahBock from "@assets/Hannah_Bock_03_25_1773804593659.jpg";
 import { MapPin, Phone } from "lucide-react";
 import { useSEO } from "@/hooks/use-seo";
 
@@ -21,6 +22,7 @@ interface Clinician {
   avatarColor: string;
   bio: string[];
   isDirector?: boolean;
+  image?: string;
 }
 
 const clinicians: Clinician[] = [
@@ -36,6 +38,7 @@ const clinicians: Clinician[] = [
     ],
   },
   {
+    image: hannahBock,
     name: "Dr. Hannah Bock",
     credentials: "DNP, PMHNP-BC",
     title: "Associate Clinical Director",
@@ -142,6 +145,8 @@ export default function DoroTeam() {
                     <div className="w-28 h-28 rounded-full overflow-hidden shadow-md flex-shrink-0">
                       {person.isDirector ? (
                         <img src={drLaitman} alt={person.name} className="w-full h-full object-cover object-top" />
+                      ) : person.image ? (
+                        <img src={person.image} alt={person.name} className="w-full h-full object-cover object-top" />
                       ) : (
                         <div className="w-full h-full flex items-center justify-center text-white text-2xl font-semibold"
                           style={{ background: person.avatarColor, fontFamily: "'PT Serif', serif" }}>
