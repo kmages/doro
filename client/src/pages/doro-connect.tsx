@@ -61,13 +61,13 @@ const pillars = [
 const faqs = [
   {
     section: "Getting Started",
-    q: "I don't see the 'Practice' tab, how do I get to it?",
-    a: "The 'Practice' tab is in the bottom navigation bar of the app. Choose the coach that is best suited for your needs. You may also resume conversations from the 'Practice' tab.",
+    q: "I don't see the 'Coach' tab, how do I get to it?",
+    a: "The 'Coach' tab is in the bottom navigation bar of the app. Choose the coach that is best suited for your needs. You may also resume conversations from the 'Coach' tab.",
   },
   {
     section: "Membership and Pricing",
     q: "How do I subscribe?",
-    a: "Quick steps:\n1. Go to the \"Practice\" tab and start a conversation with an AI coach\n2. You'll be redirected to sign into our account management portal\n3. Sign in with the same email you use for the Doro Mind app\n4. Choose a subscription of your choice\n5. Input a payment method to start your free trial — you may cancel anytime in the account management portal\n\nVisit the Member Portal Guide for step-by-step guidance.",
+    a: "Quick steps:\n1. Go to the \"Coach\" tab and start a conversation with an AI coach\n2. You'll be redirected to sign into our account management portal\n3. Sign in with the same email you use for the Doro Mind app\n4. Choose a subscription of your choice\n5. Input a payment method to start your free trial — you may cancel anytime in the account management portal\n\nVisit the Member Portal Guide for step-by-step guidance.",
   },
   {
     section: "Membership and Pricing",
