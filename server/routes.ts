@@ -57,6 +57,17 @@ export async function registerRoutes(
         },
       });
 
+      try {
+        await (mailchimp.lists as any).updateListMemberTags(audienceId, emailHash, {
+          tags: [
+            { name: "doro", status: "active" },
+            { name: "homepage-webform", status: "active" },
+          ],
+        });
+      } catch (tagErr) {
+        console.warn("Could not add Mailchimp tags:", tagErr);
+      }
+
       if (message) {
         try {
           await (mailchimp.lists as any).createListMemberNote(audienceId, emailHash, {
