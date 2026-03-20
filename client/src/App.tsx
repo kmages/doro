@@ -7,6 +7,7 @@ import NotFound from "@/pages/not-found";
 import Home from "@/pages/home";
 import DoroCare from "@/pages/doro-care";
 import DoroCompass from "@/pages/doro-compass";
+import DoroConnect from "@/pages/doro-connect";
 import OurStory from "@/pages/about/our-story";
 import MedicalDirector from "@/pages/about/medical-director";
 import DoroTeam from "@/pages/about/team";
@@ -29,6 +30,7 @@ function Router() {
     <Switch>
       <Route path="/treatment-options/doro-care" component={DoroCare} />
       <Route path="/treatment-options/doro-compass" component={DoroCompass} />
+      <Route path="/treatment-options/doro-connect" component={DoroConnect} />
       <Route path="/about/story" component={OurStory} />
       <Route path="/about/medical-director" component={MedicalDirector} />
       <Route path="/about/team" component={DoroTeam} />

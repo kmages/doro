@@ -14,6 +14,7 @@ export const navLinks = [
     children: [
       { label: "Doro Care", href: "/treatment-options/doro-care" },
       { label: "Doro Compass", href: "/treatment-options/doro-compass" },
+      { label: "Doro Connect", href: "/treatment-options/doro-connect" },
     ],
   },
   {

@@ -7,6 +7,7 @@ This is the DoroMind.com marketing website. DoroMind is a mental health service 
 - `/` — Home (full landing page)
 - `/treatment-options/doro-care` — Doro Care sub-page (complete, from PDF content)
 - `/treatment-options/doro-compass` — Doro Compass sub-page (complete)
+- `/treatment-options/doro-connect` — Doro Connect sub-page (complete, from doromind.com/connect; AI coaching + community for caregivers)
 - `/conditions/psychosis` — Psychosis conditions page (complete, editorial layout with accordion, stage timeline, tag cloud)
 - `/about/story` — Our Story brand/about page (complete, from PDF content)
 - `/about/careers` — Careers page (two job postings with expandable accordions: Doro Guide, Marketing & Events Manager)
