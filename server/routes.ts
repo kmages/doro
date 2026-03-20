@@ -6,12 +6,11 @@ import mailchimp from "@mailchimp/mailchimp_marketing";
 import { z } from "zod";
 import crypto from "crypto";
 
-const apiKey = process.env.MAILCHIMP_API_KEY ?? "";
-const audienceId = process.env.MAILCHIMP_AUDIENCE_ID ?? "";
-const server_prefix = apiKey.split("-").pop() ?? "us1";
-
-if (apiKey) {
-  mailchimp.setConfig({ apiKey, server: server_prefix });
+function getMailchimpConfig() {
+  const apiKey = process.env.MAILCHIMP_API_KEY ?? "";
+  const audienceId = process.env.MAILCHIMP_AUDIENCE_ID ?? "";
+  const server_prefix = apiKey.split("-").pop() ?? "us1";
+  return { apiKey, audienceId, server_prefix };
 }
 
 const contactSchema = z.object({
@@ -38,7 +37,9 @@ export async function registerRoutes(
     const fname = firstName || (name ? name.split(" ")[0] : "");
     const lname = lastName || (name ? name.split(" ").slice(1).join(" ") : "");
 
+    const { apiKey, audienceId, server_prefix } = getMailchimpConfig();
     if (apiKey && audienceId) {
+      mailchimp.setConfig({ apiKey, server: server_prefix });
       try {
         const emailHash = crypto.createHash("md5").update(email.toLowerCase()).digest("hex");
         const status = mailing === false ? "unsubscribed" : "subscribed";
@@ -77,7 +78,7 @@ export async function registerRoutes(
         console.error("Mailchimp error:", err?.response?.text || err?.message || err);
       }
     } else {
-      console.warn("Mailchimp not configured — MAILCHIMP_API_KEY or MAILCHIMP_AUDIENCE_ID missing");
+      console.warn("Mailchimp not configured — apiKey present:", !!apiKey, "audienceId present:", !!audienceId);
     }
 
     const webhookUrl = process.env.SLACK_REFERRAL_WEBHOOK_URL;
