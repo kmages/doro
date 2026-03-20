@@ -82,6 +82,25 @@ export async function registerRoutes(
       return res.status(500).json({ error: "Could not save contact. Please try again." });
     }
 
+    const webhookUrl = process.env.SLACK_REFERRAL_WEBHOOK_URL;
+    if (webhookUrl) {
+      const displayName = [fname, lname].filter(Boolean).join(" ") || "Unknown";
+      const text = [
+        "*New Contact Us Submission*",
+        `*Name:* ${displayName}`,
+        `*Email:* ${email}`,
+        phone ? `*Phone:* ${phone}` : null,
+        message ? `*Message:* ${message}` : null,
+        `*Mailing list:* ${mailing === false ? "No" : "Yes"}`,
+      ].filter(Boolean).join("\n");
+
+      fetch(webhookUrl, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ text }),
+      }).catch(err => console.warn("Slack webhook error:", err));
+    }
+
     return res.json({ ok: true });
   });
 
