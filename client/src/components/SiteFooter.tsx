@@ -116,7 +116,7 @@ export default function SiteFooter() {
                 <button onClick={() => setStatus("idle")} className="text-xs font-semibold hover:underline" style={{ color: ORANGE }}>Send another message</button>
               </div>
             ) : (
-              <form onSubmit={handleSubmit} className="flex flex-col gap-3">
+              <form onSubmit={handleSubmit} className="flex flex-col gap-3" autoComplete="off">
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                   <div>
                     <label className="text-xs text-white/40 block mb-1">Name *</label>
@@ -126,17 +126,22 @@ export default function SiteFooter() {
                       onChange={e => setForm({ ...form, name: e.target.value })}
                       className="w-full border-b border-white/20 bg-transparent py-1 text-sm text-white focus:outline-none focus:border-white/50"
                       data-testid="input-footer-name"
+                      data-1p-ignore
+                      autoComplete="off"
                       required
                     />
                   </div>
                   <div>
                     <label className="text-xs text-white/40 block mb-1">Email *</label>
                     <input
-                      type="email"
+                      type="text"
+                      inputMode="email"
                       value={form.email}
                       onChange={e => setForm({ ...form, email: e.target.value })}
                       className="w-full border-b border-white/20 bg-transparent py-1 text-sm text-white focus:outline-none focus:border-white/50"
                       data-testid="input-footer-email"
+                      data-1p-ignore
+                      autoComplete="off"
                       required
                     />
                   </div>
@@ -149,6 +154,8 @@ export default function SiteFooter() {
                     onChange={e => setForm({ ...form, phone: e.target.value })}
                     className="w-full border-b border-white/20 bg-transparent py-1 text-sm text-white focus:outline-none focus:border-white/50"
                     data-testid="input-footer-phone"
+                    data-1p-ignore
+                    autoComplete="off"
                   />
                 </div>
                 <div>
@@ -159,6 +166,8 @@ export default function SiteFooter() {
                     onChange={e => setForm({ ...form, message: e.target.value })}
                     className="w-full border-b border-white/20 bg-transparent py-1 text-sm text-white focus:outline-none focus:border-white/50"
                     data-testid="input-footer-message"
+                    data-1p-ignore
+                    autoComplete="off"
                   />
                 </div>
                 <label className="flex items-center gap-2 cursor-pointer">

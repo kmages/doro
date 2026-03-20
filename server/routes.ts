@@ -81,7 +81,6 @@ export async function registerRoutes(
     }
 
     const webhookUrl = process.env.SLACK_REFERRAL_WEBHOOK_URL;
-    console.log("[contact] webhookUrl present:", !!webhookUrl);
     if (webhookUrl) {
       const displayName = [fname, lname].filter(Boolean).join(" ") || "Unknown";
       const text = [
@@ -93,16 +92,11 @@ export async function registerRoutes(
         `*Mailing list:* ${mailing === false ? "No" : "Yes"}`,
       ].filter(Boolean).join("\n");
 
-      try {
-        const slackRes = await fetch(webhookUrl, {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ text }),
-        });
-        console.log("[contact] Slack response status:", slackRes.status);
-      } catch (err) {
-        console.warn("[contact] Slack webhook error:", err);
-      }
+      fetch(webhookUrl, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ text }),
+      }).catch(err => console.warn("Slack webhook error:", err));
     }
 
     return res.json({ ok: true });

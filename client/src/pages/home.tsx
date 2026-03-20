@@ -683,40 +683,40 @@ export default function Home() {
                 <button onClick={() => setContactStatus("idle")} className="mt-5 text-sm font-semibold hover:underline" style={{ color: ORANGE }}>Send another message</button>
               </div>
             ) : (
-              <form onSubmit={handleContactSubmit}>
+              <form onSubmit={handleContactSubmit} autoComplete="off">
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-4">
                   <div>
                     <label className="text-xs text-gray-500 block mb-1">First Name *</label>
                     <input type="text" value={form.firstName} onChange={e => setForm({ ...form, firstName: e.target.value })}
                       className="w-full border-b border-gray-400 bg-transparent py-1.5 text-sm focus:outline-none focus:border-gray-700"
-                      style={{ color: DARK }} data-testid="input-first-name" required />
+                      style={{ color: DARK }} data-testid="input-first-name" data-1p-ignore autoComplete="off" required />
                   </div>
                   <div>
                     <label className="text-xs text-gray-500 block mb-1">Last Name</label>
                     <input type="text" value={form.lastName} onChange={e => setForm({ ...form, lastName: e.target.value })}
                       className="w-full border-b border-gray-400 bg-transparent py-1.5 text-sm focus:outline-none focus:border-gray-700"
-                      style={{ color: DARK }} data-testid="input-last-name" />
+                      style={{ color: DARK }} data-testid="input-last-name" data-1p-ignore autoComplete="off" />
                   </div>
                 </div>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-4">
                   <div>
                     <label className="text-xs text-gray-500 block mb-1">Email *</label>
-                    <input type="email" value={form.email} onChange={e => setForm({ ...form, email: e.target.value })}
+                    <input type="text" inputMode="email" value={form.email} onChange={e => setForm({ ...form, email: e.target.value })}
                       className="w-full border-b border-gray-400 bg-transparent py-1.5 text-sm focus:outline-none focus:border-gray-700"
-                      style={{ color: DARK }} data-testid="input-email" required />
+                      style={{ color: DARK }} data-testid="input-email" data-1p-ignore autoComplete="off" required />
                   </div>
                   <div>
                     <label className="text-xs text-gray-500 block mb-1">Phone</label>
                     <input type="tel" value={form.phone} onChange={e => setForm({ ...form, phone: e.target.value })}
                       className="w-full border-b border-gray-400 bg-transparent py-1.5 text-sm focus:outline-none focus:border-gray-700"
-                      style={{ color: DARK }} data-testid="input-phone" />
+                      style={{ color: DARK }} data-testid="input-phone" data-1p-ignore autoComplete="off" />
                   </div>
                 </div>
                 <div className="mb-5">
                   <label className="text-xs text-gray-500 block mb-1">Message</label>
                   <input type="text" value={form.message} onChange={e => setForm({ ...form, message: e.target.value })}
                     className="w-full border-b border-gray-400 bg-transparent py-1.5 text-sm focus:outline-none focus:border-gray-700"
-                    style={{ color: DARK }} data-testid="input-message" />
+                    style={{ color: DARK }} data-testid="input-message" data-1p-ignore autoComplete="off" />
                 </div>
                 <label className="flex items-center gap-2 mb-5 cursor-pointer">
                   <input type="checkbox" checked={form.mailing} onChange={e => setForm({ ...form, mailing: e.target.checked })}
