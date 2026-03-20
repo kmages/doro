@@ -38,48 +38,46 @@ export async function registerRoutes(
     const fname = firstName || (name ? name.split(" ")[0] : "");
     const lname = lastName || (name ? name.split(" ").slice(1).join(" ") : "");
 
-    if (!apiKey || !audienceId) {
-      console.warn("Mailchimp not configured — MAILCHIMP_API_KEY or MAILCHIMP_AUDIENCE_ID missing");
-      return res.json({ ok: true });
-    }
-
-    try {
-      const emailHash = crypto.createHash("md5").update(email.toLowerCase()).digest("hex");
-      const status = mailing === false ? "unsubscribed" : "subscribed";
-
-      await (mailchimp.lists as any).setListMember(audienceId, emailHash, {
-        email_address: email,
-        status_if_new: status,
-        merge_fields: {
-          ...(fname ? { FNAME: fname } : {}),
-          ...(lname ? { LNAME: lname } : {}),
-          ...(phone ? { PHONE: phone } : {}),
-        },
-      });
-
+    if (apiKey && audienceId) {
       try {
-        await (mailchimp.lists as any).updateListMemberTags(audienceId, emailHash, {
-          tags: [
-            { name: "doro", status: "active" },
-            { name: "homepage-webform", status: "active" },
-          ],
-        });
-      } catch (tagErr) {
-        console.warn("Could not add Mailchimp tags:", tagErr);
-      }
+        const emailHash = crypto.createHash("md5").update(email.toLowerCase()).digest("hex");
+        const status = mailing === false ? "unsubscribed" : "subscribed";
 
-      if (message) {
+        await (mailchimp.lists as any).setListMember(audienceId, emailHash, {
+          email_address: email,
+          status_if_new: status,
+          merge_fields: {
+            ...(fname ? { FNAME: fname } : {}),
+            ...(lname ? { LNAME: lname } : {}),
+            ...(phone ? { PHONE: phone } : {}),
+          },
+        });
+
         try {
-          await (mailchimp.lists as any).createListMemberNote(audienceId, emailHash, {
-            note: `Message: ${message}${phone ? `\nPhone: ${phone}` : ""}`,
+          await (mailchimp.lists as any).updateListMemberTags(audienceId, emailHash, {
+            tags: [
+              { name: "doro", status: "active" },
+              { name: "homepage-webform", status: "active" },
+            ],
           });
-        } catch (noteErr) {
-          console.warn("Could not add Mailchimp note:", noteErr);
+        } catch (tagErr) {
+          console.warn("Could not add Mailchimp tags:", tagErr);
         }
+
+        if (message) {
+          try {
+            await (mailchimp.lists as any).createListMemberNote(audienceId, emailHash, {
+              note: `Message: ${message}${phone ? `\nPhone: ${phone}` : ""}`,
+            });
+          } catch (noteErr) {
+            console.warn("Could not add Mailchimp note:", noteErr);
+          }
+        }
+      } catch (err: any) {
+        console.error("Mailchimp error:", err?.response?.text || err?.message || err);
       }
-    } catch (err: any) {
-      console.error("Mailchimp error:", err?.response?.text || err?.message || err);
-      return res.status(500).json({ error: "Could not save contact. Please try again." });
+    } else {
+      console.warn("Mailchimp not configured — MAILCHIMP_API_KEY or MAILCHIMP_AUDIENCE_ID missing");
     }
 
     const webhookUrl = process.env.SLACK_REFERRAL_WEBHOOK_URL;
