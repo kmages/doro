@@ -91,6 +91,26 @@ export async function registerRoutes(
       return res.status(400).json({ error: "Invalid referral data", details: parsed.error.flatten() });
     }
     const referral = await storage.createReferral(parsed.data);
+
+    const webhookUrl = process.env.SLACK_REFERRAL_WEBHOOK_URL;
+    if (webhookUrl) {
+      const { providerName, providerEmail, providerPhone, practice, specialty, patientName, patientDob, diagnosis, notes } = referral;
+      const text = [
+        "*New Patient Referral Received*",
+        `*Provider:* ${providerName} — ${providerEmail}${providerPhone ? ` — ${providerPhone}` : ""}`,
+        `*Practice:* ${practice}${specialty ? ` (${specialty})` : ""}`,
+        `*Patient:* ${patientName}${patientDob ? ` (DOB: ${patientDob})` : ""}`,
+        `*Diagnosis / Reason:* ${diagnosis}`,
+        notes ? `*Notes:* ${notes}` : null,
+      ].filter(Boolean).join("\n");
+
+      fetch(webhookUrl, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ text }),
+      }).catch(err => console.warn("Slack webhook error:", err));
+    }
+
     return res.status(201).json(referral);
   });
 
