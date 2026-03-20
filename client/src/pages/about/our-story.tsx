@@ -252,7 +252,7 @@ export default function OurStory() {
             If you're caring for a loved one with a serious mental illness, you don't have to do it alone. At Doro Mind, we offer expert guidance, compassionate support, and a care team that walks with you on your loved one's recovery journey.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <a href="https://app.doromind.com/start" target="_blank" rel="noopener noreferrer"
+            <a href="https://go.doromind.com/start" target="_blank" rel="noopener noreferrer"
               className="inline-block px-8 py-3 rounded text-white font-semibold text-sm transition-opacity hover:opacity-90"
               style={{ background: ORANGE }} data-testid="button-get-started">
               GET STARTED

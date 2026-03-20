@@ -262,7 +262,7 @@ export default function BlogPost() {
                 <p className="text-white/55 text-sm">Our team is here to help you navigate serious mental illness, with expert care and compassion.</p>
               </div>
               <div className="flex flex-col items-end gap-2 flex-shrink-0">
-                <a href="https://app.doromind.com/start" target="_blank" rel="noopener noreferrer"
+                <a href="https://go.doromind.com/start" target="_blank" rel="noopener noreferrer"
                   className="px-8 py-3 rounded text-white font-semibold text-sm transition-opacity hover:opacity-90"
                   style={{ background: ORANGE }}>
                   GET STARTED

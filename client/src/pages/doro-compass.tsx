@@ -101,7 +101,7 @@ export default function DoroCompass() {
           <p className="text-white/75 text-lg leading-relaxed mb-8 max-w-2xl">
             Expert guidance and steady support for families navigating serious mental illness, available nationwide.
           </p>
-          <a href="https://app.doromind.com/start" target="_blank" rel="noopener noreferrer"
+          <a href="https://go.doromind.com/start" target="_blank" rel="noopener noreferrer"
             className="inline-block px-8 py-3 rounded text-white font-semibold text-sm transition-opacity hover:opacity-90"
             style={{ background: ORANGE }} data-testid="button-hero-cta">
             GET STARTED
@@ -250,7 +250,7 @@ export default function DoroCompass() {
             <p className="text-base leading-relaxed mb-8" style={{ color: OLIVE }}>
               Doro Compass is a flexible, month-to-month membership designed to adapt as your needs evolve. You don't have to figure it all out alone. With Doro Compass, you will always have a trusted guide by your side.
             </p>
-            <a href="https://app.doromind.com/start" target="_blank" rel="noopener noreferrer"
+            <a href="https://go.doromind.com/start" target="_blank" rel="noopener noreferrer"
               className="inline-block px-8 py-3 rounded text-white font-semibold text-sm transition-opacity hover:opacity-90"
               style={{ background: ORANGE }} data-testid="button-get-started">
               GET STARTED
@@ -285,7 +285,7 @@ export default function DoroCompass() {
             We created Doro Compass to offer clarity in uncertain moments, explore the right treatment options, and provide expert guidance when you need it most.
           </p>
           <div className="flex justify-center">
-            <a href="https://app.doromind.com/start" target="_blank" rel="noopener noreferrer"
+            <a href="https://go.doromind.com/start" target="_blank" rel="noopener noreferrer"
               className="inline-block px-8 py-3 rounded text-white font-semibold text-sm transition-opacity hover:opacity-90"
               style={{ background: ORANGE }} data-testid="button-contact-cta">
               GET STARTED

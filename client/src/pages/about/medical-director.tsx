@@ -163,7 +163,7 @@ export default function MedicalDirector() {
               data-testid="button-book-call-cta">
               BOOK A CALL
             </a>
-            <a href="https://app.doromind.com/start" target="_blank" rel="noopener noreferrer"
+            <a href="https://go.doromind.com/start" target="_blank" rel="noopener noreferrer"
               className="px-8 py-3.5 rounded-full text-sm font-bold tracking-wide uppercase border transition-opacity hover:opacity-90"
               style={{ border: "1.5px solid rgba(255,255,255,0.35)", color: "rgba(255,255,255,0.85)", fontFamily: "'Montserrat', sans-serif" }}
               data-testid="button-get-started-cta">

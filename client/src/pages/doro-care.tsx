@@ -130,7 +130,7 @@ export default function DoroCare() {
           <p className="text-white/75 text-lg leading-relaxed mb-8 max-w-2xl">
             Expert psychiatric care and family support for serious mental illness, available in New York, New Jersey, Connecticut, and California.
           </p>
-          <a href="https://app.doromind.com/start" target="_blank" rel="noopener noreferrer"
+          <a href="https://go.doromind.com/start" target="_blank" rel="noopener noreferrer"
             className="inline-block px-8 py-3 rounded text-white font-semibold text-sm transition-opacity hover:opacity-90"
             style={{ background: ORANGE }} data-testid="button-doro-care-cta">
             GET STARTED
@@ -267,7 +267,7 @@ export default function DoroCare() {
             <p className="text-base leading-relaxed mb-8" style={{ color: OLIVE }}>
               During your <strong>free welcome call</strong>, you speak with our enrollment team who will listen to your concerns, answer your questions, and understand how we can help your family. We will then send you a membership proposal outlining the next steps.
             </p>
-            <a href="https://app.doromind.com/start" target="_blank" rel="noopener noreferrer"
+            <a href="https://go.doromind.com/start" target="_blank" rel="noopener noreferrer"
               className="inline-block px-8 py-3 rounded text-white font-semibold text-sm transition-opacity hover:opacity-90"
               style={{ background: ORANGE }} data-testid="button-get-started">
               GET STARTED
@@ -326,7 +326,7 @@ export default function DoroCare() {
             Our team employs clear communication, personalized care, and consistent support to ensure you are never alone in navigating the complexities of serious mental illness.
           </p>
           <div className="flex justify-center">
-            <a href="https://app.doromind.com/start" target="_blank" rel="noopener noreferrer"
+            <a href="https://go.doromind.com/start" target="_blank" rel="noopener noreferrer"
               className="inline-block px-8 py-3 rounded text-white font-semibold text-sm transition-opacity hover:opacity-90"
               style={{ background: ORANGE }} data-testid="button-get-started-contact">
               GET STARTED

@@ -123,7 +123,7 @@ const howItWorks = [
 const faqs = [
   { q: "What is the difference between Doro Care and Doro Compass?", a: "Doro Care is a full psychiatric treatment team including medication management, available in NY, NJ, CT, and CA. Doro Compass provides expert guidance, family support, and care coordination, available nationwide to anyone who needs help navigating the system." },
   { q: "How much does Doro Mind cost? Do you take insurance?", a: "We offer membership-based plans. Contact us to learn about current pricing and insurance options. We work with families to find solutions that fit their situation." },
-  { q: "How do we get started?", a: "Simply click 'Get Started' or visit app.doromind.com/start. Our team will reach out to assess your needs and explain your options." },
+  { q: "How do we get started?", a: "Simply click 'Get Started' or visit go.doromind.com/start. Our team will reach out to assess your needs and explain your options." },
   { q: "Can you work directly with me as the parent/spouse/family member?", a: "Yes. Family inclusion is a core part of our approach. We believe that involving the family as part of the care team leads to better outcomes for everyone." },
   { q: "Do you only work with patients needing Clozapine?", a: "No. While we have deep expertise in Clozapine management, we support individuals with a wide range of serious mental health conditions including schizophrenia, psychosis, and bipolar disorder." },
   { q: "What if our situation is very complex or we've struggled with many other treatments?", a: "Complex cases are our specialty. Our team, including Dr. Robert Laitman, has extensive experience with treatment-resistant conditions and will not give up when others have." },
@@ -233,7 +233,7 @@ export default function Home() {
             <h1 className="text-white text-4xl md:text-5xl font-semibold leading-tight mb-8">
               schizophrenia, psychosis and related conditions.
             </h1>
-            <a href="https://app.doromind.com/start" target="_blank" rel="noopener noreferrer"
+            <a href="https://go.doromind.com/start" target="_blank" rel="noopener noreferrer"
               className="inline-block px-8 py-3 rounded text-white font-semibold text-sm transition-opacity hover:opacity-90"
               style={{ background: ORANGE }} data-testid="button-hero-cta">
               GET STARTED
@@ -463,7 +463,7 @@ export default function Home() {
               <p className="text-white/70 text-sm leading-relaxed mb-8">
                 Leaving the hospital with a paper prescription note and a pat on the back isn't going to cut it. Your life doesn't pause because a loved one is struggling. We understand that you need real help.
               </p>
-              <a href="https://app.doromind.com/start" target="_blank" rel="noopener noreferrer"
+              <a href="https://go.doromind.com/start" target="_blank" rel="noopener noreferrer"
                 className="inline-block px-6 py-2.5 rounded text-white text-sm font-semibold w-fit transition-opacity hover:opacity-90"
                 style={{ background: ORANGE, border: `2px solid ${ORANGE}` }} data-testid="button-help-get-started">
                 GET STARTED

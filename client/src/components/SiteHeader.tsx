@@ -104,7 +104,7 @@ export default function SiteHeader() {
         {/* Desktop CTAs */}
         <div className="hidden lg:flex items-center gap-3">
           <a
-            href="https://app.doromind.com/start"
+            href="https://go.doromind.com/start"
             target="_blank"
             rel="noopener noreferrer"
             className="px-5 py-2 rounded-full text-xs font-bold tracking-wide uppercase transition-opacity hover:opacity-90"
@@ -176,7 +176,7 @@ export default function SiteHeader() {
 
             <div className="flex flex-col gap-3 mt-3 pt-3 border-t" style={{ borderColor: "rgba(255,255,255,0.1)" }}>
               <a
-                href="https://app.doromind.com/start"
+                href="https://go.doromind.com/start"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-center py-2.5 rounded-full text-xs font-bold tracking-wide uppercase"

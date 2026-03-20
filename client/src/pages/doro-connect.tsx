@@ -101,7 +101,7 @@ export default function DoroConnect() {
           <p className="text-white/75 text-xl leading-relaxed mb-8 max-w-2xl">
             Your support network when you don't know where to turn.
           </p>
-          <a href="https://app.doromind.com/start" target="_blank" rel="noopener noreferrer"
+          <a href="https://go.doromind.com/start" target="_blank" rel="noopener noreferrer"
             className="inline-block px-8 py-3 rounded text-white font-semibold text-sm transition-opacity hover:opacity-90"
             style={{ background: ORANGE }} data-testid="button-hero-cta">
             GET STARTED
@@ -188,7 +188,7 @@ export default function DoroConnect() {
               Download for Android
             </a>
           </div>
-          <a href="https://app.doromind.com/start" target="_blank" rel="noopener noreferrer"
+          <a href="https://go.doromind.com/start" target="_blank" rel="noopener noreferrer"
             className="inline-block px-8 py-3 rounded text-white font-semibold text-sm transition-opacity hover:opacity-90"
             style={{ background: ORANGE }} data-testid="button-cta-get-started">
             GET STARTED

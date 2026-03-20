@@ -211,7 +211,7 @@ export default function DoroTeam() {
             If your family is navigating serious mental illness, we're here to help. Book a free welcome call and find out how Doro Mind can support your loved one's recovery journey.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <a href="https://app.doromind.com/start" target="_blank" rel="noopener noreferrer"
+            <a href="https://go.doromind.com/start" target="_blank" rel="noopener noreferrer"
               className="px-8 py-3.5 rounded-full text-sm font-bold tracking-wide uppercase hover:opacity-90 transition-opacity"
               style={{ background: ORANGE, color: "#fff", fontFamily: "'Montserrat', sans-serif" }}
               data-testid="button-get-started-cta">GET STARTED</a>
