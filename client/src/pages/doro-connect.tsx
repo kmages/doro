@@ -17,7 +17,7 @@ const coaches = [
     name: "Voices & Beliefs Coach",
     when: "For when your loved one talks about voices, delusions, or unusual beliefs.",
     method: "Based on CBT for psychosis principles.",
-    example: "\"The voices are telling me the medication is poison and I need to stop taking it\"",
+    example: "\"The neighbors are watching me through the walls — I can hear them planning against me\"",
   },
   {
     icon: Zap,
