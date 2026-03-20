@@ -14,6 +14,29 @@ const extraLinks = [
 
 export default function SiteFooter() {
   const [form, setForm] = useState({ name: "", email: "", phone: "", message: "", mailing: false });
+  const [status, setStatus] = useState<"idle" | "submitting" | "success" | "error">("idle");
+  const [errorMsg, setErrorMsg] = useState("");
+
+  async function handleSubmit(e: React.FormEvent) {
+    e.preventDefault();
+    if (!form.name || !form.email) return;
+    setStatus("submitting");
+    setErrorMsg("");
+    try {
+      const res = await fetch("/api/contact", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ name: form.name, email: form.email, phone: form.phone, message: form.message, mailing: form.mailing }),
+      });
+      const data = await res.json();
+      if (!res.ok) throw new Error(data.error || "Submission failed");
+      setStatus("success");
+      setForm({ name: "", email: "", phone: "", message: "", mailing: false });
+    } catch (err: any) {
+      setStatus("error");
+      setErrorMsg(err.message || "Something went wrong. Please try again.");
+    }
+  }
 
   return (
     <footer style={{ background: `linear-gradient(180deg, ${DARK2} 0%, ${DARK} 40%)` }}>
@@ -86,68 +109,83 @@ export default function SiteFooter() {
           {/* Col 3 — Contact form */}
           <div>
             <p className="text-white/50 text-xs font-bold tracking-[0.2em] uppercase mb-5">Contact Us</p>
-            <div className="flex flex-col gap-3">
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            {status === "success" ? (
+              <div className="py-4">
+                <p className="text-white/90 text-sm font-semibold mb-1">Thank you for reaching out!</p>
+                <p className="text-white/55 text-xs mb-4">We'll be in touch soon.</p>
+                <button onClick={() => setStatus("idle")} className="text-xs font-semibold hover:underline" style={{ color: ORANGE }}>Send another message</button>
+              </div>
+            ) : (
+              <form onSubmit={handleSubmit} className="flex flex-col gap-3">
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                  <div>
+                    <label className="text-xs text-white/40 block mb-1">Name *</label>
+                    <input
+                      type="text"
+                      value={form.name}
+                      onChange={e => setForm({ ...form, name: e.target.value })}
+                      className="w-full border-b border-white/20 bg-transparent py-1 text-sm text-white focus:outline-none focus:border-white/50"
+                      data-testid="input-footer-name"
+                      required
+                    />
+                  </div>
+                  <div>
+                    <label className="text-xs text-white/40 block mb-1">Email *</label>
+                    <input
+                      type="email"
+                      value={form.email}
+                      onChange={e => setForm({ ...form, email: e.target.value })}
+                      className="w-full border-b border-white/20 bg-transparent py-1 text-sm text-white focus:outline-none focus:border-white/50"
+                      data-testid="input-footer-email"
+                      required
+                    />
+                  </div>
+                </div>
                 <div>
-                  <label className="text-xs text-white/40 block mb-1">Name *</label>
+                  <label className="text-xs text-white/40 block mb-1">Phone</label>
+                  <input
+                    type="tel"
+                    value={form.phone}
+                    onChange={e => setForm({ ...form, phone: e.target.value })}
+                    className="w-full border-b border-white/20 bg-transparent py-1 text-sm text-white focus:outline-none focus:border-white/50"
+                    data-testid="input-footer-phone"
+                  />
+                </div>
+                <div>
+                  <label className="text-xs text-white/40 block mb-1">Message</label>
                   <input
                     type="text"
-                    value={form.name}
-                    onChange={e => setForm({ ...form, name: e.target.value })}
+                    value={form.message}
+                    onChange={e => setForm({ ...form, message: e.target.value })}
                     className="w-full border-b border-white/20 bg-transparent py-1 text-sm text-white focus:outline-none focus:border-white/50"
-                    data-testid="input-footer-name"
+                    data-testid="input-footer-message"
                   />
                 </div>
-                <div>
-                  <label className="text-xs text-white/40 block mb-1">Email *</label>
+                <label className="flex items-center gap-2 cursor-pointer">
                   <input
-                    type="email"
-                    value={form.email}
-                    onChange={e => setForm({ ...form, email: e.target.value })}
-                    className="w-full border-b border-white/20 bg-transparent py-1 text-sm text-white focus:outline-none focus:border-white/50"
-                    data-testid="input-footer-email"
+                    type="checkbox"
+                    checked={form.mailing}
+                    onChange={e => setForm({ ...form, mailing: e.target.checked })}
+                    className="w-4 h-4"
+                    style={{ accentColor: ORANGE }}
+                    data-testid="checkbox-footer-mailing"
                   />
-                </div>
-              </div>
-              <div>
-                <label className="text-xs text-white/40 block mb-1">Phone *</label>
-                <input
-                  type="tel"
-                  value={form.phone}
-                  onChange={e => setForm({ ...form, phone: e.target.value })}
-                  className="w-full border-b border-white/20 bg-transparent py-1 text-sm text-white focus:outline-none focus:border-white/50"
-                  data-testid="input-footer-phone"
-                />
-              </div>
-              <div>
-                <label className="text-xs text-white/40 block mb-1">Message *</label>
-                <input
-                  type="text"
-                  value={form.message}
-                  onChange={e => setForm({ ...form, message: e.target.value })}
-                  className="w-full border-b border-white/20 bg-transparent py-1 text-sm text-white focus:outline-none focus:border-white/50"
-                  data-testid="input-footer-message"
-                />
-              </div>
-              <label className="flex items-center gap-2 cursor-pointer">
-                <input
-                  type="checkbox"
-                  checked={form.mailing}
-                  onChange={e => setForm({ ...form, mailing: e.target.checked })}
-                  className="w-4 h-4"
-                  style={{ accentColor: ORANGE }}
-                  data-testid="checkbox-footer-mailing"
-                />
-                <span className="text-sm text-white/60">Join our mailing list</span>
-              </label>
-              <button
-                className="px-6 py-2 rounded text-white text-sm font-semibold w-fit transition-opacity hover:opacity-90"
-                style={{ background: ORANGE }}
-                data-testid="button-footer-send"
-              >
-                SEND
-              </button>
-            </div>
+                  <span className="text-sm text-white/60">Join our mailing list</span>
+                </label>
+                {status === "error" && (
+                  <p className="text-xs text-red-400">{errorMsg}</p>
+                )}
+                <button
+                  type="submit"
+                  disabled={status === "submitting"}
+                  className="px-6 py-2 rounded text-white text-sm font-semibold w-fit transition-opacity hover:opacity-90 disabled:opacity-60"
+                  style={{ background: ORANGE }}
+                  data-testid="button-footer-send"
+                >
+                  {status === "submitting" ? "Sending..." : "SEND"}
+                </button>
+              </form>
+            )}
           </div>
 
         </div>

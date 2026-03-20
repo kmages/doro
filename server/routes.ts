@@ -2,11 +2,78 @@ import type { Express } from "express";
 import { createServer, type Server } from "http";
 import { storage } from "./storage";
 import { referralSchema } from "@shared/schema";
+import mailchimp from "@mailchimp/mailchimp_marketing";
+import { z } from "zod";
+import crypto from "crypto";
+
+const apiKey = process.env.MAILCHIMP_API_KEY ?? "";
+const audienceId = process.env.MAILCHIMP_AUDIENCE_ID ?? "";
+const server_prefix = apiKey.split("-").pop() ?? "us1";
+
+if (apiKey) {
+  mailchimp.setConfig({ apiKey, server: server_prefix });
+}
+
+const contactSchema = z.object({
+  firstName: z.string().optional(),
+  lastName: z.string().optional(),
+  name: z.string().optional(),
+  email: z.string().email("Valid email required"),
+  phone: z.string().optional(),
+  message: z.string().optional(),
+  mailing: z.boolean().optional(),
+});
 
 export async function registerRoutes(
   httpServer: Server,
   app: Express
 ): Promise<Server> {
+  app.post("/api/contact", async (req, res) => {
+    const parsed = contactSchema.safeParse(req.body);
+    if (!parsed.success) {
+      return res.status(400).json({ error: "Invalid contact data", details: parsed.error.flatten() });
+    }
+
+    const { firstName, lastName, name, email, phone, message, mailing } = parsed.data;
+    const fname = firstName || (name ? name.split(" ")[0] : "");
+    const lname = lastName || (name ? name.split(" ").slice(1).join(" ") : "");
+
+    if (!apiKey || !audienceId) {
+      console.warn("Mailchimp not configured — MAILCHIMP_API_KEY or MAILCHIMP_AUDIENCE_ID missing");
+      return res.json({ ok: true });
+    }
+
+    try {
+      const emailHash = crypto.createHash("md5").update(email.toLowerCase()).digest("hex");
+      const status = mailing === false ? "unsubscribed" : "subscribed";
+
+      await (mailchimp.lists as any).setListMember(audienceId, emailHash, {
+        email_address: email,
+        status_if_new: status,
+        merge_fields: {
+          ...(fname ? { FNAME: fname } : {}),
+          ...(lname ? { LNAME: lname } : {}),
+          ...(phone ? { PHONE: phone } : {}),
+        },
+      });
+
+      if (message) {
+        try {
+          await (mailchimp.lists as any).createListMemberNote(audienceId, emailHash, {
+            note: `Message: ${message}${phone ? `\nPhone: ${phone}` : ""}`,
+          });
+        } catch (noteErr) {
+          console.warn("Could not add Mailchimp note:", noteErr);
+        }
+      }
+    } catch (err: any) {
+      console.error("Mailchimp error:", err?.response?.text || err?.message || err);
+      return res.status(500).json({ error: "Could not save contact. Please try again." });
+    }
+
+    return res.json({ ok: true });
+  });
+
   app.post("/api/referrals", async (req, res) => {
     const parsed = referralSchema.safeParse(req.body);
     if (!parsed.success) {

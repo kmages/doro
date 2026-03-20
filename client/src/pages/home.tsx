@@ -183,6 +183,29 @@ export default function Home() {
   const [testimonialIdx, setTestimonialIdx] = useState(0);
   const [openFaq, setOpenFaq] = useState<number | null>(null);
   const [form, setForm] = useState({ firstName: "", lastName: "", email: "", phone: "", message: "", mailing: true });
+  const [contactStatus, setContactStatus] = useState<"idle" | "submitting" | "success" | "error">("idle");
+  const [contactError, setContactError] = useState("");
+
+  async function handleContactSubmit(e: React.FormEvent) {
+    e.preventDefault();
+    if (!form.firstName || !form.email) return;
+    setContactStatus("submitting");
+    setContactError("");
+    try {
+      const res = await fetch("/api/contact", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(form),
+      });
+      const data = await res.json();
+      if (!res.ok) throw new Error(data.error || "Submission failed");
+      setContactStatus("success");
+      setForm({ firstName: "", lastName: "", email: "", phone: "", message: "", mailing: true });
+    } catch (err: any) {
+      setContactStatus("error");
+      setContactError(err.message || "Something went wrong. Please try again.");
+    }
+  }
 
   useEffect(() => {
     const t = setInterval(() => setTestimonialIdx(i => (i + 1) % testimonials.length), 5000);
@@ -653,49 +676,63 @@ export default function Home() {
           </div>
           <div>
             <h2 className="text-2xl font-semibold mb-6" style={{ color: DARK }}>Contact Us</h2>
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-4">
-              <div>
-                <label className="text-xs text-gray-500 block mb-1">First Name *</label>
-                <input type="text" value={form.firstName} onChange={e => setForm({ ...form, firstName: e.target.value })}
-                  className="w-full border-b border-gray-400 bg-transparent py-1.5 text-sm focus:outline-none focus:border-gray-700"
-                  style={{ color: DARK }} data-testid="input-first-name" />
+            {contactStatus === "success" ? (
+              <div className="py-8 text-center">
+                <p className="text-lg font-semibold mb-2" style={{ color: DARK }}>Thank you for reaching out!</p>
+                <p className="text-sm" style={{ color: OLIVE }}>We've received your message and will be in touch soon.</p>
+                <button onClick={() => setContactStatus("idle")} className="mt-5 text-sm font-semibold hover:underline" style={{ color: ORANGE }}>Send another message</button>
               </div>
-              <div>
-                <label className="text-xs text-gray-500 block mb-1">Last Name *</label>
-                <input type="text" value={form.lastName} onChange={e => setForm({ ...form, lastName: e.target.value })}
-                  className="w-full border-b border-gray-400 bg-transparent py-1.5 text-sm focus:outline-none focus:border-gray-700"
-                  style={{ color: DARK }} data-testid="input-last-name" />
-              </div>
-            </div>
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-4">
-              <div>
-                <label className="text-xs text-gray-500 block mb-1">Email *</label>
-                <input type="email" value={form.email} onChange={e => setForm({ ...form, email: e.target.value })}
-                  className="w-full border-b border-gray-400 bg-transparent py-1.5 text-sm focus:outline-none focus:border-gray-700"
-                  style={{ color: DARK }} data-testid="input-email" />
-              </div>
-              <div>
-                <label className="text-xs text-gray-500 block mb-1">Phone *</label>
-                <input type="tel" value={form.phone} onChange={e => setForm({ ...form, phone: e.target.value })}
-                  className="w-full border-b border-gray-400 bg-transparent py-1.5 text-sm focus:outline-none focus:border-gray-700"
-                  style={{ color: DARK }} data-testid="input-phone" />
-              </div>
-            </div>
-            <div className="mb-5">
-              <label className="text-xs text-gray-500 block mb-1">Message *</label>
-              <input type="text" value={form.message} onChange={e => setForm({ ...form, message: e.target.value })}
-                className="w-full border-b border-gray-400 bg-transparent py-1.5 text-sm focus:outline-none focus:border-gray-700"
-                style={{ color: DARK }} data-testid="input-message" />
-            </div>
-            <label className="flex items-center gap-2 mb-5 cursor-pointer">
-              <input type="checkbox" checked={form.mailing} onChange={e => setForm({ ...form, mailing: e.target.checked })}
-                className="w-4 h-4 rounded" style={{ accentColor: ORANGE }} data-testid="checkbox-mailing" />
-              <span className="text-sm text-gray-600">Join our mailing list</span>
-            </label>
-            <button className="px-7 py-2.5 rounded text-white text-sm font-semibold transition-opacity hover:opacity-90"
-              style={{ background: ORANGE }} data-testid="button-contact-send">
-              SEND
-            </button>
+            ) : (
+              <form onSubmit={handleContactSubmit}>
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-4">
+                  <div>
+                    <label className="text-xs text-gray-500 block mb-1">First Name *</label>
+                    <input type="text" value={form.firstName} onChange={e => setForm({ ...form, firstName: e.target.value })}
+                      className="w-full border-b border-gray-400 bg-transparent py-1.5 text-sm focus:outline-none focus:border-gray-700"
+                      style={{ color: DARK }} data-testid="input-first-name" required />
+                  </div>
+                  <div>
+                    <label className="text-xs text-gray-500 block mb-1">Last Name</label>
+                    <input type="text" value={form.lastName} onChange={e => setForm({ ...form, lastName: e.target.value })}
+                      className="w-full border-b border-gray-400 bg-transparent py-1.5 text-sm focus:outline-none focus:border-gray-700"
+                      style={{ color: DARK }} data-testid="input-last-name" />
+                  </div>
+                </div>
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-4">
+                  <div>
+                    <label className="text-xs text-gray-500 block mb-1">Email *</label>
+                    <input type="email" value={form.email} onChange={e => setForm({ ...form, email: e.target.value })}
+                      className="w-full border-b border-gray-400 bg-transparent py-1.5 text-sm focus:outline-none focus:border-gray-700"
+                      style={{ color: DARK }} data-testid="input-email" required />
+                  </div>
+                  <div>
+                    <label className="text-xs text-gray-500 block mb-1">Phone</label>
+                    <input type="tel" value={form.phone} onChange={e => setForm({ ...form, phone: e.target.value })}
+                      className="w-full border-b border-gray-400 bg-transparent py-1.5 text-sm focus:outline-none focus:border-gray-700"
+                      style={{ color: DARK }} data-testid="input-phone" />
+                  </div>
+                </div>
+                <div className="mb-5">
+                  <label className="text-xs text-gray-500 block mb-1">Message</label>
+                  <input type="text" value={form.message} onChange={e => setForm({ ...form, message: e.target.value })}
+                    className="w-full border-b border-gray-400 bg-transparent py-1.5 text-sm focus:outline-none focus:border-gray-700"
+                    style={{ color: DARK }} data-testid="input-message" />
+                </div>
+                <label className="flex items-center gap-2 mb-5 cursor-pointer">
+                  <input type="checkbox" checked={form.mailing} onChange={e => setForm({ ...form, mailing: e.target.checked })}
+                    className="w-4 h-4 rounded" style={{ accentColor: ORANGE }} data-testid="checkbox-mailing" />
+                  <span className="text-sm text-gray-600">Join our mailing list</span>
+                </label>
+                {contactStatus === "error" && (
+                  <p className="text-sm text-red-600 mb-3">{contactError}</p>
+                )}
+                <button type="submit" disabled={contactStatus === "submitting"}
+                  className="px-7 py-2.5 rounded text-white text-sm font-semibold transition-opacity hover:opacity-90 disabled:opacity-60"
+                  style={{ background: ORANGE }} data-testid="button-contact-send">
+                  {contactStatus === "submitting" ? "Sending..." : "SEND"}
+                </button>
+              </form>
+            )}
           </div>
         </div>
       </section>
