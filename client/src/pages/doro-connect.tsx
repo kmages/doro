@@ -31,7 +31,7 @@ const coaches = [
     name: "Motivation Coach",
     when: "For when your loved one struggles with energy and motivation.",
     method: "Based on Behavioral Activation — helps you plan out small steps over time.",
-    example: "\"I can't focus on anything anymore — my thoughts are too jumbled and loud\"",
+    example: "\"I haven't been able to get out of bed or do basic chores in weeks — I just don't have the energy\"",
   },
 ];
 
