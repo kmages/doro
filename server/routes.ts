@@ -37,6 +37,27 @@ export async function registerRoutes(
     const fname = firstName || (name ? name.split(" ")[0] : "");
     const lname = lastName || (name ? name.split(" ").slice(1).join(" ") : "");
 
+    // Slack first — fast, ensures notification is never blocked by Mailchimp
+    const webhookUrl = process.env.SLACK_REFERRAL_WEBHOOK_URL;
+    if (webhookUrl) {
+      const displayName = [fname, lname].filter(Boolean).join(" ") || "Unknown";
+      const text = [
+        "*New Contact Us Submission*",
+        `*Name:* ${displayName}`,
+        `*Email:* ${email}`,
+        phone ? `*Phone:* ${phone}` : null,
+        message ? `*Message:* ${message}` : null,
+        `*Mailing list:* ${mailing === false ? "No" : "Yes"}`,
+      ].filter(Boolean).join("\n");
+
+      await fetch(webhookUrl, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ text }),
+      }).catch(err => console.warn("Slack webhook error:", err));
+    }
+
+    // Mailchimp second
     const { apiKey, audienceId, server_prefix } = getMailchimpConfig();
     if (apiKey && audienceId) {
       mailchimp.setConfig({ apiKey, server: server_prefix });
@@ -76,33 +97,6 @@ export async function registerRoutes(
         }
       } catch (err: any) {
         console.error("Mailchimp error:", err?.response?.text || err?.message || err);
-      }
-    } else {
-      console.warn("Mailchimp not configured — apiKey present:", !!apiKey, "audienceId present:", !!audienceId);
-    }
-
-    const webhookUrl = process.env.SLACK_REFERRAL_WEBHOOK_URL;
-    console.log("[contact/slack] webhookUrl present:", !!webhookUrl);
-    if (webhookUrl) {
-      const displayName = [fname, lname].filter(Boolean).join(" ") || "Unknown";
-      const text = [
-        "*New Contact Us Submission*",
-        `*Name:* ${displayName}`,
-        `*Email:* ${email}`,
-        phone ? `*Phone:* ${phone}` : null,
-        message ? `*Message:* ${message}` : null,
-        `*Mailing list:* ${mailing === false ? "No" : "Yes"}`,
-      ].filter(Boolean).join("\n");
-
-      try {
-        const slackRes = await fetch(webhookUrl, {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ text }),
-        });
-        console.log("[contact/slack] response status:", slackRes.status);
-      } catch (err) {
-        console.warn("[contact/slack] error:", err);
       }
     }
 
