@@ -6,7 +6,7 @@ import drLaitman from "@assets/Dr._Rob_Laitman_1773788577208.jpg";
 import hannahBock from "@assets/Hannah_Bock_03_25_1773804593659.jpg";
 import clareJibb from "@assets/Clare_Jibb_03_25_1773804617674.jpg";
 import shaynaFeuer from "@assets/shayna_1773804718160.jpeg";
-import johnMackenzie from "@assets/john_1773804731765.png";
+import johnMackenzie from "@assets/john_1773804731765.jpg";
 import { MapPin, Phone } from "lucide-react";
 import { useSEO } from "@/hooks/use-seo";
 
