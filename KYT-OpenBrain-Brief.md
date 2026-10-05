@@ -56,11 +56,31 @@ Structure:
 
 ## Copy that contradicts itself (fix these first)
 
-1. Learn page says "No ads are integrated". About says KYT shows Google ads. Home shows "Dinner options" tiles.
-2. Learn page says "No live odds... Benchmarks are only what you type in". The slip screen says "We'll look up Pinnacle's price for you."
-3. SmartPass says "Premium assessments are optional; contact info@knowyourtout.com for pricing". Premium is sold through Apple and Google (premium.tsx).
-4. The Premium explainer says Premium is "coming to the KYT app". It is purchasable in the app.
-5. About's "How KYT is paid for" lists Premium and Google ads only. If the Smart Pass tiles earn money in any way, say so on About and label them. A code comment says "Do not label these as paid sponsorships". If any link is paid or affiliate, it must be labeled.
+1. **Ads.** Learn says "No ads are integrated". Privacy and About say KYT shows Google AdSense ads. Home shows "Dinner options" tiles. FreeAccountMessage says "Our non-gambling sponsors never influence our work", but About never mentions sponsors.
+2. **Live odds.** Learn says "No live odds... Benchmarks are only what you type in". The slip screen says "We'll look up Pinnacle's price for you", and Privacy explains the lookup through The Odds API.
+3. **Accounts.** The slip screen, menu and About say "Free. No account needed." The Account screen's cancel message says "slip entry and calculations require sign-in."
+4. **Premium status and price.** Smart Pass says "contact info@knowyourtout.com for pricing". PremiumAssessment says "Contact us for pricing... activated after approval". The Premium explainer and FreeAccountMessage say Premium is "coming to the KYT app". premium.tsx sells it through Apple and Google. Pick one story and use it everywhere.
+5. **How KYT is paid for.** About lists Premium and Google ads only. If the Smart Pass tiles earn money in any way, say so on About and label them. A code comment in SmartPass says "Do not label these as paid sponsorships". If any link is paid or affiliate, it must be labeled.
+
+## Risks to settle before launch
+
+- **Public report cards can be abused.** `/r/<id>` shows a card titled with any tout name, with a skill-or-luck verdict ("Looks like luck", "Looks like real skill"). The bettor types the tout name and the win/loss results. Anyone could make a card about a real business with made-up results. Add a prominent line at the top: "Based on one bettor's saved picks. Not a verified record." Word verdicts about "these picks", never about the tout.
+- **Verdicts vs the no-verdicts promise.** The PropsBot case file says "We don't issue honesty ratings or verdicts" while the record checker and report cards issue skill-or-luck verdicts. Keep the verdicts but about a record, and say so.
+- **Named people and unverified affiliations.** The directory lists services and platforms, and the vault noted individuals. Entries marked `userSupplied` show "Reported affiliation... KYT has not checked it." Keep that line, and keep the "right of reply" flow (ServiceParticipation) prominent.
+- **Saved banner and counters.** "Over $X saved in potential losses" and "Passed on $X of bad bets" are modeled, not observed. Keep "potential", round down, and explain the calculation on How we know. Privacy already says these are anonymous daily totals.
+
+## Screen by screen (what exists today)
+
+- **Home:** two heroes (KYT my slip, Look up your tout), counters, saved banner, video ("The Hidden Ledger of Sports Betting", 4 min 57 s), Smart Pass tiles, free infographic download.
+- **KYT a slip (slip/[id]):** upload a screenshot or type the pick, who gave it, what they called it, stake and payout. Photo goes to Google Gemini, not stored. Pinnacle price comes from The Odds API.
+- **Result (results/[id]):** break-even chance, market's fair chance, expected return, then "I passed / Still thinking / I placed it". Passing shows "You dodged a $X loss."
+- **Journal:** net after fees, smart passes, "Kept by passing", your touts and skill-or-luck links, subscription fee log.
+- **Touts (services + tout/[id]):** searchable directory, one page per tout with "KYT a slip from X", four questions to ask before paying, PropsBot case file, free right of reply for representatives.
+- **Skill or luck (record):** paste a record, get a verdict and, with Premium, the closing-line test.
+- **Premium:** closing line recorded for every saved single pick, shareable report card. Free tier keeps all math free. Sold through Apple and Google (RevenueCat).
+- **Learn:** formulas, explainer video, free download, a long privacy list, 1-800-GAMBLER notice, "Clear all local data". Most "scientific" screen. Move formulas behind a tap.
+- **How we know, About, Privacy:** reviewed above. Privacy was updated Oct 4, 2026 and matches the ad and Odds API behavior. About needs the fixes in the list above.
+- **Account:** Google, Apple and email sign-in through Clerk, in-app account deletion. Sign in is optional.
 
 ## Look and feel
 
@@ -80,7 +100,7 @@ Go lighter and friendlier: bigger bold headlines, big rounded corners, stamp and
 ## Steps
 
 1. Audit every number and every promise on the site and list where each comes from. Report mismatches before changing anything.
-2. Fix the five contradictions above.
+2. Fix the contradictions above and settle the risks (report card disclaimer, verdict wording). Ask Ken before changing anything about revenue or sponsors.
 3. Choose one Home hero. Rewrite hero, About and tout page headers using this brief.
 4. Restyle (colors, headings, stamps, logo and icon).
 5. Run `npx tsc --noEmit` and `npm test`. Report failures you caused and ones that already existed.
